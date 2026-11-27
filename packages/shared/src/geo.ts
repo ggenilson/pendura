@@ -34,3 +34,58 @@ export const isPeakHour = (date: Date = new Date()): boolean => {
   const minutes = date.getHours() * 60 + date.getMinutes();
   return (minutes >= 450 && minutes < 570) || (minutes >= 1050 && minutes < 1170);
 };
+
+/**
+ * Douglas–Peucker simplification in metres (local equirectangular projection, fine at city
+ * scale). Keeps the shape of a drive with a fraction of the points, so only a light trail is
+ * uploaded (PENDURA.md §8: the raw GPS log never leaves the phone). Endpoints are always kept;
+ * if the result still exceeds `maxPoints`, the tolerance doubles until it fits.
+ */
+export function simplifyPath<T extends LatLng>(points: readonly T[], toleranceMeters = 10, maxPoints = 500): T[] {
+  if (points.length <= 2) return [...points];
+  const lat0 = (points[0]!.latitude * Math.PI) / 180;
+  const xy = points.map((p) => [((p.longitude * Math.PI) / 180) * Math.cos(lat0) * 6_371_000, ((p.latitude * Math.PI) / 180) * 6_371_000] as const);
+
+  const distanceToSegment = (i: number, a: number, b: number) => {
+    const [px, py] = xy[i]!;
+    const [ax, ay] = xy[a]!;
+    const [bx, by] = xy[b]!;
+    const dx = bx - ax;
+    const dy = by - ay;
+    const len = dx * dx + dy * dy;
+    const t = len === 0 ? 0 : Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / len));
+    return Math.hypot(px - (ax + t * dx), py - (ay + t * dy));
+  };
+
+  const run = (tolerance: number) => {
+    const keep = new Uint8Array(points.length);
+    keep[0] = 1;
+    keep[points.length - 1] = 1;
+    const stack: [number, number][] = [[0, points.length - 1]];
+    while (stack.length) {
+      const [a, b] = stack.pop()!;
+      let worst = -1;
+      let worstDistance = 0;
+      for (let i = a + 1; i < b; i += 1) {
+        const d = distanceToSegment(i, a, b);
+        if (d > worstDistance) {
+          worstDistance = d;
+          worst = i;
+        }
+      }
+      if (worst !== -1 && worstDistance > tolerance) {
+        keep[worst] = 1;
+        stack.push([a, worst], [worst, b]);
+      }
+    }
+    return points.filter((_, i) => keep[i] === 1);
+  };
+
+  let tolerance = toleranceMeters;
+  let result = run(tolerance);
+  while (result.length > maxPoints) {
+    tolerance *= 2;
+    result = run(tolerance);
+  }
+  return result;
+}

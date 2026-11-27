@@ -384,7 +384,12 @@
     "syncOn": "Sincronizado",
     "signOut": "Terminar sessão",
     "signIn": "Iniciar sessão",
-    "signInHint": "Guarda o progresso na cloud"
+    "signInHint": "Guarda o progresso na cloud",
+    "cloudTrails": "Guardar trajetos na conta",
+    "cloudTrailsHint": "Desligado: os trajetos ficam só neste telemóvel",
+    "cloudTrailsTitle": "Guardar trajetos na conta?",
+    "cloudTrailsBody": "Os trajetos das sessões terminadas ficam guardados na tua conta, de forma simplificada, para os veres noutro telemóvel. Podes desligar a qualquer momento e apagamos os que já estão na conta.",
+    "cloudTrailsConfirm": "Guardar"
   },
   "tutor": {
     "modeTitle": "Modo tutor",

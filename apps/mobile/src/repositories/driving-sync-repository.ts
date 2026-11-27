@@ -1,4 +1,8 @@
+import { simplifyPath } from '@pendura/shared';
+
+import { StorageKey } from '@/constants/storage-keys';
 import { db, transaction } from '@/lib/db';
+import { deviceStorage } from '@/lib/device-storage';
 import { supabase } from '@/lib/supabase';
 
 /**
@@ -6,12 +10,33 @@ import { supabase } from '@/lib/supabase';
  * Supabase. Offline-first: rows carry the id generated on the phone (`client_id` on the server),
  * so a session recorded without network uploads once and never duplicates (§4.5).
  *
- * Not uploaded on purpose: the GPS trail (session_points). It is precise location data and the
- * app does not need it on the server yet. Exam centres are still placeholders, so their ids stay
- * local until real centres are seeded.
+ * The GPS trail is precise location data, so it is uploaded only when the learner turns on
+ * "Save routes to my account" (off by default), and only as a simplified line, never the raw log.
+ * Exam centres are still placeholders, so their ids stay local until real centres are seeded.
  */
 const CHUNK = 200;
 const chunks = <T,>(items: T[], size = CHUNK) => Array.from({ length: Math.ceil(items.length / size) }, (_, i) => items.slice(i * size, (i + 1) * size));
+/** Learner's choice (Profile > Account). Off by default. */
+export const cloudTrailsEnabled = () => deviceStorage.read<boolean>(StorageKey.CLOUD_TRAILS) === true;
+
+async function trailOf(sessionId: string): Promise<string | null> {
+  const points = await db().getAllAsync<{ latitude: number; longitude: number }>(
+    'SELECT latitude, longitude FROM session_points WHERE session_id = ? ORDER BY recorded_at',
+    sessionId,
+  );
+  const line = simplifyPath(points, 10, 500);
+  if (line.length < 2) return null;
+  return `SRID=4326;LINESTRING(${line.map((p) => `${p.longitude.toFixed(6)} ${p.latitude.toFixed(6)}`).join(',')})`;
+}
+
+/** Removes every uploaded trail (the learner turned the option off). Retries on the next sync if offline. */
+export async function clearTrails(userId: string) {
+  deviceStorage.write(StorageKey.TRAILS_CLEAR_PENDING, true);
+  if (!supabase) return;
+  await must(supabase.from('sessions').update({ path: null }).eq('student_id', userId).not('path', 'is', null));
+  deviceStorage.remove(StorageKey.TRAILS_CLEAR_PENDING);
+}
+
 const point = (lat: number | null, lng: number | null) => (lat === null || lng === null ? null : `SRID=4326;POINT(${lng} ${lat})`);
 
 interface LearnerRow {
@@ -72,12 +97,18 @@ export async function syncDriving(userId: string): Promise<void> {
     ),
   );
 
+  if (deviceStorage.read<boolean>(StorageKey.TRAILS_CLEAR_PENDING)) await clearTrails(userId);
+
   // ── Finished sessions not uploaded yet ───────────────────────────────────────────────────
   const sessions = await database.getAllAsync<SessionRow>('SELECT * FROM sessions WHERE synced_at IS NULL AND ended_at IS NOT NULL');
+  const withTrails = cloudTrailsEnabled();
+  const trails = new Map<string, string | null>();
+  if (withTrails) for (const s of sessions) trails.set(s.id, await trailOf(s.id));
   for (const part of chunks(sessions)) {
     await must(
       supabase.from('sessions').upsert(
         part.map((s) => ({
+          ...(withTrails ? { path: trails.get(s.id) ?? null } : {}),
           client_id: s.id, student_id: userId, kind: s.kind, stage: s.stage, started_at: s.started_at, ended_at: s.ended_at,
           distance_m: s.distance_m, duration_s: s.duration_s, avg_speed_kmh: Math.round(s.avg_speed_kmh * 10) / 10,
           rating_calm: s.rating_calm, rating_control: s.rating_control, rating_attention: s.rating_attention, notes: s.notes,

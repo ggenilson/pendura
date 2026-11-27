@@ -6,6 +6,7 @@ import {
   ClipboardCheck,
   LogOut,
   Mail,
+  Route,
   Bell,
   Building2,
   CalendarCheck,
@@ -23,7 +24,7 @@ import {
 } from 'lucide-react-native';
 import { useTranslation } from 'react-i18next';
 import { useEffect, useState } from 'react';
-import { Alert, StyleSheet, View } from 'react-native';
+import { Alert, StyleSheet, Switch, View } from 'react-native';
 
 import { Card, Chip, ListDivider, ListRow, Screen, Section, Text } from '@/components/kit';
 import { Font, Space } from '@/constants/theme';
@@ -32,6 +33,7 @@ import { usePreferences } from '@/features/preferences/preferences';
 import { useLearner, useRefreshAll } from '@/hooks/use-data';
 import { haptics } from '@/hooks/use-haptics';
 import { useTheme } from '@/hooks/use-theme';
+import { cloudTrailsEnabled, setCloudTrails } from '@/lib/cloud-trails';
 import { BACKEND_ENABLED } from '@/lib/config';
 import { wipeDatabase } from '@/lib/db';
 import { authRepository } from '@/repositories/auth-repository';
@@ -47,6 +49,25 @@ export default function ProfileScreen() {
   const refreshAll = useRefreshAll();
 
   const [email, setEmail] = useState<string | null>(null);
+  const [trails, setTrails] = useState(cloudTrailsEnabled);
+  const toggleTrails = (next: boolean) => {
+    haptics.select();
+    if (!next) {
+      setTrails(false);
+      void setCloudTrails(false);
+      return;
+    }
+    Alert.alert(t('profile.cloudTrailsTitle'), t('profile.cloudTrailsBody'), [
+      { text: t('common.cancel'), style: 'cancel' },
+      {
+        text: t('profile.cloudTrailsConfirm'),
+        onPress: () => {
+          setTrails(true);
+          void setCloudTrails(true);
+        },
+      },
+    ]);
+  };
   useEffect(() => {
     void authRepository.currentEmail().then(setEmail);
   }, []);
@@ -159,6 +180,21 @@ export default function ProfileScreen() {
             {email ? (
               <>
                 <ListRow testID="profile-account" icon={Mail} title={email} value={t('profile.syncOn')} />
+                <ListDivider />
+                <ListRow
+                  icon={Route}
+                  title={t('profile.cloudTrails')}
+                  subtitle={t('profile.cloudTrailsHint')}
+                  trailing={
+                    <Switch
+                      testID="profile-cloud-trails"
+                      value={trails}
+                      onValueChange={toggleTrails}
+                      trackColor={{ true: theme.accent, false: theme.surfaceRaised }}
+                      accessibilityLabel={t('profile.cloudTrails')}
+                    />
+                  }
+                />
                 <ListDivider />
                 <ListRow
                   testID="profile-sign-out"
