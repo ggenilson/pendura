@@ -1,0 +1,48 @@
+-- Official Portuguese driving exam centres (generated from data/exam-centers/centers.json).
+-- Sources: IMT "Localização dos Centros de Exames do IMT, I.P." (24.04.2026, with IMT's GPS
+-- coordinates) and "Centros de Exame de Condução Privados" (30.04.2021; coordinates geocoded from
+-- the address with OpenStreetMap, so marked approximate). Critical points and routes are separate
+-- and need instructor validation.
+
+alter table public.exam_centers
+  add column kind text not null default 'imt' check (kind in ('imt', 'private')),
+  add column operator text,
+  add column address text,
+  add column postal_code text,
+  add column coords text not null default 'official' check (coords in ('official', 'approximate'));
+
+insert into public.exam_centers (slug, name, district, location, kind, operator, address, postal_code, coords) values
+  ('imt-aveiro', 'Centro de Exames do IMT – Aveiro', 'Aveiro', extensions.st_setsrid(extensions.st_makepoint(-8.60812, 40.65676), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Ervideiros, Zona Industrial de Taboeira - Esgueira', '3800-302', 'official'),
+  ('imt-beja', 'Centro de Exames do IMT – Beja', 'Beja', extensions.st_setsrid(extensions.st_makepoint(-7.84885, 38.02372), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Rua da Escola, Bairro da Esperança', '7800-142', 'official'),
+  ('imt-braga', 'Centro de Exames do IMT – Braga', 'Braga', extensions.st_setsrid(extensions.st_makepoint(-8.44574, 41.5916), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Rua de Entre Campos, n.º 102 – Palmeira', '4714-507', 'official'),
+  ('imt-braganca', 'Centro de Exames do IMT – Bragança', 'Bragança', extensions.st_setsrid(extensions.st_makepoint(-6.76042, 41.80269), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Avenida Dr. Francisco Sá Carneiro, n.º 155', '5301-853', 'official'),
+  ('imt-coimbra', 'Centro de Exames do IMT – Coimbra', 'Coimbra', extensions.st_setsrid(extensions.st_makepoint(-8.44701, 40.22978), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Rua João Gomes, Campo do Bolão', '3025-663', 'official'),
+  ('imt-castelo-branco', 'Centro de Exames do IMT – Castelo Branco', 'Castelo Branco', extensions.st_setsrid(extensions.st_makepoint(-7.45509, 39.86455), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'EN 233, Km 103.9 Reta do Lanço Grande – Feiteira', '6000-779', 'official'),
+  ('imt-evora', 'Centro de Exames do IMT – Évora', 'Évora', extensions.st_setsrid(extensions.st_makepoint(-7.91752, 38.56756), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Avenida Túlio Espanca (junto ao terminal rodoviário)', '7005-206', 'official'),
+  ('imt-faro', 'Centro de Exames do IMT – Faro', 'São Braz de Alportel', extensions.st_setsrid(extensions.st_makepoint(-7.90292, 37.14572), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Sítio da Calçada, S. Brás de Alportel', '8150-055', 'official'),
+  ('imt-guarda', 'Centro de Exames do IMT – Guarda', 'Guarda', extensions.st_setsrid(extensions.st_makepoint(-7.28627, 40.53753), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Avenida Dr. Francisco Sá Carneiro, nº 62', '6300-559', 'official'),
+  ('imt-leiria', 'Centro de Exames do IMT – Leiria', 'Leiria', extensions.st_setsrid(extensions.st_makepoint(-8.79793, 39.73411), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Rua da Assunção, n.º 25 – Guimarota', '2410-068', 'official'),
+  ('imt-lisboa', 'Centro de Exames do IMT – Lisboa', 'Lisboa', extensions.st_setsrid(extensions.st_makepoint(-9.14884, 38.7388), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Avenida Elias Garcia, 103', '1050-098', 'official'),
+  ('imt-portalegre', 'Centro de Exames do IMT – Portalegre', 'Portalegre', extensions.st_setsrid(extensions.st_makepoint(-7.45096, 39.25481), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Herdade da Abrunheira', '7300-000', 'official'),
+  ('imt-porto', 'Centro de Exames do IMT – Porto', 'Porto', extensions.st_setsrid(extensions.st_makepoint(-8.64875, 41.17889), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Avenida Fontes Pereira de Melo, 485/527', '4149-015', 'official'),
+  ('imt-santarem', 'Centro de Exames do IMT – Santarém', 'Santarém', extensions.st_setsrid(extensions.st_makepoint(-8.709677, 39.249716), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Bairro Suíço, Zona Industrial', '2005-521', 'official'),
+  ('imt-setubal', 'Centro de Exames do IMT – Setúbal', 'Setúbal', extensions.st_setsrid(extensions.st_makepoint(-8.85279, 38.5194), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Avenida Emídio Graça, S/N, Manteigadas', '2910-799', 'official'),
+  ('imt-viana-do-castelo', 'Centro de Exames do IMT – Viana do Castelo', 'Viana do Castelo', extensions.st_setsrid(extensions.st_makepoint(-8.84336, 41.69785), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Rua Carolino Ramos, n.º 2, R/C', '4904-852', 'official'),
+  ('imt-vila-real', 'Centro de Exames do IMT – Vila Real', 'Vila Real', extensions.st_setsrid(extensions.st_makepoint(-7.71784, 41.27566), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Vila Nova de Cima – Folhadela (junto ao Aeródromo)', '5000-413', 'official'),
+  ('imt-viseu', 'Centro de Exames do IMT – Viseu', 'Viseu', extensions.st_setsrid(extensions.st_makepoint(-7.90117, 40.70991), 4326)::extensions.geography, 'imt', 'IMT, I.P.', 'Bairro Norad – Aeródromo, Freguesia do Campo', '3515-239', 'official'),
+  ('acp-porto', 'Centro de Exames ACP-Porto', 'Porto', extensions.st_setsrid(extensions.st_makepoint(-8.6344, 41.16976), 4326)::extensions.geography, 'private', 'ACP – Automóvel Club de Portugal', 'Travessa da Prelada, nº 453/463', '4250-380', 'approximate'),
+  ('acp-carregado', 'Centro de Exames ACP-Carregado', 'Carregado', extensions.st_setsrid(extensions.st_makepoint(-8.97393, 39.03181), 4326)::extensions.geography, 'private', 'ACP – Automóvel Club de Portugal', 'Zona Industrial do Carregado – Rua Principal, Lugar da Torre, Edifício Aerlis', '2580-512', 'approximate'),
+  ('anieca-braga', 'Centro de Exames de Braga', 'Braga', extensions.st_setsrid(extensions.st_makepoint(-8.44686, 41.53412), 4326)::extensions.geography, 'private', 'ANIECA - Associação Nacional Industriais de Ensino Condução Automóvel', 'Vianova Shoping Rua Frei José Vilaça, nº 297, Ferreiros', '4705-265', 'approximate'),
+  ('anieca-penafiel', 'Centro de Exames de Penafiel', 'Penafiel', extensions.st_setsrid(extensions.st_makepoint(-8.28148, 41.21849), 4326)::extensions.geography, 'private', 'ANIECA - Associação Nacional Industriais de Ensino Condução Automóvel', 'Zona Industrial nº 1, Lote B', '4560-164', 'approximate'),
+  ('anieca-albergaria', 'Centro de Exames de Albergaria-a-Velha', 'Albergaria-a-Velha', extensions.st_setsrid(extensions.st_makepoint(-8.4835, 40.70456), 4326)::extensions.geography, 'private', 'ANIECA - Associação Nacional Industriais de Ensino Condução Automóvel', 'Rua do Colégio de Albergaria', '3850-230', 'approximate'),
+  ('anieca-barreiro', 'Centro de Exames do Barreiro', 'Barreiro', extensions.st_setsrid(extensions.st_makepoint(-9.04935, 38.63147), 4326)::extensions.geography, 'private', 'ANIECA - Associação Nacional Industriais de Ensino Condução Automóvel', 'Loteamento Industrial da Quinta das Rebelas, Rua A, Nº 3, Palhais', '2830-222', 'approximate'),
+  ('anieca-linda-a-velha', 'Centro de Exames de Linda-a-Velha', 'Linda-a-Velha', extensions.st_setsrid(extensions.st_makepoint(-9.23543, 38.71263), 4326)::extensions.geography, 'private', 'ANIECA - Associação Nacional Industriais de Ensino Condução Automóvel', 'Largo da Lagoa, nº 14-C', '2795-116', 'approximate'),
+  ('anieca-porto-de-mos', 'Centro de Exames de Porto de Mós', 'Porto de Mós', extensions.st_setsrid(extensions.st_makepoint(-8.83007, 39.60229), 4326)::extensions.geography, 'private', 'ANIECA - Associação Nacional Industriais de Ensino Condução Automóvel', 'Casais de Baixo, Rua da Vala, nº 5', '2480-184', 'approximate'),
+  ('apec-lisboa', 'Centro de Exames de Lisboa (APEC)', 'Lisboa', extensions.st_setsrid(extensions.st_makepoint(-9.11465, 38.7546), 4326)::extensions.geography, 'private', 'APEC – Associação Portuguesa de Escolas de Condução', 'Rua André Vidal Negreiros, n.°30, Letra B', '1950-023', 'approximate'),
+  ('ahbvt-fundao', 'Centro de Exames do Fundão', 'Fundão', extensions.st_setsrid(extensions.st_makepoint(-7.49883, 40.14497), 4326)::extensions.geography, 'private', 'AHBVT – Associação Humanitária dos Bombeiros Voluntários de Tábua', 'Rua Cidade da Covilhã, Lote 4 - R/C B Esq.', '6230-346', 'approximate'),
+  ('ahbvt-mirandela', 'Centro de Exames de Mirandela', 'Mirandela', extensions.st_setsrid(extensions.st_makepoint(-7.1752, 41.4795), 4326)::extensions.geography, 'private', 'AHBVT – Associação Humanitária dos Bombeiros Voluntários de Tábua', 'Largo Dr. Paulo Mendo, Lote 21 R/C', '5370-281', 'approximate'),
+  ('ahbvt-tabua', 'Centro de Exames de Tábua', 'Tábua', extensions.st_setsrid(extensions.st_makepoint(-8.02674, 40.36323), 4326)::extensions.geography, 'private', 'AHBVT – Associação Humanitária dos Bombeiros Voluntários de Tábua', 'Rua Aurora Jesus Gonçalves - Terminal Rodoviário', '3420-313', 'approximate'),
+  ('ahbvt-portimao', 'Centro de Exames de Portimão', 'Portimão', extensions.st_setsrid(extensions.st_makepoint(-8.53774, 37.126), 4326)::extensions.geography, 'private', 'AHBVT – Associação Humanitária dos Bombeiros Voluntários de Tábua', 'Largo Salgueiro Maia, Edifício Coluna Lt 17-A loja 3', '8500-782', 'approximate')
+on conflict (slug) do update set
+  name = excluded.name, district = excluded.district, location = excluded.location, kind = excluded.kind,
+  operator = excluded.operator, address = excluded.address, postal_code = excluded.postal_code, coords = excluded.coords;

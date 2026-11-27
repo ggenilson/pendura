@@ -1,5 +1,6 @@
 import { CRITICAL_POINT_TYPES, isStageNumber, type CriticalPointType } from '@pendura/shared';
 
+import officialCenters from '@data/exam-centers/centers.json';
 import portoExample from '@data/exam-centers/porto-example.json';
 
 import { currentLanguage } from '@/i18n';
@@ -61,12 +62,42 @@ function parse(file: CenterFile, language: Language): ExamCenter {
     latitude: file.examCenter.lat,
     longitude: file.examCenter.lng,
     placeholder: Boolean(file.examCenter.placeholder),
+    type: 'demo',
+    address: null,
+    approximate: false,
     points,
     routes,
   };
 }
 
-const FILES: CenterFile[] = [portoExample as CenterFile];
+interface OfficialCenter {
+  id: string; name: string; name_en: string | null; type: 'imt' | 'private'; address: string; postal_code: string;
+  locality: string; lat: number; lng: number; coords: 'official' | 'approximate';
+}
+
+/**
+ * The official IMT lists (data/exam-centers/centers.json). Critical points and practice routes
+ * come only from curated files validated by instructors, so these start without them.
+ */
+const official = (language: Language): ExamCenter[] =>
+  (officialCenters.centres as OfficialCenter[])
+    .map((c) => ({
+      id: c.id,
+      name: (language === 'en' ? c.name_en : null) ?? c.name,
+      district: c.locality,
+      latitude: c.lat,
+      longitude: c.lng,
+      placeholder: false,
+      type: c.type,
+      address: `${c.address}, ${c.postal_code} ${c.locality}`,
+      approximate: c.coords === 'approximate',
+      points: [],
+      routes: [],
+    }))
+    .sort((a, b) => a.district.localeCompare(b.district, 'pt') || a.name.localeCompare(b.name, 'pt'));
+
+/** The sample centre with demo points and routes exists only in development builds (and tests). */
+const FILES: CenterFile[] = __DEV__ ? [portoExample as CenterFile] : [];
 
 const cache = new Map<Language, ExamCenter[]>();
 
@@ -75,7 +106,7 @@ const centers = (): ExamCenter[] => {
   const language = currentLanguage();
   let list = cache.get(language);
   if (!list) {
-    list = FILES.map((file) => parse(file, language));
+    list = [...FILES.map((file) => parse(file, language)), ...official(language)];
     cache.set(language, list);
   }
   return list;

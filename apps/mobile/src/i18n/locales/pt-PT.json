@@ -658,5 +658,17 @@
       "emptyTitle": "Nada para rever",
       "emptyBody": "Todas as respostas já estão validadas."
     }
+  },
+  "examCenter": {
+    "type": {
+      "imt": "IMT",
+      "private": "Privado",
+      "demo": "Exemplo"
+    },
+    "approximate": "Localização aproximada",
+    "noPoints": "Os pontos críticos deste centro ainda estão a ser preparados com instrutores.",
+    "source": "Fonte: IMT",
+    "search": "Procurar centro",
+    "searchPlaceholder": "Cidade ou nome, ex. Porto"
   }
 }

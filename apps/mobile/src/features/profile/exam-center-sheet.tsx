@@ -1,12 +1,10 @@
 import { useMutation } from '@tanstack/react-query';
 import { router } from 'expo-router';
-import { MapPin } from 'lucide-react-native';
 import { useTranslation } from 'react-i18next';
 
-import { OptionCard } from '@/components/kit';
+import { CenterPicker } from '@/features/exam-centers/center-picker';
 import { SheetLayout } from '@/features/profile/sheet-layout';
 import { useLearner, useRefreshAll } from '@/hooks/use-data';
-import { examCenterRepository } from '@/repositories/exam-center-repository';
 import { learnerRepository } from '@/repositories/learner-repository';
 
 export default function ExamCenterSheet() {
@@ -22,16 +20,7 @@ export default function ExamCenterSheet() {
   });
   return (
     <SheetLayout title={t('onboarding.center.title')}>
-      {examCenterRepository.list().map((center) => (
-        <OptionCard
-          key={center.id}
-          icon={MapPin}
-          title={center.name}
-          body={center.placeholder ? `${center.district} · ${t('common.placeholderData')}` : center.district}
-          selected={learner?.examCenterId === center.id}
-          onPress={() => choose.mutate(center.id)}
-        />
-      ))}
+      <CenterPicker selectedId={learner?.examCenterId ?? null} onSelect={(center) => choose.mutate(center.id)} />
     </SheetLayout>
   );
 }

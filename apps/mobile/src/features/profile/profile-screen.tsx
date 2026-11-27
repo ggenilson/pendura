@@ -140,6 +140,7 @@ export default function ProfileScreen() {
           />
           <ListDivider />
           <ListRow
+            testID="profile-exam-center"
             icon={MapPin}
             title={t('profile.examCenter')}
             value={center?.name ?? t('profile.notSet')}

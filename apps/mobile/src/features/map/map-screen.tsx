@@ -1,7 +1,7 @@
 import { Camera, GeoJSONSource, Layer, Map, ViewAnnotation, type CameraRef } from '@maplibre/maplibre-react-native';
 import { BlurView } from 'expo-blur';
 import { router } from 'expo-router';
-import { MapPin, Route as RouteIcon } from 'lucide-react-native';
+import { GraduationCap, MapPin, Route as RouteIcon } from 'lucide-react-native';
 import { useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { ScrollView, StyleSheet, View } from 'react-native';
@@ -113,6 +113,11 @@ function CenterMap({ center }: { center: ExamCenter }) {
             }}
           />
         </GeoJSONSource>
+        <ViewAnnotation id="exam-center" lngLat={[center.longitude, center.latitude]}>
+          <View testID="exam-center-marker" style={[styles.centerMarker, { backgroundColor: theme.accent, borderColor: theme.bg }]}>
+            <Icon icon={GraduationCap} size={18} tint={theme.onAccent} />
+          </View>
+        </ViewAnnotation>
         {center.points.map((point) => {
           const s = POINT_STYLE[point.type];
           return (
@@ -140,13 +145,25 @@ function CenterMap({ center }: { center: ExamCenter }) {
           <Text variant="eyebrow" color="textMuted">
             {t('map.title')}
           </Text>
-          <Text variant="title3" numberOfLines={1}>
+          <Text variant="title3" numberOfLines={2}>
             {center.name}
           </Text>
           <View style={styles.topChips}>
-            <Chip icon={MapPin} label={`${center.points.length} ${t('map.points').toLowerCase()}`} />
+            {center.points.length > 0 ? <Chip icon={MapPin} label={`${center.points.length} ${t('map.points').toLowerCase()}`} /> : null}
+            {center.type !== 'demo' ? <Chip label={t(`examCenter.type.${center.type}`)} /> : null}
             {center.placeholder ? <Chip tone="warning" label={t('common.placeholderData')} /> : null}
+            {center.approximate ? <Chip tone="warning" label={t('examCenter.approximate')} /> : null}
           </View>
+          {center.address ? (
+            <Text variant="caption" color="textMuted" numberOfLines={2}>
+              {center.address}
+            </Text>
+          ) : null}
+          {center.points.length === 0 ? (
+            <Text variant="caption" color="textMuted" testID="exam-center-no-points">
+              {t('examCenter.noPoints')}
+            </Text>
+          ) : null}
         </View>
       </View>
 
@@ -192,6 +209,7 @@ function CenterMap({ center }: { center: ExamCenter }) {
 }
 
 const styles = StyleSheet.create({
+  centerMarker: { width: 36, height: 36, borderRadius: 18, borderWidth: 3, alignItems: 'center', justifyContent: 'center' },
   flex: { flex: 1 },
   top: { position: 'absolute', left: Gutter, right: Gutter },
   glass: { borderRadius: Radius.card, borderWidth: 1, padding: Space.lg, overflow: 'hidden', gap: Space.xxs },

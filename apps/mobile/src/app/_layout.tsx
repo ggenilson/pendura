@@ -81,7 +81,7 @@ function RootStack() {
         <Stack.Screen name="profile/language" options={sheet([0.42])} />
         <Stack.Screen name="profile/edit/[field]" options={sheet([0.45, 0.9])} />
         <Stack.Screen name="profile/imt-date" options={sheet([0.62, 0.9])} />
-        <Stack.Screen name="profile/exam-center" options={sheet([0.5, 0.9])} />
+        <Stack.Screen name="profile/exam-center" options={sheet([0.92])} />
         <Stack.Screen name="auth/callback" options={{ animation: 'fade' }} />
         <Stack.Screen name="invite" options={{ presentation: 'modal' }} />
         <Stack.Screen name="catalogue" options={{ headerShown: true, title: t('catalogue.title') }} />

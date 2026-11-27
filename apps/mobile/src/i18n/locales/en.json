@@ -658,5 +658,17 @@
       "emptyTitle": "Nothing to review",
       "emptyBody": "Every answer is already verified."
     }
+  },
+  "examCenter": {
+    "type": {
+      "imt": "IMT",
+      "private": "Private",
+      "demo": "Sample"
+    },
+    "approximate": "Approximate location",
+    "noPoints": "Critical points for this centre are still being prepared with instructors.",
+    "source": "Source: IMT",
+    "search": "Search centre",
+    "searchPlaceholder": "Town or name, e.g. Porto"
   }
 }

@@ -24,6 +24,11 @@ export interface ExamCenter extends LatLng {
   district: string;
   /** The data is a placeholder until local instructors validate it. */
   placeholder: boolean;
+  /** IMT-run, private (ACP, ANIECA…), or the development demo. */
+  type: 'imt' | 'private' | 'demo';
+  address: string | null;
+  /** Coordinates geocoded from the address rather than published by IMT. */
+  approximate: boolean;
   points: CriticalPoint[];
   routes: TrainingRoute[];
 }

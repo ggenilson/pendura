@@ -12,7 +12,7 @@ import { supabase } from '@/lib/supabase';
  *
  * The GPS trail is precise location data, so it is uploaded only when the learner turns on
  * "Save routes to my account" (off by default), and only as a simplified line, never the raw log.
- * Exam centres are still placeholders, so their ids stay local until real centres are seeded.
+ * Exam centres are matched by their official slug (supabase/migrations/…_exam_centers.sql).
  */
 const CHUNK = 200;
 const chunks = <T,>(items: T[], size = CHUNK) => Array.from({ length: Math.ceil(items.length / size) }, (_, i) => items.slice(i * size, (i + 1) * size));
@@ -40,6 +40,7 @@ export async function clearTrails(userId: string) {
 const point = (lat: number | null, lng: number | null) => (lat === null || lng === null ? null : `SRID=4326;POINT(${lng} ${lat})`);
 
 interface LearnerRow {
+  exam_center_id: string | null;
   id: string; name: string; birth_year: number | null; imt_notified_at: string | null; school_name: string | null;
   gearbox: 'manual' | 'automatic'; confidence: string; current_stage: number; safety_accepted_at: string | null;
   created_at: string; updated_at: string;
@@ -81,12 +82,19 @@ export async function syncDriving(userId: string): Promise<void> {
 
   // ── Learner ──────────────────────────────────────────────────────────────────────────────
   await must(supabase.from('profiles').update({ name: learner.name, birth_year: learner.birth_year }).eq('id', userId));
+  // Local centre ids are the official slugs; the server keys exam_centers by uuid.
+  let examCenterId: string | null = null;
+  if (learner.exam_center_id) {
+    const center = await must<{ id: string } | null>(supabase.from('exam_centers').select('id').eq('slug', learner.exam_center_id).maybeSingle());
+    examCenterId = center?.id ?? null;
+  }
   // `plan` is never sent: it only changes through the payments webhook (RLS enforces it).
   await must(
     supabase.from('students').upsert(
       {
         id: userId,
         school_name: learner.school_name,
+        exam_center_id: examCenterId,
         gearbox: learner.gearbox,
         confidence: learner.confidence,
         imt_notified_at: learner.imt_notified_at,
@@ -178,10 +186,13 @@ export async function syncDriving(userId: string): Promise<void> {
 
 /** A new phone signs in to an existing account: bring the learner and their history down. */
 async function restore(userId: string) {
-  const student = await must<{ school_name: string | null; gearbox: 'manual' | 'automatic'; confidence: string; imt_notified_at: string | null; current_stage: number; plan: string; safety_accepted_at: string | null } | null>(
+  const student = await must<{ exam_center_id: string | null; school_name: string | null; gearbox: 'manual' | 'automatic'; confidence: string; imt_notified_at: string | null; current_stage: number; plan: string; safety_accepted_at: string | null } | null>(
     supabase!.from('students').select('*').eq('id', userId).maybeSingle(),
   );
   if (!student) return; // signed in before finishing onboarding: nothing to restore
+  const centerSlug = student.exam_center_id
+    ? (await must<{ slug: string } | null>(supabase!.from('exam_centers').select('slug').eq('id', student.exam_center_id).maybeSingle()))?.slug ?? null
+    : null;
   const profile = await must<{ name: string; birth_year: number | null } | null>(supabase!.from('profiles').select('name, birth_year').eq('id', userId).maybeSingle());
   const sessions = await must<(SessionRow & { client_id: string; id: string })[]>(supabase!.from('sessions').select('*').eq('student_id', userId));
   const byServerId = new Map(sessions.map((s) => [s.id, s.client_id]));
@@ -195,9 +206,9 @@ async function restore(userId: string) {
 
   await transaction(async (tx) => {
     await tx.runAsync(
-      `INSERT INTO learner (id, name, birth_year, has_tutor, imt_notified_at, school_name, gearbox, confidence, current_stage, plan, safety_accepted_at, created_at, updated_at, synced_at)
-       VALUES (?, ?, ?, 0, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-      userId, profile?.name ?? '', profile?.birth_year ?? null, student.imt_notified_at, student.school_name, student.gearbox,
+      `INSERT INTO learner (id, name, birth_year, has_tutor, imt_notified_at, school_name, exam_center_id, gearbox, confidence, current_stage, plan, safety_accepted_at, created_at, updated_at, synced_at)
+       VALUES (?, ?, ?, 0, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      userId, profile?.name ?? '', profile?.birth_year ?? null, student.imt_notified_at, student.school_name, centerSlug, student.gearbox,
       student.confidence, student.current_stage, student.plan, student.safety_accepted_at, now, now, now,
     );
     for (const s of sessions) {

@@ -8,7 +8,6 @@ import {
   Cog,
   Footprints,
   Gauge as GaugeIcon,
-  MapPin,
   Sparkles,
   UserRoundCheck,
   UserRoundSearch,
@@ -22,12 +21,12 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Button, Card, Icon, IconButton, OptionCard, ProgressBar, Text, TextField } from '@/components/kit';
 import { Gutter, Space } from '@/constants/theme';
+import { CenterPicker } from '@/features/exam-centers/center-picker';
 import { DateField } from '@/features/onboarding/date-field';
 import { useOnboardingStore } from '@/features/onboarding/onboarding-store';
 import { haptics } from '@/hooks/use-haptics';
 import { useTheme } from '@/hooks/use-theme';
 import { formatDate } from '@/lib/format';
-import { examCenterRepository } from '@/repositories/exam-center-repository';
 
 const STEPS = ['name', 'tutor', 'imt', 'school', 'center', 'gearbox', 'confidence'] as const;
 type Step = (typeof STEPS)[number];
@@ -270,21 +269,10 @@ function SchoolStep({ onSubmit }: { onSubmit: () => void }) {
 function CenterStep() {
   const { t } = useTranslation();
   const { examCenterId, set } = useOnboardingStore();
-  const centers = examCenterRepository.list();
   return (
     <>
       <Title title={t('onboarding.center.title')} body={t('onboarding.center.body')} />
-      {centers.map((center) => (
-        <OptionCard
-          key={center.id}
-          testID={`center-${center.id}`}
-          icon={MapPin}
-          title={center.name}
-          body={center.placeholder ? `${center.district} · ${t('common.placeholderData')}` : center.district}
-          selected={examCenterId === center.id}
-          onPress={() => set({ examCenterId: center.id })}
-        />
-      ))}
+      <CenterPicker selectedId={examCenterId} onSelect={(center) => set({ examCenterId: center.id })} />
       <OptionCard
         icon={CircleHelp}
         title={t('common.notSure')}
