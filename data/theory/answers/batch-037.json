@@ -1,0 +1,602 @@
+{
+ "3facddbb85d5": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Os filtros de óleo, de gasóleo e de ar devem ser substituídos periodicamente, segundo as indicações do construtor.",
+  "legal_reference": null
+ },
+ "382bb011857e": {
+  "answer": "c",
+  "confidence": 0.5,
+  "explanation": "A bateria avaria sobretudo por elementos danificados (por exemplo sulfatação ou placas deterioradas).",
+  "legal_reference": null
+ },
+ "567dbb9760f0": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O fumo negro em motores diesel indica combustão incompleta, normalmente por injetores mal regulados.",
+  "legal_reference": null
+ },
+ "2ce5890abde4": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A suspensão independente permite a cada roda adaptar-se ao piso e reduz o peso não suspenso.",
+  "legal_reference": null
+ },
+ "92a1bcb45339": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Com amortecedores avariados as molas oscilam mais e o veículo perde estabilidade.",
+  "legal_reference": null
+ },
+ "c29ec6be993b": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O amortecedor oleopneumático tem uma câmara de gás e outra de óleo.",
+  "legal_reference": null
+ },
+ "f9322235c745": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Numa via de sentido único, para virar à esquerda ocupa-se a via de trânsito mais à esquerda.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "e0e057aa8f11": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "Numa via de sentido único, aproximar-se do lado esquerdo é a posição correta para mudar de direção à esquerda.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "f7e48a232888": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "O vento afeta o consumo de combustível, pois aumenta a resistência ao avanço do veículo.",
+  "legal_reference": null
+ },
+ "87ad44274e4c": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "A mola auxiliar típica é de borracha, com rigidez progressiva e funciona como batente de fim de curso.",
+  "legal_reference": null
+ },
+ "8197ddb13cd1": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "No diesel a combustão inicia-se pela compressão do ar, que aquece, e pela injeção do combustível.",
+  "legal_reference": null
+ },
+ "48e8e4c460d1": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Água no cárter indica normalmente junta ou cabeça do motor mal apertada ao bloco.",
+  "legal_reference": null
+ },
+ "bf24f8e93472": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Perdas e consumo frequente de óleo com derrame indicam cárter ou junta a vedar mal.",
+  "legal_reference": null
+ },
+ "e90987c751a7": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Sem filtro do ar entram impurezas nos cilindros, causando desgaste prematuro do motor.",
+  "legal_reference": null
+ },
+ "4a7a367cdd8a": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Travar com o motor é engrenar uma mudança mais baixa em andamento para aproveitar o travão motor.",
+  "legal_reference": null
+ },
+ "3604c439ff8c": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "O motor da figura é de mota, monocilíndrico, com um só êmbolo.",
+  "legal_reference": null
+ },
+ "99cced06bc09": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Os postos SOS servem para informar as entidades competentes em caso de avaria ou acidente.",
+  "legal_reference": null
+ },
+ "1fe104d39e32": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Nos travões pneumáticos, uma fuga de ar no circuito pode causar falha súbita de travagem.",
+  "legal_reference": null
+ },
+ "46f3d09d09fa": {
+  "answer": "c",
+  "confidence": 0.55,
+  "explanation": "O retardador elétrico gera um campo magnético que induz corrente e se opõe à rotação dos discos ligados à transmissão.",
+  "legal_reference": null
+ },
+ "bf5f3b0f15a5": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "O sinal indica Elvas (N4) pela direita e o veículo já está na via que segue nessa direção.",
+  "legal_reference": "RST"
+ },
+ "9bfb36d0a067": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sinal D9 obriga a usar correntes de neve em duas rodas motoras.",
+  "legal_reference": "RST art. 21.º, sinal D9"
+ },
+ "b4fc99c80726": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "Com trânsito intenso e várias vias, para virar à esquerda convém estar já na via mais à esquerda.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "9b11f96df5aa": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "As marcas oblíquas delimitadas por linha contínua não podem ser pisadas.",
+  "legal_reference": "RST"
+ },
+ "1e6b3e8f4517": {
+  "answer": "a",
+  "confidence": 0.45,
+  "explanation": "Numa bifurcação pode seguir-se pelo ramo da esquerda.",
+  "legal_reference": null
+ },
+ "6e1cf3799954": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "A mudança de direção à direita faz-se pelo trajeto mais curto, junto ao limite direito da faixa de rodagem.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "74dac04ed6c1": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Só se muda para a fila da direita quando se pretende mudar de direção para a direita.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "2828d0707c69": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A direção deve exigir o mínimo esforço, ser reversível, rápida, precisa e estável.",
+  "legal_reference": null
+ },
+ "dc14ba3e04ae": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "O alinhamento correto da direção evita o desgaste excessivo e danos nos pneus.",
+  "legal_reference": null
+ },
+ "ce7115c94516": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O condutor deve ser portador de documento de identificação, título de condução e certificado de seguro.",
+  "legal_reference": "CE art. 85.º"
+ },
+ "32f190ee9373": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Deve passar progressivamente para a via da direita, pois a saída para a A1 é pela direita e a via está sinalizada a 100 m.",
+  "legal_reference": "RST"
+ },
+ "76ed8e4e5817": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Correia da ventoinha pouco esticada reduz o arrefecimento e o motor aquece.",
+  "legal_reference": null
+ },
+ "519c3c25c608": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Sangrar o circuito diesel é retirar o ar do circuito de alimentação.",
+  "legal_reference": null
+ },
+ "d2b9ae81e20f": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Rodas dianteiras desequilibradas causam vibração anormal na direção.",
+  "legal_reference": null
+ },
+ "a5d5174bdfb8": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Nas curvas, com nível de óleo muito baixo a bomba pode aspirar ar e a luz de lubrificação acende.",
+  "legal_reference": null
+ },
+ "2fab6b0060b0": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O combustível a utilizar é o indicado pelo construtor do veículo.",
+  "legal_reference": null
+ },
+ "781f9145293c": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "A mudança de direção à direita executa-se o mais próximo possível do limite direito da faixa de rodagem.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "4addf97b3f8e": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "Numa via reservada a transportes públicos só se pode entrar para mudar de direção.",
+  "legal_reference": "CE art. 2.º"
+ },
+ "fb9cd1182415": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Na visão em túnel perde-se a visão periférica (lateral).",
+  "legal_reference": null
+ },
+ "c80369bebad0": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O álcool reduz o campo visual lateral (visão em túnel).",
+  "legal_reference": null
+ },
+ "6a5788f6b906": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A ingestão de álcool é o fator que mais reduz o campo visual.",
+  "legal_reference": null
+ },
+ "be94928a295c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O álcool diminui o campo visual.",
+  "legal_reference": null
+ },
+ "30d6db27de09": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "Usar o telemóvel diminui a atenção e a capacidade de reação.",
+  "legal_reference": "CE art. 84.º"
+ },
+ "ca9d3e0d0350": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O encandeamento é a perda momentânea da capacidade de visão.",
+  "legal_reference": null
+ },
+ "118c08eef0f2": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A previsão não deve depender só da experiência, mas também da condução defensiva.",
+  "legal_reference": null
+ },
+ "ffa6b156d49b": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Deve aplicar-se a condução defensiva, prevendo os acontecimentos.",
+  "legal_reference": null
+ },
+ "bff21a7bc049": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A visão em túnel traduz-se na diminuição da capacidade de ver lateralmente.",
+  "legal_reference": null
+ },
+ "1f9fa0fec9a4": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A audição também fornece informação ao condutor.",
+  "legal_reference": null
+ },
+ "669500ee3d94": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O campo visual é a área total vista olhando em frente sem mover a cabeça.",
+  "legal_reference": null
+ },
+ "d2dc860c979c": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Com pouca luz o campo de visão diminui.",
+  "legal_reference": null
+ },
+ "1de83ac4759c": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A visão estereoscópica permite avaliar distâncias.",
+  "legal_reference": null
+ },
+ "da65ced58068": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A visão é nítida no centro e difusa nas zonas laterais.",
+  "legal_reference": null
+ },
+ "5a28cbaf87c7": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Deve manter-se à direita, mesmo sem outros veículos.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "f5dde537660d": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A visão cromática é a capacidade de distinguir as cores.",
+  "legal_reference": null
+ },
+ "f1ce1b5ba8f8": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O álcool diminui a capacidade de previsão.",
+  "legal_reference": null
+ },
+ "9e0f31e7d7b3": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os peões idosos são utilizadores vulneráveis e exigem atenção especial.",
+  "legal_reference": "CE art. 1.º"
+ },
+ "299ca078a513": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os idosos são utilizadores vulneráveis e merecem atenção especial.",
+  "legal_reference": "CE art. 1.º"
+ },
+ "fc029da14538": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O condutor defensivo deve ter atenção especial ao peão idoso.",
+  "legal_reference": "CE art. 1.º"
+ },
+ "cf4a7c016dee": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Os velocípedes podem circular nas bermas se não perturbarem os peões.",
+  "legal_reference": "CE art. 6.º"
+ },
+ "71cdffa4a922": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "Os veículos bloqueados não são necessariamente rebocados.",
+  "legal_reference": "CE art. 163.º"
+ },
+ "76cda7fd880e": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "Existe um separador central: cada faixa de rodagem tem um sentido.",
+  "legal_reference": null
+ },
+ "17e792b6efff": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os sistemas de retenção para crianças são sempre obrigatórios nas condições legais.",
+  "legal_reference": "CE art. 55.º"
+ },
+ "0dc2fc700d8c": {
+  "answer": "c",
+  "confidence": 0.55,
+  "explanation": "O cinto de segurança é sempre obrigatório, mesmo quando se usa cadeira para crianças.",
+  "legal_reference": "CE art. 55.º"
+ },
+ "9be905c597c3": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Utilizadores vulneráveis são peões e condutores de velocípedes, sobretudo crianças, idosos, grávidas e pessoas com mobilidade reduzida ou deficiência.",
+  "legal_reference": "CE art. 1.º"
+ },
+ "b4406026f520": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Tranquilizantes e estimulantes podem afetar a capacidade de conduzir, mesmo receitados.",
+  "legal_reference": null
+ },
+ "11d768aa03b6": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A participação deve indicar o local exato, o número e estado das vítimas, os veículos envolvidos e as circunstâncias relevantes.",
+  "legal_reference": null
+ },
+ "38e1e2037e51": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os fatores da circulação rodoviária são o Homem, o veículo e a via.",
+  "legal_reference": null
+ },
+ "655c429f3daa": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os sistemas de retenção devem ser adequados ao tamanho e peso da criança.",
+  "legal_reference": "CE art. 55.º"
+ },
+ "8df6ce3ee02d": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Condutores de duas rodas são utentes vulneráveis.",
+  "legal_reference": null
+ },
+ "58b3a1f858f9": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Crianças com menos de 12 anos só vão à frente se não existirem cintos atrás ou banco traseiro.",
+  "legal_reference": "CE art. 55.º"
+ },
+ "a7e5161116fd": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Com chuva os peões podem ter comportamentos inesperados e distraídos.",
+  "legal_reference": null
+ },
+ "e3c76b88f3a5": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O peão com guarda-chuva pode comportar-se de forma inesperada.",
+  "legal_reference": null
+ },
+ "c0acf7b985c5": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "A via pública destina-se a peões, veículos e animais.",
+  "legal_reference": null
+ },
+ "3ca461dce7f2": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "A via parece ter um só sentido de trânsito.",
+  "legal_reference": null
+ },
+ "04aa0b370796": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Cada via de trânsito destina-se a uma só fila de veículos.",
+  "legal_reference": "CE art. 1.º"
+ },
+ "8262fd645d01": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Sem urgência, a ambulância não tem prioridade: cedo ao velocípede da direita e passo antes da ambulância.",
+  "legal_reference": "CE art. 29.º"
+ },
+ "267448f68eba": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A demarcação miriamétrica repete-se a cada 10 km.",
+  "legal_reference": "RST, sinais O3"
+ },
+ "0c874c3e1e78": {
+  "answer": "d",
+  "confidence": 0.95,
+  "explanation": "O sono diminui a capacidade de reação, a exatidão e a rapidez dos movimentos.",
+  "legal_reference": null
+ },
+ "83987f85f270": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "Quem vem da via com sinal STOP e o velocípede da via secundária devem ceder passagem.",
+  "legal_reference": "RST, sinal B2"
+ },
+ "66f30b38d8e3": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As crianças são imprevisíveis enquanto peões.",
+  "legal_reference": null
+ },
+ "9311bb89e468": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A inversão de marcha é proibida onde a visibilidade é insuficiente.",
+  "legal_reference": "CE art. 46.º"
+ },
+ "a458b41a1aa3": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "As bandas sonoras servem para alertar para vários perigos ou locais, não só escolas.",
+  "legal_reference": null
+ },
+ "b8ea1b33fdde": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Crianças até 10 anos podem circular nos passeios sem perturbar os peões.",
+  "legal_reference": "CE art. 6.º"
+ },
+ "26e0030db2f3": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "Por regra os peões transitam pelo lado direito.",
+  "legal_reference": null
+ },
+ "b39d7913798b": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Os peões podem ser sancionados por infrações ao Código da Estrada.",
+  "legal_reference": "CE art. 99.º"
+ },
+ "95e6f9718ffc": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Peões e velocípedes são utilizadores vulneráveis.",
+  "legal_reference": "CE art. 1.º"
+ },
+ "ddb41f25ac43": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Os utilizadores vulneráveis devem abster-se de atos que embaracem o trânsito, podendo incorrer em infração.",
+  "legal_reference": "CE art. 78.º"
+ },
+ "36ed05bbe50f": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A criança vai com o corpo fora do banco e braços fora; não há condições de segurança.",
+  "legal_reference": null
+ },
+ "24bdc5b2c635": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A distância lateral mínima é de 1,5 m.",
+  "legal_reference": "CE art. 38.º, n.º 3"
+ },
+ "867790bafd2b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A distância lateral mínima é de 1,5 m.",
+  "legal_reference": "CE art. 38.º, n.º 3"
+ },
+ "f6e3fe61b44b": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "É a atitude defensiva que deve estar sempre presente.",
+  "legal_reference": null
+ },
+ "d669bc2c39c6": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Há um peão na faixa de rodagem e a visibilidade é reduzida.",
+  "legal_reference": null
+ },
+ "7e4543c3176d": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Segmentos partidos causam consumo excessivo de óleo.",
+  "legal_reference": null
+ },
+ "f915b08e536d": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As crianças exigem atenção especial como peões.",
+  "legal_reference": null
+ },
+ "5561ac1581e6": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A estatura e o comportamento imprevisível das crianças exigem atenção especial.",
+  "legal_reference": null
+ },
+ "ce80768a3e4f": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "O peão circula no passeio, local correto.",
+  "legal_reference": null
+ },
+ "01d0413feeb1": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Sem sinalização, o velocípede vem da direita e tem prioridade.",
+  "legal_reference": "CE art. 29.º"
+ },
+ "0f55ec989062": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O idoso exige atenção especial independentemente do local.",
+  "legal_reference": null
+ },
+ "a4a6e15325af": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Deve estar atento ao comportamento dos peões.",
+  "legal_reference": null
+ },
+ "8b99f57db74c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Com chuva os peões podem estar desatentos.",
+  "legal_reference": null
+ },
+ "592e241b1f10": {
+  "answer": "c",
+  "confidence": 0.55,
+  "explanation": "Para não danificar o catalisador o consumo de óleo não deve exceder 1 litro por 1000 km.",
+  "legal_reference": null
+ }
+}

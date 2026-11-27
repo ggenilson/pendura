@@ -1,0 +1,602 @@
+{
+  "2ccac6e0981d": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O triângulo deve ser colocado a uma distância nunca inferior a 30 m da retaguarda do veículo, e não a 20 m.",
+    "legal_reference": "CE art. 88.º"
+  },
+  "80fd98b8b300": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O triângulo está bem colocado: deve ficar na posição vertical (perpendicular ao pavimento e ao eixo da via), bem visível.",
+    "legal_reference": "CE art. 88.º"
+  },
+  "5714a6eb6181": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O sinal indica uma zona de peões: o trânsito de veículos, incluindo velocípedes, é proibido.",
+    "legal_reference": "RST art. 24.º, sinal C2"
+  },
+  "ba3689847fb3": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "Trata-se de uma zona de peões, onde só é permitida a circulação de peões.",
+    "legal_reference": "RST art. 24.º, sinal C2"
+  },
+  "cde9ede36297": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "O sinal de trânsito proibido na zona de peões proíbe o trânsito a todos os veículos.",
+    "legal_reference": "RST art. 24.º, sinal C2"
+  },
+  "7cfe7701127e": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "O sinal proíbe o estacionamento na zona das 8 às 20 h; fora desse período, das 20 às 8 h, o estacionamento é permitido.",
+    "legal_reference": "RST art. 32.º, sinal G2a"
+  },
+  "4129f3929a68": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "O sinal indica a entrada numa zona de estacionamento proibido, com horário indicado.",
+    "legal_reference": "RST art. 32.º, sinal G2a"
+  },
+  "28f5f5c2d409": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "O sinal com a inscrição «zona» indica a entrada numa zona de estacionamento proibido.",
+    "legal_reference": "RST art. 32.º, sinal G2a"
+  },
+  "876e7e4991f0": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal STOP obriga a parar e a ceder a passagem a todos os veículos que transitem na via em que se vai entrar.",
+    "legal_reference": "RST art. 21.º, sinal B2"
+  },
+  "b5b0bd78b955": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "O sinal indica pavimento escorregadio; o que se exige é adaptar a velocidade à aderência, não afastar-se da berma.",
+    "legal_reference": "RST art. 19.º, sinal A5"
+  },
+  "afb2302e032d": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal de pavimento escorregadio obriga a adaptar a velocidade às condições de aderência do pavimento.",
+    "legal_reference": "RST art. 19.º, sinal A5"
+  },
+  "22d1de7cdc3b": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "O sinal indica uma sucessão de curvas perigosas, sendo a primeira à direita.",
+    "legal_reference": "RST art. 19.º, sinal A1c"
+  },
+  "b8a234bcbb14": {
+    "answer": "a",
+    "confidence": 0.85,
+    "explanation": "O sinal indica curva à direita e contracurva: sucessão de curvas perigosas, a primeira à direita.",
+    "legal_reference": "RST art. 19.º, sinal A1c"
+  },
+  "0b2cc68283b1": {
+    "answer": "c",
+    "confidence": 0.75,
+    "explanation": "Perante peões distraídos na faixa de rodagem, deve-se parar, avisá-los com o sinal sonoro para evitar perigo e esperar que saiam.",
+    "legal_reference": "CE art. 22.º"
+  },
+  "ee8b6303d543": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "Os peões circulam distraídos na faixa de rodagem; é preciso estar especialmente atento ao seu comportamento.",
+    "legal_reference": null
+  },
+  "612eeac9c0be": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "O sinal proíbe a paragem e o estacionamento de qualquer veículo, mesmo para a saída de passageiros.",
+    "legal_reference": "RST art. 24.º, sinal C16"
+  },
+  "0ea5d0baef3e": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "O sinal azul de obrigação indica o sentido obrigatório: mudar de direção à direita.",
+    "legal_reference": "RST art. 27.º, sinal D1a"
+  },
+  "d636657f2dda": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "Há que cumprir os dois sinais: parar no STOP e depois virar à direita, conforme o sentido obrigatório.",
+    "legal_reference": "RST art. 21.º, sinal B2"
+  },
+  "246041a2facd": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "O sinal com pontas laterais indica proibição de trânsito a veículos com largura superior a 2 m.",
+    "legal_reference": "RST art. 24.º, sinal C8"
+  },
+  "2394481638ed": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O sinal superior indica intersecção com via de veículos sobre carris (elétricos) e não deve ser usado nas passagens de nível.",
+    "legal_reference": "RST art. 19.º, sinal A28"
+  },
+  "18091c1f7b4e": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O sinal superior indica intersecção com via onde circulam veículos sobre carris.",
+    "legal_reference": "RST art. 19.º, sinal A28"
+  },
+  "53b610887382": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "Está-se sobre uma passagem para peões e com linha contínua no eixo; a sinalização não permite a inversão de marcha.",
+    "legal_reference": "CE art. 45.º"
+  },
+  "f7151a2855c5": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O triângulo de pré-sinalização de perigo avisa da presença de um veículo imobilizado na faixa de rodagem.",
+    "legal_reference": "CE art. 88.º"
+  },
+  "e141abc2780f": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "O triângulo deve estar a pelo menos 30 m da retaguarda do veículo imobilizado.",
+    "legal_reference": "CE art. 88.º"
+  },
+  "273b75e3a36c": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O triângulo é obrigatório sempre que o veículo fique imobilizado na faixa de rodagem ou na berma, de dia ou de noite.",
+    "legal_reference": "CE art. 88.º"
+  },
+  "d44957b9a5a1": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O triângulo deve ficar bem visível a uma distância de, pelo menos, 100 m.",
+    "legal_reference": "CE art. 88.º"
+  },
+  "c6997ac545ca": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "A linha contínua no eixo da via não pode ser pisada nem transposta, pelo que a inversão de marcha não é possível.",
+    "legal_reference": "RST art. 60.º, marca M1"
+  },
+  "eabd312f6c55": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "A linha contínua não pode ser pisada nem transposta.",
+    "legal_reference": "RST art. 60.º, marca M1"
+  },
+  "380116d861ae": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "O triângulo deve ser guardado na sua bolsa própria, protegido de danos.",
+    "legal_reference": null
+  },
+  "a0d3ba651eab": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "Sinalizar um acidente serve sobretudo para evitar que ocorram outros acidentes.",
+    "legal_reference": null
+  },
+  "5c67fc6ca63d": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "Mesmo tendo prioridade, deve-se agir defensivamente e parar se for preciso para evitar um acidente.",
+    "legal_reference": null
+  },
+  "5a6badaa1ca9": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "Os peões atravessam na passagem para peões; os condutores devem ceder-lhes a passagem.",
+    "legal_reference": "CE art. 103.º"
+  },
+  "65029bc47c8b": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "Deve-se manter o veículo parado até os peões terminarem a travessia.",
+    "legal_reference": "CE art. 103.º"
+  },
+  "96c69f3fcba4": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "Os peões atravessam na passagem para peões, delimitada pelas duas linhas transversais.",
+    "legal_reference": "CE art. 101.º"
+  },
+  "030bd8d2a921": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "O sinal de pré-sinalização de perigo tem de ser de modelo oficialmente aprovado.",
+    "legal_reference": "CE art. 88.º"
+  },
+  "60ba68209b94": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "A marcação amarela em quadrícula reforça a proibição de ficar imobilizado no centro da intersecção.",
+    "legal_reference": "RST art. 64.º, marca M17b"
+  },
+  "90cd7f782af5": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "Não se deve entrar na área marcada se for previsível ficar lá imobilizado; deve-se esperar que o veículo da frente avance.",
+    "legal_reference": "RST art. 64.º, marca M17b"
+  },
+  "7d1728a3068a": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O sinal SOS de fundo azul é um sinal de indicação.",
+    "legal_reference": "RST art. 34.º, sinal H15"
+  },
+  "08d9288bf2fb": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O sinal SOS indica um telefone de emergência situado a 300 m.",
+    "legal_reference": "RST art. 34.º, sinal H15"
+  },
+  "cb6a6e78a101": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "No eixo há uma linha mista com a linha descontínua do lado de quem circula, que por isso pode ser transposta.",
+    "legal_reference": "RST art. 60.º, marca M3"
+  },
+  "387abe9e073a": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "Uma linha contínua adjacente a uma linha descontínua forma uma linha mista.",
+    "legal_reference": "RST art. 60.º, marca M3"
+  },
+  "829470e94f8d": {
+    "answer": "a",
+    "confidence": 0.7,
+    "explanation": "A linha contínua não permite inverter aqui; o sinal azul, com o painel de direção, indica onde e como a manobra pode ser feita mais à frente.",
+    "legal_reference": "RST art. 34.º, sinal H27"
+  },
+  "88ae49977e48": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "O sinal azul quadrado é de informação: indica onde é possível inverter o sentido de marcha, sem obrigar a fazê-lo.",
+    "legal_reference": "RST art. 34.º, sinal H27"
+  },
+  "4004be42ca49": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "Uma criança atravessa a correr à frente do veículo; deve-se parar.",
+    "legal_reference": "CE art. 103.º"
+  },
+  "9fddf982575a": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "Duas luzes amarelas a acender alternadamente autorizam a passar, desde que com especial prudência.",
+    "legal_reference": "RST art. 71.º, sinal S7"
+  },
+  "9d0733ea83a1": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "Mesmo com luz verde, não se deve entrar no cruzamento se for previsível ficar nele imobilizado.",
+    "legal_reference": "CE art. 69.º"
+  },
+  "44c8a9e3b387": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "Os sinais luminosos prevalecem sobre os sinais verticais.",
+    "legal_reference": "CE art. 7.º"
+  },
+  "b8c2fc1fcf43": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "É proibido parar ou estacionar nas pontes.",
+    "legal_reference": "CE art. 49.º"
+  },
+  "1e126aeababf": {
+    "answer": "a",
+    "confidence": 0.8,
+    "explanation": "A ambulância circula com os avisadores luminosos ligados (em marcha de urgência), por isso deve-se ceder-lhe a passagem.",
+    "legal_reference": "CE art. 65.º"
+  },
+  "cd91c42d9e8d": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "Não há condições de visibilidade e segurança para ultrapassar; deve-se aguardar por um momento adequado.",
+    "legal_reference": "CE art. 38.º"
+  },
+  "222d82728f3c": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O sinal proíbe o estacionamento a partir do local onde está colocado.",
+    "legal_reference": "RST art. 24.º, sinal C15"
+  },
+  "b2428dbbc63b": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "O sinal com uma barra vermelha sobre fundo azul indica estacionamento proibido.",
+    "legal_reference": "RST art. 24.º, sinal C15"
+  },
+  "1b5fb1627984": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "Os peões circulam na faixa de rodagem; um condutor defensivo deve estar atento ao seu comportamento.",
+    "legal_reference": null
+  },
+  "22e3dc9ed3ed": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "Deve-se prever o comportamento dos peões e agir em conformidade.",
+    "legal_reference": null
+  },
+  "a378ed9e97aa": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "Com vento lateral forte, deve-se segurar o volante com firmeza e, se necessário, compensar virando para o lado de onde sopra o vento.",
+    "legal_reference": "RST art. 19.º, sinal A12"
+  },
+  "f0b60fbb0908": {
+    "answer": "b",
+    "confidence": 0.8,
+    "explanation": "O sinal de vento lateral mostra a manga a apontar para a direita, indicando vento predominante da esquerda para a direita.",
+    "legal_reference": "RST art. 19.º, sinal A12"
+  },
+  "ef0f9a807a43": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "Os veículos não podem circular nos passeios.",
+    "legal_reference": "CE art. 17.º"
+  },
+  "ea97f63c3bd2": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O sinal proíbe o trânsito a veículos com peso total superior a 3,5 t.",
+    "legal_reference": "RST art. 24.º, sinal C6"
+  },
+  "77e57dea6231": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "Com pavimento escorregadio, deve-se reduzir a velocidade e aumentar a distância de segurança.",
+    "legal_reference": "RST art. 19.º, sinal A5"
+  },
+  "7cf8f777ed2b": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal indica pavimento escorregadio.",
+    "legal_reference": "RST art. 19.º, sinal A5"
+  },
+  "6a5397ffa9a5": {
+    "answer": "a",
+    "confidence": 0.85,
+    "explanation": "O sinal indica o fim da proibição de ultrapassar; depois dele a ultrapassagem é possível, sinalizando a manobra e em segurança.",
+    "legal_reference": "RST art. 24.º, sinal C20c"
+  },
+  "69c1fc44b18d": {
+    "answer": "a",
+    "confidence": 0.55,
+    "explanation": "Aproxima-se um veículo em sentido contrário, pelo que não há condições para iniciar a ultrapassagem.",
+    "legal_reference": "CE art. 38.º"
+  },
+  "5d68cbe28861": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "Ao ultrapassar um velocípede, deve-se aumentar a distância lateral, pois é um veículo instável.",
+    "legal_reference": "CE art. 38.º"
+  },
+  "81ded13125fb": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "A luz amarela intermitente autoriza a passar, desde que com especial prudência.",
+    "legal_reference": "RST art. 71.º, sinal S5"
+  },
+  "5b0e68a0c0e1": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "A luz amarela fixa proíbe a entrada na zona regulada, salvo se já se estiver muito perto e não for possível parar em segurança.",
+    "legal_reference": "RST art. 69.º, sinal S1"
+  },
+  "353b93f57106": {
+    "answer": "c",
+    "confidence": 0.7,
+    "explanation": "No eixo há uma linha descontínua de aviso (traços com intervalos curtos) com uma seta de desvio que indica o regresso à direita.",
+    "legal_reference": "RST arts. 60.º e 63.º, marcas M4 e M16"
+  },
+  "5d0bf64d56da": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal azul com a estrada estilizada indica a entrada numa autoestrada.",
+    "legal_reference": "RST art. 34.º, sinal H24"
+  },
+  "b91ce21a1a0e": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "Ao entrar numa localidade, deve-se adequar a velocidade ao limite de 50 km/h e ter especial atenção aos peões.",
+    "legal_reference": "CE art. 24.º"
+  },
+  "3e438f24a43f": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "O sinal de via com prioridade com o painel mostra que a via com prioridade muda de direção, virando à direita.",
+    "legal_reference": "RST art. 21.º, sinal B3"
+  },
+  "1921580d0476": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal azul com o peão indica a localização de uma passagem para peões.",
+    "legal_reference": "RST art. 34.º, sinal H7"
+  },
+  "6ff919739f1f": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal de informação indica uma passagem para peões.",
+    "legal_reference": "RST art. 34.º, sinal H7"
+  },
+  "2842f395548c": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "O sinal de informação indica uma passagem para peões.",
+    "legal_reference": "RST art. 34.º, sinal H7"
+  },
+  "a9614e1bd595": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "O sinal (seta vermelha no sentido de quem circula) obriga a ceder a passagem aos veículos que transitem em sentido contrário no estreitamento.",
+    "legal_reference": "RST art. 21.º, sinal B5"
+  },
+  "0f9ff58a7440": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "O sinal indica a obrigação de ceder a passagem ao trânsito em sentido contrário no estreitamento.",
+    "legal_reference": "RST art. 21.º, sinal B5"
+  },
+  "67669a51de91": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "A sinalização de mensagem variável pode transmitir obrigações e proibições, condicionando o trânsito.",
+    "legal_reference": "RST art. 10.º"
+  },
+  "c81fdac8ba65": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "O sinal de 80 km/h inscrito na mensagem variável tem o mesmo valor de um sinal de proibição: o limite passa a ser 80 km/h.",
+    "legal_reference": "CE art. 7.º"
+  },
+  "7e70c6e3ecf2": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "Os sinais inscritos em sinalização de mensagem variável têm o mesmo significado que isolados e são obrigatórios.",
+    "legal_reference": "CE art. 7.º"
+  },
+  "1ac0babe8200": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "A linha contínua não pode ser pisada nem transposta.",
+    "legal_reference": "RST art. 60.º, marca M1"
+  },
+  "2544ada5d8a5": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "O sinal proíbe exceder 60 km/h: deve-se circular a velocidade igual ou inferior a 60 km/h.",
+    "legal_reference": "RST art. 24.º, sinal C13"
+  },
+  "5189662366bf": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O sinal C13 proíbe circular a velocidade superior a 60 km/h.",
+    "legal_reference": "RST art. 24.º, sinal C13"
+  },
+  "05068e267d0e": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O sinal indica a aproximação de uma rotunda, onde o trânsito se faz em sentido giratório e se cede a passagem.",
+    "legal_reference": "RST art. 21.º, sinal B7"
+  },
+  "8b8bdb299713": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "O sinal azul com as correntes riscadas indica o fim da obrigação de utilizar correntes de neve.",
+    "legal_reference": "RST art. 27.º, sinal D15"
+  },
+  "5496409ad656": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "O sinal indica que terminou a obrigação de circular com correntes de neve.",
+    "legal_reference": "RST art. 27.º, sinal D15"
+  },
+  "eb687b1d136d": {
+    "answer": "b",
+    "confidence": 0.8,
+    "explanation": "O sinal de vento lateral, com a manga virada para a direita, avisa de vento intenso vindo da esquerda; deve-se adaptar a velocidade.",
+    "legal_reference": "RST art. 19.º, sinal A12"
+  },
+  "ee8ab5ec3d0c": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "O sinal de congestionamento avisa de um troço com elevado volume de trânsito; deve-se adaptar a velocidade.",
+    "legal_reference": "RST art. 19.º, sinal A30"
+  },
+  "218563f96ef4": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "O sinal indica congestionamento.",
+    "legal_reference": "RST art. 19.º, sinal A30"
+  },
+  "cf1e9a917a43": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O sinal A30 indica a proximidade de um troço com elevado volume de trânsito.",
+    "legal_reference": "RST art. 19.º, sinal A30"
+  },
+  "ad24f70d23da": {
+    "answer": "a",
+    "confidence": 0.85,
+    "explanation": "O sinal sonoro só deve ser usado em caso de perigo iminente; aqui pode ser necessário para avisar as crianças.",
+    "legal_reference": "CE art. 22.º"
+  },
+  "35fa93adbe51": {
+    "answer": "c",
+    "confidence": 0.8,
+    "explanation": "Do lado de quem circula a linha mais próxima é contínua, por isso não se pode ultrapassar neste local.",
+    "legal_reference": "RST art. 60.º, marca M3"
+  },
+  "66d0569eb0a9": {
+    "answer": "a",
+    "confidence": 0.85,
+    "explanation": "A linha mais próxima é contínua: é proibido pisá-la ou transpô-la.",
+    "legal_reference": "RST art. 60.º, marcas M1 e M3"
+  },
+  "f76df63a0e20": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O sinal avisa da aproximação de uma passagem para peões: deve-se moderar a velocidade e parar se for necessário.",
+    "legal_reference": "RST art. 19.º, sinal A16a"
+  },
+  "6e00ebd79264": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "O sinal avisa da aproximação de uma passagem para peões; deve-se adequar a velocidade.",
+    "legal_reference": "RST art. 19.º, sinal A16a"
+  },
+  "83a935ead79f": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "Este sinal de perigo indica a aproximação de uma passagem para peões.",
+    "legal_reference": "RST art. 19.º, sinal A16a"
+  },
+  "a0f579808c60": {
+    "answer": "c",
+    "confidence": 0.7,
+    "explanation": "O sinal proíbe o acesso a peões, animais e veículos que não sejam automóveis ou motociclos, incluindo os veículos sem motor.",
+    "legal_reference": "RST art. 24.º, sinal C4e"
+  },
+  "647e363b3ad7": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "A decisão do condutor é sempre influenciada pela previsão que faz do que pode acontecer.",
+    "legal_reference": null
+  },
+  "be56ecf87c89": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "Os marcadores retrorrefletores complementam e reforçam a visibilidade das marcas rodoviárias.",
+    "legal_reference": "RST art. 67.º"
+  },
+  "8aeb9b13bc61": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "Deve-se tentar remover o veículo e, se não for possível, fazer com que o maquinista do comboio se aperceba do obstáculo, já fora do veículo.",
+    "legal_reference": "CE art. 68.º"
+  },
+  "658a715882b9": {
+    "answer": "a",
+    "confidence": 0.85,
+    "explanation": "Neste local vigora o sinal de proibição de exceder 50 km/h.",
+    "legal_reference": "RST art. 24.º, sinal C13"
+  },
+  "b70c0cd6927b": {
+    "answer": "a",
+    "confidence": 0.75,
+    "explanation": "O sinal de 50 km/h junto ao fim de localidade indica que, depois da localidade, o limite continua a ser 50 km/h.",
+    "legal_reference": "RST art. 24.º, sinal C13"
+  },
+  "5781d635a38d": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal proíbe exceder 30 km/h; não é uma velocidade recomendada.",
+    "legal_reference": "RST art. 24.º, sinal C13"
+  }
+}

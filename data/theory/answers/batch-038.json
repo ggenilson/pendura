@@ -1,0 +1,446 @@
+{
+ "c5522c8c330c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os gases de escape são nocivos para o ambiente e para a saúde humana.",
+  "legal_reference": null
+ },
+ "7fe089002cee": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As crianças são imprevisíveis, pelo que exigem atenção redobrada.",
+  "legal_reference": null
+ },
+ "082453bab318": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A visão fornece a maior parte da informação necessária à condução.",
+  "legal_reference": null
+ },
+ "2e80678aee06": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os peões são utentes vulneráveis e exigem atenção especial do condutor.",
+  "legal_reference": "CE art. 90.º n.º 2"
+ },
+ "ef37181f0f74": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Podem circular em paralelo, exceto com visibilidade reduzida ou intensidade de trânsito, e sem causar perigo ou embaraço.",
+  "legal_reference": "CE art. 90.º n.º 2"
+ },
+ "2fba79402a13": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Podem transportar crianças com menos de 7 anos em dispositivos especialmente adaptados.",
+  "legal_reference": "CE art. 91.º n.º 2 c)"
+ },
+ "2f78bdc53130": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "O veículo deve manter-se à direita, a não ser que tal comprometa a segurança dos peões.",
+  "legal_reference": "CE art. 13.º n.º 1"
+ },
+ "d1d1fecc4184": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O cinto é obrigatório para o condutor e todos os passageiros.",
+  "legal_reference": null
+ },
+ "d0e3f0d70954": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Os automóveis ligeiros atuais têm de ter cintos em todos os lugares.",
+  "legal_reference": null
+ },
+ "d39244420c7f": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Antes de recuar é preciso garantir visibilidade suficiente.",
+  "legal_reference": "CE art. 46.º"
+ },
+ "83c30c2ea8dd": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "O local parece uma lomba, onde é proibido inverter o sentido de marcha.",
+  "legal_reference": "CE art. 45.º n.º 1 a)"
+ },
+ "623f75c1384c": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Linhas transversais contínuas assinalam uma passagem para peões.",
+  "legal_reference": null
+ },
+ "ae77dbf1fc7b": {
+  "answer": "a",
+  "confidence": 0.4,
+  "explanation": "[verificar] Dentro das localidades pode usar-se a via mais conveniente ao destino.",
+  "legal_reference": "CE art. 14.º n.º 2"
+ },
+ "dbfad98baff7": {
+  "answer": "c",
+  "confidence": 0.4,
+  "explanation": "[verificar] Há três vias com sinalização de destino Sintra.",
+  "legal_reference": null
+ },
+ "27741638862d": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Aos serviços de socorro comunicam-se o local, as vítimas e o seu estado, e os veículos envolvidos.",
+  "legal_reference": null
+ },
+ "73a6170991c0": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O condutor deve identificar-se perante os restantes intervenientes e as autoridades.",
+  "legal_reference": "CE art. 89.º n.º 1"
+ },
+ "33320c0f8d78": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Se houver mortos ou feridos, o condutor deve aguardar no local o agente de autoridade.",
+  "legal_reference": "CE art. 89.º n.º 2"
+ },
+ "7345d8d956c8": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os idosos têm dificuldades ao entrar e sair do veículo, pelo que se deve ter atenção.",
+  "legal_reference": null
+ },
+ "730f4a060e4c": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Sem passeio, os peões devem usar a berma, não a faixa de rodagem.",
+  "legal_reference": "CE art. 99.º n.º 1"
+ },
+ "9fdaed27486f": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Existindo berma, os peões não transitam corretamente na faixa de rodagem.",
+  "legal_reference": "CE art. 99.º n.º 1"
+ },
+ "51d8a40cccd5": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "São utilizadores vulneráveis, não o contrário.",
+  "legal_reference": null
+ },
+ "2195d0896c3a": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O peão que impeça ou embarace o trânsito pode ser sancionado.",
+  "legal_reference": "CE art. 99.º"
+ },
+ "e3a6a9354d82": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O bom estado físico e psicológico traz mais atenção e reflexos mais rápidos.",
+  "legal_reference": null
+ },
+ "56586f3828be": {
+  "answer": "a",
+  "confidence": 0.45,
+  "explanation": "O velocípede deve transitar pelo lado direito da via de trânsito.",
+  "legal_reference": "CE art. 90.º n.º 3"
+ },
+ "01f4d091e4bb": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os peões são vulneráveis e podem ter comportamentos imprevisíveis.",
+  "legal_reference": null
+ },
+ "875bd9a8d29c": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Na faixa de rodagem os peões circulam pela esquerda, mas aqui estão na pista especial.",
+  "legal_reference": "CE art. 100.º n.º 2"
+ },
+ "9c4ea35a96dc": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "Sem passeio, os peões podem utilizar a pista especial.",
+  "legal_reference": "CE art. 78.º n.º 4"
+ },
+ "1125588144ad": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O veículo é uma cadeira de rodas, equiparada a peão.",
+  "legal_reference": "CE art. 104.º"
+ },
+ "da99ab6f17b9": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O ser humano é utente da via como condutor e como peão.",
+  "legal_reference": null
+ },
+ "adfbc7493d53": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Todos os utentes podem contribuir para reduzir os acidentes.",
+  "legal_reference": null
+ },
+ "84ed84048223": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "O cilindro de duplo efeito atua nos dois sentidos.",
+  "legal_reference": null
+ },
+ "75954b631dd1": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "O peão está fora da faixa de rodagem, na berma.",
+  "legal_reference": "CE art. 99.º n.º 1"
+ },
+ "ab1a0ecd7079": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Os peões só transitam na faixa de rodagem se não houver passeio ou berma.",
+  "legal_reference": "CE art. 99.º n.º 2 b)"
+ },
+ "a53021193c68": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "As crianças têm pequena estatura e ficam menos visíveis.",
+  "legal_reference": null
+ },
+ "b56d4d14a9d7": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A inibição de conduzir cumpre-se em dias seguidos.",
+  "legal_reference": "CE art. 147.º n.º 5"
+ },
+ "7f5f1e0457d3": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Os motores a dois tempos podem ter arrefecimento líquido.",
+  "legal_reference": null
+ },
+ "03e2cdecacea": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os peões exigem sempre atenção especial.",
+  "legal_reference": null
+ },
+ "49f9827c1aed": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As crianças bem transportadas, com sistema de retenção, sofrem menos lesões.",
+  "legal_reference": "CE art. 55.º"
+ },
+ "74a810952a72": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os educadores alertam as crianças como utentes da via pública.",
+  "legal_reference": null
+ },
+ "7fe2013c3941": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A presença de crianças exige atenção ao comportamento dos peões.",
+  "legal_reference": null
+ },
+ "556252818d77": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "A imagem mostra várias vias no mesmo sentido.",
+  "legal_reference": null
+ },
+ "3dd9ea4d69a4": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A lotação inclui todas as pessoas que o veículo pode transportar, condutor incluído.",
+  "legal_reference": null
+ },
+ "d3b3d793a69a": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Berma é a superfície lateral não especialmente destinada ao trânsito de veículos.",
+  "legal_reference": null
+ },
+ "9c88df59949c": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "[verificar] A linha à esquerda parece contínua, separando os sentidos.",
+  "legal_reference": null
+ },
+ "692e8ecb2b8e": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O condutor deve garantir o transporte seguro com o sistema de retenção adequado.",
+  "legal_reference": "CE art. 55.º"
+ },
+ "6c1c953ea011": {
+  "answer": "c",
+  "confidence": 0.5,
+  "explanation": "Regra geral, as crianças vão atrás; à frente só com idade superior a 12 anos.",
+  "legal_reference": "CE art. 55.º"
+ },
+ "6608f94718f6": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "O banco traseiro não parece pronto, pelo que não se deve iniciar a marcha.",
+  "legal_reference": "CE art. 55.º"
+ },
+ "8f46dd514a9a": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Crianças, idosos, grávidas e pessoas com mobilidade reduzida são utilizadores vulneráveis.",
+  "legal_reference": null
+ },
+ "f76de742e521": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Regra geral o banco da frente só se usa com mais de 12 anos.",
+  "legal_reference": "CE art. 55.º"
+ },
+ "9b9d558c276f": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "As crianças devem usar o cinto ou sistema de retenção adequado.",
+  "legal_reference": "CE art. 55.º"
+ },
+ "3a619be5cca9": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Uma criança desta idade deve ir no banco de trás.",
+  "legal_reference": "CE art. 55.º n.º 2"
+ },
+ "1fa9bec763a8": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Quem usa patins ou trotinetas deve usar as pistas de velocípedes.",
+  "legal_reference": "CE art. 78.º n.º 5"
+ },
+ "b83675ef96a3": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Os peões só usam pistas especiais quando não há locais destinados a eles.",
+  "legal_reference": "CE art. 78.º n.º 4"
+ },
+ "f9572031e38c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "8% corresponde a 8 m de descida em cada 100 m.",
+  "legal_reference": null
+ },
+ "5e0465957069": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Havendo feridos, o condutor deve aguardar no local.",
+  "legal_reference": "CE art. 89.º n.º 2"
+ },
+ "5f80a07fa2dd": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Havendo feridos, o condutor deve aguardar o agente de autoridade.",
+  "legal_reference": "CE art. 89.º n.º 2"
+ },
+ "5da9e7d11092": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Deve avaliar-se consciência, respiração, hemorragias e fraturas.",
+  "legal_reference": null
+ },
+ "775ea02a580d": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Deve aguardar-se a passagem do ciclista antes de avançar.",
+  "legal_reference": null
+ },
+ "bce65d462b6c": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Estas crianças devem usar sistema de retenção homologado.",
+  "legal_reference": "CE art. 55.º n.º 1"
+ },
+ "91c3ff605ccf": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O sistema de retenção aplica-se a crianças com menos de 12 anos e menos de 135 cm.",
+  "legal_reference": "CE art. 55.º n.º 1"
+ },
+ "a9ee73f9ad5c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Aplica-se a menos de 12 anos e altura inferior a 135 cm.",
+  "legal_reference": "CE art. 55.º n.º 1"
+ },
+ "455846b75c51": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "A imagem mostra dois sentidos de trânsito.",
+  "legal_reference": null
+ },
+ "049cafe8fd15": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os peões devem atravessar com calma e atenção.",
+  "legal_reference": null
+ },
+ "6db3065683a7": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Os peões devem sempre certificar-se de que podem atravessar sem perigo.",
+  "legal_reference": null
+ },
+ "1f73c76a55cd": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "A imagem parece mostrar três vias no mesmo sentido.",
+  "legal_reference": null
+ },
+ "fabfdb565762": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As crianças podem atravessar inesperadamente.",
+  "legal_reference": null
+ },
+ "50edc3f763db": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "A imagem mostra três vias de trânsito.",
+  "legal_reference": null
+ },
+ "fea94629e1dc": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As crianças são sempre utentes vulneráveis.",
+  "legal_reference": null
+ },
+ "40cceabce665": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Deve estar-se atento aos peões em todas as situações.",
+  "legal_reference": null
+ },
+ "0ac8be5ea16b": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O idoso pode não ter reparado no veículo.",
+  "legal_reference": null
+ },
+ "3596797a0687": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As pessoas com deficiência exigem consideração especial.",
+  "legal_reference": null
+ },
+ "04d1138761ec": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Tem incapacidade física e circula na faixa de rodagem.",
+  "legal_reference": null
+ },
+ "354e1eac00be": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A tração animal não é equiparada ao trânsito de peões.",
+  "legal_reference": "CE art. 104.º"
+ },
+ "cde0c50605ab": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O peão não usa a passagem de peões próxima.",
+  "legal_reference": "CE art. 101.º"
+ }
+}

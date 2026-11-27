@@ -1,0 +1,271 @@
+{
+  "type": "FeatureCollection",
+  "examCenter": {
+    "id": "porto-example-center",
+    "name": "[Centro de exame de exemplo]",
+    "district": "Porto",
+    "lat": 41.15,
+    "lng": -8.61,
+    "placeholder": true,
+    "name_en": "[Sample exam centre]"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "p1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.602,
+          41.156
+        ]
+      },
+      "properties": {
+        "kind": "point",
+        "type": "multi_lane_roundabout",
+        "name": "[Ponto de exemplo 1]",
+        "description": "Rotunda com duas vias à entrada.",
+        "tip": "Escolhe a via conforme a saída e sinaliza antes de sair.",
+        "stage": 5,
+        "name_en": "[Sample spot 1]",
+        "description_en": "Roundabout with two lanes on entry.",
+        "tip_en": "Pick the lane for your exit and signal before leaving."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "p2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.616,
+          41.159
+        ]
+      },
+      "properties": {
+        "kind": "point",
+        "type": "mini_roundabout",
+        "name": "[Ponto de exemplo 2]",
+        "description": "Mini-rotunda numa rua estreita.",
+        "tip": "Abranda cedo e confirma quem já está na rotunda.",
+        "stage": 5,
+        "name_en": "[Sample spot 2]",
+        "description_en": "Mini-roundabout on a narrow street.",
+        "tip_en": "Slow down early and check who is already on the roundabout."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "p3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.598,
+          41.146
+        ]
+      },
+      "properties": {
+        "kind": "point",
+        "type": "uncontrolled_junction",
+        "name": "[Ponto de exemplo 3]",
+        "description": "Cruzamento sem sinalização.",
+        "tip": "Abranda e confirma a prioridade antes de avançar.",
+        "stage": 4,
+        "name_en": "[Sample spot 3]",
+        "description_en": "Unmarked junction.",
+        "tip_en": "Slow down and check priority before pulling out."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "p4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.621,
+          41.144
+        ]
+      },
+      "properties": {
+        "kind": "point",
+        "type": "uphill_stop",
+        "name": "[Ponto de exemplo 4]",
+        "description": "STOP no fim de uma subida.",
+        "tip": "Para por completo e prepara o arranque em subida.",
+        "stage": 2,
+        "name_en": "[Sample spot 4]",
+        "description_en": "STOP at the top of a hill.",
+        "tip_en": "Come to a full stop and prepare a hill start."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "p5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.607,
+          41.138
+        ]
+      },
+      "properties": {
+        "kind": "point",
+        "type": "dangerous_crossing",
+        "name": "[Ponto de exemplo 5]",
+        "description": "Passadeira com pouca visibilidade.",
+        "tip": "Antecipa e abranda: pode aparecer um peão.",
+        "stage": 4,
+        "name_en": "[Sample spot 5]",
+        "description_en": "Crossing with poor visibility.",
+        "tip_en": "Anticipate and slow down: a pedestrian may appear."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "p6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.625,
+          41.152
+        ]
+      },
+      "properties": {
+        "kind": "point",
+        "type": "hidden_sign",
+        "name": "[Ponto de exemplo 6]",
+        "description": "Sinal tapado por árvores.",
+        "tip": "Olha com antecedência e reduz a velocidade.",
+        "stage": 3,
+        "name_en": "[Sample spot 6]",
+        "description_en": "Sign hidden by trees.",
+        "tip_en": "Look ahead early and reduce speed."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "p7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.593,
+          41.161
+        ]
+      },
+      "properties": {
+        "kind": "point",
+        "type": "road_narrowing",
+        "name": "[Ponto de exemplo 7]",
+        "description": "Estreitamento da via.",
+        "tip": "Confirma quem tem prioridade no estreitamento.",
+        "stage": 3,
+        "name_en": "[Sample spot 7]",
+        "description_en": "Road narrowing.",
+        "tip_en": "Check who has priority at the narrowing."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "p8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.613,
+          41.166
+        ]
+      },
+      "properties": {
+        "kind": "point",
+        "type": "school_zone",
+        "name": "[Ponto de exemplo 8]",
+        "description": "Zona escolar.",
+        "tip": "Velocidade reduzida e atenção redobrada aos peões.",
+        "stage": 7,
+        "name_en": "[Sample spot 8]",
+        "description_en": "School zone.",
+        "tip_en": "Low speed and extra attention to pedestrians."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "r1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -8.621,
+            41.144
+          ],
+          [
+            -8.625,
+            41.152
+          ],
+          [
+            -8.616,
+            41.159
+          ],
+          [
+            -8.613,
+            41.166
+          ],
+          [
+            -8.602,
+            41.156
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "route",
+        "name": "[Percurso de exemplo A]",
+        "distanceM": 6200,
+        "durationS": 1500,
+        "pointIds": [
+          "p4",
+          "p6",
+          "p2",
+          "p8",
+          "p1"
+        ],
+        "name_en": "[Sample route A]"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "r2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -8.607,
+            41.138
+          ],
+          [
+            -8.598,
+            41.146
+          ],
+          [
+            -8.593,
+            41.161
+          ],
+          [
+            -8.602,
+            41.156
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "route",
+        "name": "[Percurso de exemplo B]",
+        "distanceM": 7800,
+        "durationS": 1800,
+        "pointIds": [
+          "p5",
+          "p3",
+          "p7",
+          "p1"
+        ],
+        "name_en": "[Sample route B]"
+      }
+    }
+  ]
+}

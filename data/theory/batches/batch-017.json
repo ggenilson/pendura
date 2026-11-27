@@ -1,0 +1,2202 @@
+[
+ {
+  "id": "fd96aea9ffca",
+  "text": "Posso inverter o sentido de marcha no próximo entroncamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, é proibido inverter sentido de marcha em todos os entroncamentos."
+   },
+   {
+    "key": "b",
+    "text": "Não, a manobra é proibida."
+   }
+  ],
+  "image": "data/theory/images/f49b12cef411bd62.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "6759b609826e",
+  "text": "A manobra de marcha atrás é proibida em todos os entroncamentos. Concorda com a afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, a marcha atrás é proibida em todos os entroncamentos de visibilidade reduzida."
+   },
+   {
+    "key": "b",
+    "text": "Sim, a marcha atrás é proibida em todos os entroncamentos."
+   }
+  ],
+  "image": "data/theory/images/f49b12cef411bd62.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "8781730e6a02",
+  "text": "Como devo proceder para mudar de direcção à direita no próximo entroncamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aproximar-me do eixo da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Aproximar-me do limite direito da faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/f632774a4a311a59.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "c41a2094c539",
+  "text": "Devo saber que, nos automóveis, a utilização do cinto de segurança é obrigatória:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas para o condutor e passageiro transportado no banco da frente."
+   },
+   {
+    "key": "b",
+    "text": "Apenas dentro das localidades."
+   },
+   {
+    "key": "c",
+    "text": "Para todos os ocupantes."
+   }
+  ],
+  "image": "data/theory/images/03ad4d31807e958f.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "875a9dab9140",
+  "text": "Os sistemas de retenção só devem ser utilizados em viagens longas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, em viagens com mais de 50 km."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque os sistemas de retenção nem são obrigatórios."
+   },
+   {
+    "key": "c",
+    "text": "Não, os sistemas de retenção são sempre obrigatórios."
+   }
+  ],
+  "image": "data/theory/images/16f93e05ca8729c5.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "17c2f12f4932",
+  "text": "A responsabilidade pela correcta utilização dos equipamentos de retenção para menores é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Do condutor."
+   },
+   {
+    "key": "b",
+    "text": "Dos pais."
+   },
+   {
+    "key": "c",
+    "text": "Dos tutores."
+   }
+  ],
+  "image": "data/theory/images/1802b3a94d8e68fe.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "7bb7fdd468e9",
+  "text": "Quem é responsável quando um menor não utiliza equipamento de retenção?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O condutor."
+   },
+   {
+    "key": "b",
+    "text": "Os pais, ainda que não sejam os condutores do veículo."
+   },
+   {
+    "key": "c",
+    "text": "O menor, desde que tenha tido formação rodoviária na escola."
+   }
+  ],
+  "image": "data/theory/images/1802b3a94d8e68fe.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "754b6ac8561a",
+  "text": "A não utilização do cinto de segurança por passageiros menores, é uma infracção da responsabilidade:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Do proprietário do veículo."
+   },
+   {
+    "key": "b",
+    "text": "Do condutor, só no caso de ser progenitor dos passageiros."
+   },
+   {
+    "key": "c",
+    "text": "Do condutor."
+   }
+  ],
+  "image": "data/theory/images/1c83d3346843d180.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "20638f220bfd",
+  "text": "É obrigatória a utilização do cinto de segurança:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Dentro e fora das localidades."
+   },
+   {
+    "key": "b",
+    "text": "Somente dentro das localidades."
+   },
+   {
+    "key": "c",
+    "text": "Somente fora das localidades."
+   }
+  ],
+  "image": "data/theory/images/3ad93b935f426c2c.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "d48a5b811d70",
+  "text": "No habitáculo do automóvel e antes de iniciar a marcha, o condutor deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Regular os espelhos retrovisores e de seguida o banco/assento;"
+   },
+   {
+    "key": "b",
+    "text": "Regular o banco/assento e de seguida os espelhos retrovisores;"
+   },
+   {
+    "key": "c",
+    "text": "Colocar o cinto de segurança, regular os espelhos retrovisores e de seguida o banco/assento."
+   }
+  ],
+  "image": "data/theory/images/3ef4ac224a4096a0.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "06fcea42eda9",
+  "text": "Deve utilizar o colete retro-reflector, quem procede à remoção do veículo, no caso de imobilização do veículo na faixa de rodagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não. Só o condutor do veículo está obrigado a utilizar o colete retro- reflector."
+   },
+   {
+    "key": "b",
+    "text": "Sim, quem procede à remoção do veículo para fora da faixa de rodagem também deve utilizar o colete retro-reflector."
+   }
+  ],
+  "image": "data/theory/images/603112031fb5336f.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "a3c1dbb9574b",
+  "text": "O cinto de segurança deve ser considerado um elemento de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Segurança activa."
+   },
+   {
+    "key": "b",
+    "text": "Segurança passiva."
+   }
+  ],
+  "image": "data/theory/images/74b29c1f2aaba3d6.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "7b4658e49177",
+  "text": "A responsabilidade pelo não uso do cinto de segurança por um menor recai sobre:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O condutor."
+   },
+   {
+    "key": "b",
+    "text": "O menor."
+   },
+   {
+    "key": "c",
+    "text": "O tutor ou pais do menor."
+   }
+  ],
+  "image": "data/theory/images/8dd41a6f3f0dc451.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "faab6b70ddf9",
+  "text": "Os ocupantes dum automóvel de mercadorias com 5000 Kg de peso bruto e equipado com cintos de segurança, devem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Utilizar os cintos de segurança, somente quando circulem fora das localidades;"
+   },
+   {
+    "key": "b",
+    "text": "Utilizar os cintos de segurança, somente quando circulem em auto- estrada;"
+   },
+   {
+    "key": "c",
+    "text": "Utilizar os cintos de segurança, sempre que o veículo circule na via pública."
+   }
+  ],
+  "image": "data/theory/images/a009d330e9e905dd.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "da0cf32e07ca",
+  "text": "A almofada de ar (airbag) é obrigatória em todos os automóveis ligeiros.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/a9ea45c951d9c280.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "f1d484adc4d9",
+  "text": "O airbag é um elemento de segurança:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Activa."
+   },
+   {
+    "key": "b",
+    "text": "Passiva."
+   }
+  ],
+  "image": "data/theory/images/a9ea45c951d9c280.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "2ce8abcd181b",
+  "text": "A almofada de ar frontal (airbag) é um elemento de segurança?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, segurança passiva."
+   },
+   {
+    "key": "b",
+    "text": "Sim, segurança activa."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/a9ea45c951d9c280.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "5c1071455d0a",
+  "text": "A não utilização de cinto de segurança por passageiro do veículo é sancionada com coima.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/bead069ee9ab9876.jpeg",
+  "topics": [
+   "safety_equipment",
+   "law_fines"
+  ]
+ },
+ {
+  "id": "7ce38bdf27c5",
+  "text": "Deve utilizar o colete retro-reflector, quem procede à remoção da carga, no caso de imobilização do veículo na faixa de rodagem.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/f01400c0932e29da.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "336576eff66d",
+  "text": "Se o passageiro transportado no banco da frente não utilizar o cinto de segurança, a responsabilidade é, por regra:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Do próprio passageiro."
+   },
+   {
+    "key": "b",
+    "text": "Do condutor do veículo."
+   },
+   {
+    "key": "c",
+    "text": "Do proprietário do veículo."
+   }
+  ],
+  "image": "data/theory/images/f2a83d3034c86094.jpeg",
+  "topics": [
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "ba901c82bc1d",
+  "text": "O que significa o sinal triangular:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Trânsito proibido a peões."
+   },
+   {
+    "key": "b",
+    "text": "Lugar onde só podem transitar peões."
+   },
+   {
+    "key": "c",
+    "text": "Aproximação de passagem de peões."
+   }
+  ],
+  "image": "data/theory/images/00973e2599813e9b.jpeg",
+  "topics": [
+   "signs",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "9239f1b93b7a",
+  "text": "Nesta situação como devo proceder?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar com precaução ainda que os peões não possam atravessar a via."
+   },
+   {
+    "key": "b",
+    "text": "Parar, pois, neste local existe uma passagem de peões."
+   },
+   {
+    "key": "c",
+    "text": "Ceder passagem aos peões que não tenham iniciado a travessia apesar da luz verde."
+   }
+  ],
+  "image": "data/theory/images/00973e2599813e9b.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "6c7272c1c9d8",
+  "text": "O sinal triangular adverte-me para a aproximação de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Uma via destinada exclusivamente ao trânsito de peões."
+   },
+   {
+    "key": "b",
+    "text": "Um local frequentado por crianças."
+   },
+   {
+    "key": "c",
+    "text": "Uma passagem para peões."
+   }
+  ],
+  "image": "data/theory/images/00973e2599813e9b.jpeg",
+  "topics": [
+   "signs",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "7dc00a6b7adc",
+  "text": "Perante o sinal, um peão pode atravessar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sem se certificar que o pode fazer."
+   },
+   {
+    "key": "b",
+    "text": "Se houver pouco trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Depois de verificar que o pode fazer em segurança."
+   }
+  ],
+  "image": "data/theory/images/00fe0ed317e7e2b9.jpeg",
+  "topics": [
+   "signs",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "1f9a8bae5497",
+  "text": "Perante a linha contínua amarela junto ao limite direito da faixa de rodagem, fico a saber que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "É proibido estacionar, podendo apenas parar na berma."
+   },
+   {
+    "key": "b",
+    "text": "A paragem e o estacionamento devem fazer-se fora da faixa de rodagem, porque não circulo numa localidade."
+   },
+   {
+    "key": "c",
+    "text": "É proibido parar ou estacionar."
+   }
+  ],
+  "image": "data/theory/images/010252e32163867e.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "b41028eb0f73",
+  "text": "A linha contínua amarela junto ao limite direito da faixa de rodagem indica-me:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Que é proibido parar ou estacionar."
+   },
+   {
+    "key": "b",
+    "text": "Que posso parar mas não estacionar."
+   },
+   {
+    "key": "c",
+    "text": "Que posso parar apenas pelo tempo estritamente necessário para a entrada ou saída de passageiros."
+   }
+  ],
+  "image": "data/theory/images/010252e32163867e.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "f83b514f1e28",
+  "text": "Após o sinal, posso circular a 70 Km/h?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, face à sinalização existente."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que o possa fazer em segurança."
+   },
+   {
+    "key": "c",
+    "text": "Sim, uma vez que existem duas filas de trânsito no mesmo sentido."
+   }
+  ],
+  "image": "data/theory/images/01046a1bd038acaa.jpeg",
+  "topics": [
+   "signs",
+   "speed"
+  ]
+ },
+ {
+  "id": "016cd8e811b4",
+  "text": "Pretendo ultrapassar o veículo que segue à minha frente. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumentar a velocidade e realizar a manobra de imediato."
+   },
+   {
+    "key": "b",
+    "text": "Aguardar que o condutor da frente realize a manobra."
+   },
+   {
+    "key": "c",
+    "text": "Utilizar os sinais sonoros, para advertir o condutor da frente."
+   }
+  ],
+  "image": "data/theory/images/01046a1bd038acaa.jpeg",
+  "topics": [
+   "signs",
+   "speed",
+   "overtaking"
+  ]
+ },
+ {
+  "id": "cfc40adcd30a",
+  "text": "Perante as marcas rodoviárias à minha esquerda, fico a saber que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "É proibido parar ou estacionar na área por elas abrangida."
+   },
+   {
+    "key": "b",
+    "text": "É proibido estacionar na área por elas abrangida a não ser para a realização de manobras que manifestamente não apresentem perigo."
+   },
+   {
+    "key": "c",
+    "text": "É proibido parar ou estacionar na área por elas abrangida a não ser para a realização de manobras que manifestamente não apresentem perigo."
+   }
+  ],
+  "image": "data/theory/images/0107ad3c29c3a129.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "f896979cb70a",
+  "text": "Como se designam as marcas rodoviárias à minha esquerda?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Raias oblíquas."
+   },
+   {
+    "key": "b",
+    "text": "Bandas cromáticas"
+   },
+   {
+    "key": "c",
+    "text": "Marcas de segurança."
+   }
+  ],
+  "image": "data/theory/images/0107ad3c29c3a129.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "f6a1fcac94d1",
+  "text": "Ao circular neste local devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Moderar a velocidade e parar se necessário."
+   },
+   {
+    "key": "b",
+    "text": "Moderar a velocidade e utilizar os sinais sonoros."
+   },
+   {
+    "key": "c",
+    "text": "Aumentar um pouco a velocidade para não ter necessidade de parar."
+   }
+  ],
+  "image": "data/theory/images/010fd3059739a5b3.jpeg",
+  "topics": [
+   "signs",
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "6fc2807d91f7",
+  "text": "A ordem dada pelo agente regulador de trânsito prevalece, sobre todas as outras regras e sinais de trânsito.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/0142f272745a4c7a.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "f4161511ca92",
+  "text": "Perante o sinal do agente, os condutores que se apresentam na intersecção, à minha direita, devem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar."
+   },
+   {
+    "key": "b",
+    "text": "Parar."
+   },
+   {
+    "key": "c",
+    "text": "Abrandar."
+   }
+  ],
+  "image": "data/theory/images/0142f272745a4c7a.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "2453bd61b968",
+  "text": "Estou perante um sinal de indicação.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/014a7ab487f920f7.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "a333a639f65e",
+  "text": "O que devo fazer nesta intersecção?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar rapidamente. Eu tenho o direito de avançar."
+   },
+   {
+    "key": "b",
+    "text": "Utilizar os sinais sonoros, para que o outro condutor recorra à marcha atrás."
+   },
+   {
+    "key": "c",
+    "text": "Avançar com precaução, permitindo assim que o outro condutor termine a intersecção."
+   }
+  ],
+  "image": "data/theory/images/017f8b591c770e5b.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "7e22c435d1cf",
+  "text": "O condutor do veículo preto encontrou um sinal de cedência de passagem. O que devo fazer?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aguardar que o condutor avance porque já se encontra muito à frente."
+   },
+   {
+    "key": "b",
+    "text": "Utilizar os sinais sonoros, para advertir o outro condutor da minha presença."
+   },
+   {
+    "key": "c",
+    "text": "Avançar, porque tenho sempre o direito de avançar."
+   }
+  ],
+  "image": "data/theory/images/017f8b591c770e5b.jpeg",
+  "topics": [
+   "signs",
+   "priority"
+  ]
+ },
+ {
+  "id": "290a405a82e3",
+  "text": "Perante este sinal estou obrigado a moderar a velocidade do meu veículo. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/019d121b255484b7.jpeg",
+  "topics": [
+   "signs",
+   "speed"
+  ]
+ },
+ {
+  "id": "c926fc850dae",
+  "text": "O sinal de perigo dá indicação aos condutores:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Da proximidade de sinalização luminosa."
+   },
+   {
+    "key": "b",
+    "text": "Que a sinalização luminosa não está a funcionar."
+   },
+   {
+    "key": "c",
+    "text": "Da proximidade de uma passagem de nível."
+   }
+  ],
+  "image": "data/theory/images/019d121b255484b7.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "7a2f999ad84a",
+  "text": "Pretendo seguir em frente e o condutor do veículo de tracção animal vai mudar de direcção à esquerda. O que devo fazer?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo aguardar que o outro condutor termine a manobra, porque não posso ultrapassar pela direita."
+   },
+   {
+    "key": "b",
+    "text": "Devo ultrapassar o outro condutor pela direita, porque tenho espaço livre."
+   },
+   {
+    "key": "c",
+    "text": "Devo utilizar os sinais sonoros, para que o outro condutor se aperceba da minha presença e aumente a velocidade."
+   }
+  ],
+  "image": "data/theory/images/01b497372dffb516.jpeg",
+  "topics": [
+   "signs",
+   "speed",
+   "overtaking",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "2f5569932194",
+  "text": "Como devo proceder na presença deste sinal vertical?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Fazer uso dos sinais sonoros para alertar o condutor dos animais da minha presença."
+   },
+   {
+    "key": "b",
+    "text": "Virar na próxima intersecção para evitar a proximidade com os animais."
+   },
+   {
+    "key": "c",
+    "text": "Prestar atenção e moderar especialmente a velocidade."
+   }
+  ],
+  "image": "data/theory/images/01dad88d338158bf.jpeg",
+  "topics": [
+   "signs",
+   "speed"
+  ]
+ },
+ {
+  "id": "52201c9b4bcd",
+  "text": "Qual o significado do sinal vertical?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Início de reserva natural."
+   },
+   {
+    "key": "b",
+    "text": "Pista para gado em manada."
+   },
+   {
+    "key": "c",
+    "text": "Entrada em zona de pastagem."
+   },
+   {
+    "key": "d",
+    "text": "Animais sem condutor."
+   }
+  ],
+  "image": "data/theory/images/01dad88d338158bf.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "aeafbca63f1f",
+  "text": "Perante a sinalização que se encontra no pavimento devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Passar para a via de trânsito da esquerda em segurança."
+   },
+   {
+    "key": "b",
+    "text": "Virar obrigatoriamente à esquerda."
+   }
+  ],
+  "image": "data/theory/images/01dfb15d69db0e9f.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "7aaefe7f7cac",
+  "text": "Perante o local indicado pelo sinal, não posso estacionar a menos de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "30 metros"
+   },
+   {
+    "key": "b",
+    "text": "25 metros antes da paragem"
+   },
+   {
+    "key": "c",
+    "text": "5 metros para a frente e 25 metros para trás ."
+   }
+  ],
+  "image": "data/theory/images/01f00b2ab55348ef.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "d72c8d826ad9",
+  "text": "O sinal de paragem de transporte colectivo, deverá estar colocado:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A 15 metros do local de paragem."
+   },
+   {
+    "key": "b",
+    "text": "A 3 metros do local de paragem."
+   },
+   {
+    "key": "c",
+    "text": "No local exacto do local de paragem."
+   }
+  ],
+  "image": "data/theory/images/01f00b2ab55348ef.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "4c332eb7de66",
+  "text": "O sinal indica:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Paragem de veículos de transporte colectivo de passageiros."
+   },
+   {
+    "key": "b",
+    "text": "Paragem de transportes colectivos de passageiros que transitam sobre carris."
+   },
+   {
+    "key": "c",
+    "text": "Paragem de veículos afectos ao transporte de crianças."
+   }
+  ],
+  "image": "data/theory/images/01f00b2ab55348ef.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "00c06f374d1b",
+  "text": "Perante este sinal posso ultrapassar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/01f4f28a4920e76a.jpeg",
+  "topics": [
+   "signs",
+   "overtaking"
+  ]
+ },
+ {
+  "id": "3b1ca7ff7400",
+  "text": "Perante este sinal devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar em primeiro lugar."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem."
+   }
+  ],
+  "image": "data/theory/images/01f5695d97776586.jpeg",
+  "topics": [
+   "signs",
+   "priority"
+  ]
+ },
+ {
+  "id": "d7d3c929395a",
+  "text": "Nesta situação, só avanço em primeiro lugar devido à indicação do sinal vertical.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/01f5695d97776586.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "079414026a8d",
+  "text": "O sinal vertical indica que no troço de via onde o mesmo se aplica, o trânsito se faz simultaneamente nos dois sentidos.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/01f5695d97776586.jpeg",
+  "topics": [
+   "signs",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "ce2d98884a25",
+  "text": "Nesta situação, o condutor que se encontra em sentido contrário encontra um sinal vertical:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Igual ao que eu encontro."
+   },
+   {
+    "key": "b",
+    "text": "A indicar-lhe que deve ceder-me a passagem."
+   },
+   {
+    "key": "c",
+    "text": "A indicar-lhe que pode avançar em primeiro lugar."
+   }
+  ],
+  "image": "data/theory/images/01f5695d97776586.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "f26731312968",
+  "text": "O sinal significa:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Proibição de inverter o sentido de marcha."
+   },
+   {
+    "key": "b",
+    "text": "Cedência de passagem nos estreitamentos da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Trânsito simultâneo nos dois sentidos."
+   }
+  ],
+  "image": "data/theory/images/01f5695d97776586.jpeg",
+  "topics": [
+   "signs",
+   "priority",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "b712a7aceb7b",
+  "text": "Face à sinalização da via, devo saber que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não posso exceder a velocidade de 80 Km/h."
+   },
+   {
+    "key": "b",
+    "text": "Posso exceder a velocidade de 80 Km/h."
+   }
+  ],
+  "image": "data/theory/images/02875dab48670c8f.jpeg",
+  "topics": [
+   "signs",
+   "speed"
+  ]
+ },
+ {
+  "id": "3c9cacccd754",
+  "text": "A sinalização da via onde círculo permite-me ultrapassar um automóvel?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/02875dab48670c8f.jpeg",
+  "topics": [
+   "signs",
+   "overtaking"
+  ]
+ },
+ {
+  "id": "0d68b0836284",
+  "text": "Perante a sinalização, que encontro neste local, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminuir a distância de segurança."
+   },
+   {
+    "key": "b",
+    "text": "Moderar a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Diminuir a distância de paragem."
+   }
+  ],
+  "image": "data/theory/images/02c8f2195158a736.jpeg",
+  "topics": [
+   "signs",
+   "speed",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "4985cd971a65",
+  "text": "A sinalização adverte-me para a possível diminuição de aderência. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminuir a velocidade e aumentar a distância de segurança."
+   },
+   {
+    "key": "b",
+    "text": "Diminuir a distância de paragem e aumentar a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Diminuir a distância de segurança e aumentar a distância de paragem."
+   }
+  ],
+  "image": "data/theory/images/02c8f2195158a736.jpeg",
+  "topics": [
+   "signs",
+   "speed",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "92db89a1de7a",
+  "text": "Nesta situação, fico obrigado:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A ultrapassar, utilizando para isso os sinais luminosos."
+   },
+   {
+    "key": "b",
+    "text": "A ligar as luzes de perigo."
+   },
+   {
+    "key": "c",
+    "text": "A agir em conformidade com o comportamento dos outros utentes."
+   }
+  ],
+  "image": "data/theory/images/02df760596e591b1.jpeg",
+  "topics": [
+   "signs",
+   "overtaking",
+   "lights"
+  ]
+ },
+ {
+  "id": "c6929d20ca8c",
+  "text": "Nesta situação devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Estar especialmente atento à inexistência de marcas rodoviárias."
+   },
+   {
+    "key": "b",
+    "text": "Utilizar os sinais sonoros."
+   },
+   {
+    "key": "c",
+    "text": "Estar atento a toda a informação que classifico como pertinente."
+   }
+  ],
+  "image": "data/theory/images/02df760596e591b1.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "6cba2a2250f7",
+  "text": "Nesta situação, o que me deve levar a adoptar uma velocidade especialmente moderada?",
+  "options": [
+   {
+    "key": "a",
+    "text": "A existência de veículos em circulação à minha retaguarda."
+   },
+   {
+    "key": "b",
+    "text": "A ausência de sinalização vertical e horizontal."
+   },
+   {
+    "key": "c",
+    "text": "A proximidade de uma curva de visibilidade reduzida."
+   }
+  ],
+  "image": "data/theory/images/03048609fbdc7876.jpeg",
+  "topics": [
+   "signs",
+   "speed",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "be6b47e185e5",
+  "text": "Conduzindo um automóvel ligeiro de passageiros, a partir deste sinal posso:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Circular a 100 km/h."
+   },
+   {
+    "key": "b",
+    "text": "Aumentar a velocidade até 95 Km/h."
+   },
+   {
+    "key": "c",
+    "text": "Circular até 90 km/h."
+   }
+  ],
+  "image": "data/theory/images/041081927a464a02.jpeg",
+  "topics": [
+   "signs",
+   "speed"
+  ]
+ },
+ {
+  "id": "2b64a8a04ae7",
+  "text": "Este sinal indica:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Proibição de exceder a velocidade indicada no sinal."
+   },
+   {
+    "key": "b",
+    "text": "Fim de todas as proibições indicadas pelos sinais anteriores."
+   },
+   {
+    "key": "c",
+    "text": "Fim da limitação da velocidade indicada no sinal."
+   }
+  ],
+  "image": "data/theory/images/041081927a464a02.jpeg",
+  "topics": [
+   "signs",
+   "speed"
+  ]
+ },
+ {
+  "id": "142cc5d5ac55",
+  "text": "O que significa este sinal?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Fim de limitação de velocidade de 40 Km/h."
+   },
+   {
+    "key": "b",
+    "text": "Velocidade máxima permitida de 40 Km/h."
+   },
+   {
+    "key": "c",
+    "text": "Velocidade mínima obrigatória de 40 Km/h"
+   }
+  ],
+  "image": "data/theory/images/041081927a464a02.jpeg",
+  "topics": [
+   "signs",
+   "speed"
+  ]
+ },
+ {
+  "id": "58dc44fcb224",
+  "text": "Nesta situação se pretender ultrapassar com segurança, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Iniciar de imediato a manobra."
+   },
+   {
+    "key": "b",
+    "text": "verificar pelos espelhos retrovisores se outro condutor já iniciou a manobra."
+   },
+   {
+    "key": "c",
+    "text": "Fazer sinais de luzes e iniciar de imediato a manobra."
+   }
+  ],
+  "image": "data/theory/images/047d6744bff1ec39.jpeg",
+  "topics": [
+   "signs",
+   "overtaking",
+   "lights"
+  ]
+ },
+ {
+  "id": "341529c05483",
+  "text": "Nas situações indicadas pelo sinal, devo conduzir com velocidade:",
+  "options": [
+   {
+    "key": "a",
+    "text": "De 50 km/h, atendendo à sinalização."
+   },
+   {
+    "key": "b",
+    "text": "Moderada, atendendo ao facto de transitar num local com bermas baixas."
+   },
+   {
+    "key": "c",
+    "text": "Moderada, atendendo ao ambiente rodoviário sinalizado."
+   }
+  ],
+  "image": "data/theory/images/04e839f6247c369a.jpeg",
+  "topics": [
+   "signs",
+   "speed"
+  ]
+ },
+ {
+  "id": "8573ec5e169c",
+  "text": "Nesta situação devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Estar especialmente atento."
+   },
+   {
+    "key": "b",
+    "text": "Moderar especialmente a velocidade, não ultrapassando os 40 km/h."
+   },
+   {
+    "key": "c",
+    "text": "Moderar a velocidade e estar atento à indicação de bermas baixas dada pelo sinal."
+   }
+  ],
+  "image": "data/theory/images/04e839f6247c369a.jpeg",
+  "topics": [
+   "signs",
+   "speed",
+   "overtaking"
+  ]
+ },
+ {
+  "id": "994e2b1edd01",
+  "text": "Perante este sinal sei que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Estou próximo de um local frequentado por ciclistas."
+   },
+   {
+    "key": "b",
+    "text": "Vou encontrar uma passagem para ciclistas."
+   },
+   {
+    "key": "c",
+    "text": "Vou encontrar uma pista reservada a ciclistas."
+   }
+  ],
+  "image": "data/theory/images/0500fe4b7935bb9b.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "5d41fe28479c",
+  "text": "Este sinal significa:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aproximação de uma passagem de peões."
+   },
+   {
+    "key": "b",
+    "text": "Aproximação de passagem de nível sem guarda."
+   },
+   {
+    "key": "c",
+    "text": "Aproximação de passagem de nível com guarda."
+   }
+  ],
+  "image": "data/theory/images/050aa6c7fb12a4e1.jpeg",
+  "topics": [
+   "signs",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "61dbdc37d61a",
+  "text": "Este sinal indica:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aproximação de passagem de nível sem guarda."
+   },
+   {
+    "key": "b",
+    "text": "Local exacto de passagem de nível sem guarda."
+   },
+   {
+    "key": "c",
+    "text": "Aproximação de passagem de nível com guarda."
+   }
+  ],
+  "image": "data/theory/images/050aa6c7fb12a4e1.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "d17c2a88c230",
+  "text": "Perante este sinal que precauções devo tomar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar imediatamente."
+   },
+   {
+    "key": "b",
+    "text": "Avançar rapidamente."
+   },
+   {
+    "key": "c",
+    "text": "Reduzir a velocidade."
+   }
+  ],
+  "image": "data/theory/images/050aa6c7fb12a4e1.jpeg",
+  "topics": [
+   "signs",
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "c556468430bf",
+  "text": "Neste local devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Reduzir a velocidade e em caso de perigo iminente utilizar os sinais sonoros."
+   },
+   {
+    "key": "b",
+    "text": "Avançar com prudência, porque tenho o direito de passar primeiro."
+   },
+   {
+    "key": "c",
+    "text": "Ceder a passagem aos condutores que circulam em sentido contrário."
+   }
+  ],
+  "image": "data/theory/images/0661f00382be60f0.jpeg",
+  "topics": [
+   "signs",
+   "priority",
+   "speed"
+  ]
+ },
+ {
+  "id": "aa430fba3458",
+  "text": "Perante este sinal:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo ceder a passagem no estreitamento da via."
+   },
+   {
+    "key": "b",
+    "text": "Devo circular a velocidade especialmente moderada."
+   },
+   {
+    "key": "c",
+    "text": "Devo passar primeiro no estreitamento da via."
+   }
+  ],
+  "image": "data/theory/images/0661f00382be60f0.jpeg",
+  "topics": [
+   "signs",
+   "priority",
+   "speed"
+  ]
+ },
+ {
+  "id": "5589a180c470",
+  "text": "Posso utilizar os sinais sonoros?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, pois circulo dentro de uma localidade."
+   },
+   {
+    "key": "b",
+    "text": "Sim, em caso de perigo iminente."
+   },
+   {
+    "key": "c",
+    "text": "Sim, pois existe um sinal a indicar-me passagem estreita."
+   }
+  ],
+  "image": "data/theory/images/0661f00382be60f0.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "3db4e6e70698",
+  "text": "Este sinal vertical é de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Proibição."
+   },
+   {
+    "key": "b",
+    "text": "Obrigação."
+   },
+   {
+    "key": "c",
+    "text": "Cedência de passagem."
+   }
+  ],
+  "image": "data/theory/images/06c924d50e6ca1d5.jpeg",
+  "topics": [
+   "signs",
+   "priority"
+  ]
+ },
+ {
+  "id": "67a8749c66ce",
+  "text": "No local em que me encontro:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Posso circular a mais de 50 Km/h."
+   },
+   {
+    "key": "b",
+    "text": "Não devo ultrapassar a velocidade indicada no sinal."
+   },
+   {
+    "key": "c",
+    "text": "Devo circular a mais de 50 Km/h."
+   }
+  ],
+  "image": "data/theory/images/06c924d50e6ca1d5.jpeg",
+  "topics": [
+   "signs",
+   "speed",
+   "overtaking"
+  ]
+ },
+ {
+  "id": "15939845f13f",
+  "text": "Após o sinal vertical:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não devo ultrapassar a velocidade indicada."
+   },
+   {
+    "key": "b",
+    "text": "Devo circular a mais de 50 Km/h."
+   },
+   {
+    "key": "c",
+    "text": "Devo circular à velocidade indicada."
+   }
+  ],
+  "image": "data/theory/images/06c924d50e6ca1d5.jpeg",
+  "topics": [
+   "signs",
+   "speed",
+   "overtaking"
+  ]
+ },
+ {
+  "id": "f79355dd8aec",
+  "text": "Os condutores de veículos que seguem em missão urgente de socorro são obrigados a parar junto à linha de paragem “STOP” marcada no pavimento, acompanhada pela sinalização vertical?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, são obrigados a suspender a marcha."
+   },
+   {
+    "key": "b",
+    "text": "Não, em circunstância alguma."
+   }
+  ],
+  "image": "data/theory/images/06dc2a31c5d73ebc.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "3dfe4591da45",
+  "text": "Perante a linha de paragem desta via pública, acompanhada pelo respectivo sinal vertical, como devo proceder?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Reduzir a velocidade, observar e parar se se aproximar algum veículo da direita."
+   },
+   {
+    "key": "b",
+    "text": "Parar antes da marca que se encontra no pavimento."
+   },
+   {
+    "key": "c",
+    "text": "Parar em cima da marca inscrita no pavimento."
+   }
+  ],
+  "image": "data/theory/images/06dc2a31c5d73ebc.jpeg",
+  "topics": [
+   "signs",
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "075f138a62d6",
+  "text": "Perante este sinal devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ceder a passagem aos peões."
+   },
+   {
+    "key": "b",
+    "text": "Circular a velocidade especialmente moderada."
+   },
+   {
+    "key": "c",
+    "text": "Ceder a passagem aos veículos que venham em sentido contrário."
+   }
+  ],
+  "image": "data/theory/images/06e5c0a10bd3298f.jpeg",
+  "topics": [
+   "signs",
+   "priority",
+   "speed",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "f5cdbe01d9f1",
+  "text": "Este sinal significa:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Cedência de passagem nos estreitamentos da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Passagem estreita."
+   },
+   {
+    "key": "c",
+    "text": "Trabalhos na via."
+   }
+  ],
+  "image": "data/theory/images/06e5c0a10bd3298f.jpeg",
+  "topics": [
+   "signs",
+   "priority"
+  ]
+ },
+ {
+  "id": "425c062eab66",
+  "text": "Qual a indicação que o sinal vertical triangular dá aos condutores?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Que podem ser encontrados peões a atravessar a faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Aproximação de uma passagem de peões."
+   },
+   {
+    "key": "c",
+    "text": "Informa os condutores da localização de uma passagem para peões desnivelada."
+   }
+  ],
+  "image": "data/theory/images/079fffc059227c98.jpeg",
+  "topics": [
+   "signs",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "495f6ae75244",
+  "text": "Como devo proceder perante o sinal de perigo colocado nesta via?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Moderar a velocidade devido à aproximação de uma passagem para peões."
+   },
+   {
+    "key": "b",
+    "text": "Reduzir a velocidade devido ao perigo de encontrar peões a atravessar a via."
+   },
+   {
+    "key": "c",
+    "text": "Reduzir a velocidade devido à proximidade de bandas cromáticas."
+   }
+  ],
+  "image": "data/theory/images/079fffc059227c98.jpeg",
+  "topics": [
+   "signs",
+   "speed",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "ce7c00c6b404",
+  "text": "A marca rodoviária de cor amarela colocada no eixo da faixa de rodagem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não pode ser transposta."
+   },
+   {
+    "key": "b",
+    "text": "Pode ser transposta, porque tem carácter temporário."
+   },
+   {
+    "key": "c",
+    "text": "Regula a paragem e o estacionamento."
+   }
+  ],
+  "image": "data/theory/images/07fdbed68c49904e.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "837041e44adf",
+  "text": "Estas marcas rodoviárias de cor amarela:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas regulam a paragem e o estacionamento."
+   },
+   {
+    "key": "b",
+    "text": "Não têm qualquer valor."
+   },
+   {
+    "key": "c",
+    "text": "Têm carácter temporário."
+   }
+  ],
+  "image": "data/theory/images/07fdbed68c49904e.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "dc55959b9f53",
+  "text": "A que distância é proibido parar ou estacionar do sinal indicativo da paragem de veículos de transporte colectivo de passageiros?",
+  "options": [
+   {
+    "key": "a",
+    "text": "A menos de 5 metros para a frente e 25 metros para trás."
+   },
+   {
+    "key": "b",
+    "text": "A menos de 25 metros para a frente e 5 metros para trás."
+   }
+  ],
+  "image": "data/theory/images/081b6d27efaa1fcf.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "34cb18ecd72d",
+  "text": "Posso parar junto ao sinal indicativo da paragem de veículos de transporte colectivo de passageiros?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas antes da passagem de peões."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas fora da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Não, a manobra é proibida."
+   }
+  ],
+  "image": "data/theory/images/081b6d27efaa1fcf.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "1c3a240b1ae0",
+  "text": "Posso inverter o sentido de marcha, neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que não transponha a marca rodoviária."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque existe apenas uma via de trânsito para cada sentido."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/08fded8a991fd005.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "9a5b8900c81c",
+  "text": "Nesta situação devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Buzinar, para advertir o condutor que está a pisar a linha contínua."
+   },
+   {
+    "key": "b",
+    "text": "Circular a distância suficiente do veículo que segue à minha frente para evitar acidentes."
+   }
+  ],
+  "image": "data/theory/images/09338340959a258d.jpeg",
+  "topics": [
+   "signs",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "1f472f11ae38",
+  "text": "Pretendo ultrapassar. Posso fazê-lo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que o faça pela direita."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que o faça pela esquerda e não circulem veículos em sentido contrário."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque a sinalização existente no local proíbe-me."
+   }
+  ],
+  "image": "data/theory/images/09338340959a258d.jpeg",
+  "topics": [
+   "signs",
+   "overtaking"
+  ]
+ },
+ {
+  "id": "1a2441fd5d52",
+  "text": "O sinal vertical que se encontra na via pública indica-me:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Que estou a circular num local frequentado por crianças."
+   },
+   {
+    "key": "b",
+    "text": "A proximidade de uma passagem de peões."
+   },
+   {
+    "key": "c",
+    "text": "A proximidade de uma pista obrigatória para peões."
+   }
+  ],
+  "image": "data/theory/images/0967e3e695a99ca9.jpeg",
+  "topics": [
+   "signs",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "aa32e6a06f60",
+  "text": "Qual a indicação que o sinal vertical triangular dá aos condutores?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Início de uma pista obrigatória para peões."
+   },
+   {
+    "key": "b",
+    "text": "Proximidade de um local frequentado por crianças."
+   },
+   {
+    "key": "c",
+    "text": "Trânsito proibido a peões."
+   }
+  ],
+  "image": "data/theory/images/0967e3e695a99ca9.jpeg",
+  "topics": [
+   "signs",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "af5772f47f00",
+  "text": "Na via indicada pelo sinal, a velocidade máxima permitida, é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "80 km/h."
+   },
+   {
+    "key": "b",
+    "text": "60 km/h."
+   },
+   {
+    "key": "c",
+    "text": "100 km/h."
+   }
+  ],
+  "image": "data/theory/images/09d9bc2bbd85e77e.jpeg",
+  "topics": [
+   "signs",
+   "speed"
+  ]
+ },
+ {
+  "id": "30b301a55484",
+  "text": "Conduzo um automóvel ligeiro de passageiros. Após a sinalização vertical a que velocidade máxima posso circular?",
+  "options": [
+   {
+    "key": "a",
+    "text": "100 Km/h."
+   },
+   {
+    "key": "b",
+    "text": "90 Km/h."
+   },
+   {
+    "key": "c",
+    "text": "70 Km/h."
+   }
+  ],
+  "image": "data/theory/images/09d9bc2bbd85e77e.jpeg",
+  "topics": [
+   "signs",
+   "speed"
+  ]
+ },
+ {
+  "id": "1bff777fa0d9",
+  "text": "Perante o sinal de cor verde à minha direita, fico a saber que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A próxima saída se situa a uma distância de 300 metros."
+   },
+   {
+    "key": "b",
+    "text": "A próxima saída se situa a uma distância de 900 metros, uma vez que cada barra inclinada corresponde a uma distância de 300 metros."
+   },
+   {
+    "key": "c",
+    "text": "Me aproximo de um troço em que as duas vias de trânsito se encontram em obras na extensão indicada pelo sinal."
+   }
+  ],
+  "image": "data/theory/images/09df50bb444fe893.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "88d6758ec5be",
+  "text": "A cor verde do sinal à minha direita indica-me que circulo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Numa auto-estrada."
+   },
+   {
+    "key": "b",
+    "text": "Numa estrada nacional."
+   },
+   {
+    "key": "c",
+    "text": "Num itinerário principal."
+   }
+  ],
+  "image": "data/theory/images/09df50bb444fe893.jpeg",
+  "topics": [
+   "signs",
+   "motorway"
+  ]
+ },
+ {
+  "id": "dee0c5264212",
+  "text": "O sinal de perigo deve estar colocado, na aproximação de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Um túnel."
+   },
+   {
+    "key": "b",
+    "text": "Uma passagem estreita."
+   },
+   {
+    "key": "c",
+    "text": "Um local de visibilidade insuficiente."
+   }
+  ],
+  "image": "data/theory/images/09e4ab4d79c924aa.jpeg",
+  "topics": [
+   "signs",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "35d336b541dc",
+  "text": "O sinal indica:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A distância para o fim da auto-estrada."
+   },
+   {
+    "key": "b",
+    "text": "A distância a que me encontro da próxima saída."
+   },
+   {
+    "key": "c",
+    "text": "A distância em km, para a primeira saída da auto-estrada."
+   }
+  ],
+  "image": "data/theory/images/09e4e8696b764211.jpeg",
+  "topics": [
+   "signs",
+   "motorway"
+  ]
+ },
+ {
+  "id": "d1fbd6ec0e9c",
+  "text": "Perante o sinal de indicação:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Estou a 750m da próxima saída da auto-estrada."
+   },
+   {
+    "key": "b",
+    "text": "A auto-estrada termina a 750m."
+   },
+   {
+    "key": "c",
+    "text": "Devo mudar de via de trânsito, se a minha intenção for continuar em frente."
+   }
+  ],
+  "image": "data/theory/images/09e4e8696b764211.jpeg",
+  "topics": [
+   "signs",
+   "motorway"
+  ]
+ },
+ {
+  "id": "254aebcbbbfc",
+  "text": "Antes da saída desta auto-estrada vou encontrar outros sinais complementares?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque este sinal se encontra a 750 metros."
+   },
+   {
+    "key": "b",
+    "text": "Sim vou encontrar, mas apenas a 200 metros."
+   },
+   {
+    "key": "c",
+    "text": "Sim, pelo menos mais dois sinais."
+   }
+  ],
+  "image": "data/theory/images/09e4e8696b764211.jpeg",
+  "topics": [
+   "signs",
+   "motorway"
+  ]
+ },
+ {
+  "id": "7e4819d2ffb5",
+  "text": "O sinal gráfico vertical proíbe a manobra de inversão do sentido de marcha?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque proíbe a paragem."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque o sinal se destina a proibir a paragem e o estacionamento."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque proíbe o estacionamento."
+   }
+  ],
+  "image": "data/theory/images/0a252701761c5e4d.jpeg",
+  "topics": [
+   "signs",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "e74e47c20b8f",
+  "text": "Perante a sinalização vertical devo saber que é proibida a circulação de veículos com:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Altura superior a 2 metros."
+   },
+   {
+    "key": "b",
+    "text": "Largura superior a 2 metros."
+   }
+  ],
+  "image": "data/theory/images/0a5587cce770273f.jpeg",
+  "topics": [
+   "signs"
+  ]
+ },
+ {
+  "id": "da75c54c766c",
+  "text": "Um veículo com altura superior a 2 metros pode circular nesta via pública?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que não seja superior à indicada no sinal."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/0a5587cce770273f.jpeg",
+  "topics": [
+   "signs"
+  ]
+ }
+]

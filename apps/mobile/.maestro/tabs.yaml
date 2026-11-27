@@ -1,0 +1,74 @@
+# Signed-in learner: every tab, the stage detail and the theme switch.
+appId: pt.pendura.app
+---
+- launchApp
+- extendedWaitUntil:
+    visible: { id: "today-card" }
+    timeout: 15000
+- scrollUntilVisible:
+    element: { id: "readiness" }
+    direction: DOWN
+- takeScreenshot: 10-home-readiness
+- tapOn: { id: "tab-plan" }
+- assertVisible: "8 etapas, do parque vazio ao exame."
+- takeScreenshot: 11-plan
+- tapOn: { id: "stage-2" }
+- assertVisible: "Avança quando"
+- takeScreenshot: 12-stage
+- swipe:
+    start: "2%,50%"
+    end: "85%,50%"
+- waitForAnimationToEnd
+- tapOn: { id: "tab-map" }
+- extendedWaitUntil:
+    visible: "Zona do exame"
+    timeout: 10000
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: 13-map
+- tapOn: { id: "route-r1" }
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: 14-map-route
+- tapOn: { id: "point-p1" }
+- assertVisible: "Rotunda com várias vias"
+- takeScreenshot: 15-point
+- swipe:
+    direction: DOWN
+- tapOn: { id: "tab-exam" }
+- assertVisible: "Começar simulado"
+- takeScreenshot: 16-exam
+- tapOn: { id: "tab-index" }
+- tapOn: { id: "tab-index" }
+- waitForAnimationToEnd
+- tapOn: { id: "open-profile" }
+- assertVisible: "Ana Sousa"
+- takeScreenshot: 17-profile
+- scrollUntilVisible:
+    element: { id: "profile-theme" }
+    direction: DOWN
+- tapOn: { id: "profile-theme" }
+- tapOn: { id: "theme-light" }
+- waitForAnimationToEnd
+- takeScreenshot: 18-profile-light
+- swipe:
+    start: "2%,50%"
+    end: "85%,50%"
+- waitForAnimationToEnd
+- tapOn: { id: "tab-index" }
+- waitForAnimationToEnd
+- takeScreenshot: 19-home-light
+- tapOn: { id: "tab-index" }
+- tapOn: { id: "tab-index" }
+- waitForAnimationToEnd
+- tapOn: { id: "open-profile" }
+- scrollUntilVisible:
+    element: { id: "profile-theme" }
+    direction: DOWN
+- tapOn: { id: "profile-theme" }
+- tapOn: { id: "theme-dark" }
+- swipe:
+    start: "2%,50%"
+    end: "85%,50%"
+- waitForAnimationToEnd
+

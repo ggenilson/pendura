@@ -1,0 +1,2199 @@
+[
+ {
+  "id": "15a750e44659",
+  "text": "Nesta situação, devo circular com as luzes de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Presença, para não provocar encandeamento."
+   },
+   {
+    "key": "b",
+    "text": "Cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "Estrada, porque o local é mal iluminado."
+   }
+  ],
+  "image": "data/theory/images/1bf43d3fafee50fe.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "9fb7f3a1ab9f",
+  "text": "Ao circular numa rotunda, dentro ou fora de uma localidade, devo tomar a via de trânsito mais conveniente ao meu destino. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/25ef2ba520d2e02c.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "72c37113efd0",
+  "text": "Como devo proceder ao circular nesta rotunda com duas vias de trânsito?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo utilizar a via de trânsito mais conveniente ao meu destino."
+   },
+   {
+    "key": "b",
+    "text": "Devo utilizar sempre a via de trânsito mais à direita."
+   },
+   {
+    "key": "c",
+    "text": "Devo utilizar sempre a via de trânsito mais à esquerda."
+   }
+  ],
+  "image": "data/theory/images/25ef2ba520d2e02c.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "cd09d6380849",
+  "text": "Pretendo inverter o sentido de marcha nesta via pública. Posso efectuar a manobra?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas junto ao próximo entroncamento de visibilidade reduzida."
+   },
+   {
+    "key": "b",
+    "text": "Sim, a manobra é permitida."
+   },
+   {
+    "key": "c",
+    "text": "Não, a manobra é proibida."
+   }
+  ],
+  "image": "data/theory/images/263531ad0ba24dbb.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "22da70d25e53",
+  "text": "O condutor é obrigado a passar de máximos para médios:",
+  "options": [
+   {
+    "key": "a",
+    "text": "No acesso a uma auto-estrada."
+   },
+   {
+    "key": "b",
+    "text": "Ao atravessar uma passagem de nível."
+   },
+   {
+    "key": "c",
+    "text": "No cruzamento com outros veículos."
+   }
+  ],
+  "image": "data/theory/images/26d9e0a4f89cd594.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights",
+   "motorway"
+  ]
+ },
+ {
+  "id": "a5a33ef57eec",
+  "text": "O condutor é obrigado, durante a noite, a apagar os máximos:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Somente no cruzamento com veículos de tracção animal."
+   },
+   {
+    "key": "b",
+    "text": "No cruzamento com outros veículos, pessoas ou animais."
+   },
+   {
+    "key": "c",
+    "text": "Somente no cruzamento com automóveis."
+   }
+  ],
+  "image": "data/theory/images/26d9e0a4f89cd594.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "6fd937cd0622",
+  "text": "O automóvel branco que circula em sentido contrário ao meu segue em frente. Qual é a ordem de passagem no entroncamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O meu, o da direita e o branco."
+   },
+   {
+    "key": "b",
+    "text": "O da direita, o automóvel branco e o meu."
+   },
+   {
+    "key": "c",
+    "text": "O automóvel branco, o da direita e o meu."
+   }
+  ],
+  "image": "data/theory/images/287cd0979a1efef8.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "c7457009b868",
+  "text": "Se pretender sair da rotunda na segunda via de saída:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo ocupar desde logo a via da direita."
+   },
+   {
+    "key": "b",
+    "text": "Devo ocupar a via da direita, só após passar a primeira saída da rotunda."
+   },
+   {
+    "key": "c",
+    "text": "Posso ocupar qualquer das vias na rotunda."
+   }
+  ],
+  "image": "data/theory/images/288fe7f61761efa9.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "648e85f86553",
+  "text": "Ao circular numa rotunda, o condutor de um veículo de tração animal:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pode ocupar a via trânsito mais à direita sem qualquer outra obrigação."
+   },
+   {
+    "key": "b",
+    "text": "Pode ocupar a via de trânsito mais à direita, mas deve facultar a saída aos outros condutores que se posicionem à sua esquerda para sair da rotunda na via onde o veículo de tração animal circula."
+   },
+   {
+    "key": "c",
+    "text": "Deve manter-se sempre na segunda via de saída e aproximar-se progressivamente para a sua via de saída."
+   }
+  ],
+  "image": "data/theory/images/2b9e3675706239ef.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "629f9c603e3c",
+  "text": "Nesta situação, devo utilizar as luzes de cruzamento e de nevoeiro.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/2e8e59d413895144.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "0e67dacf3e6a",
+  "text": "Nesta situação, devo circular com as luzes de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Presença."
+   },
+   {
+    "key": "b",
+    "text": "Cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "Estrada."
+   }
+  ],
+  "image": "data/theory/images/2e8e59d413895144.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "a842a1e944df",
+  "text": "Devo ligar as luzes de cruzamento à frente e de presença atrás só à noite.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/2f83dd265d16076b.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "2dfb58485bc6",
+  "text": "No local em que me encontro, posso realizar a manobra que me permite colocar o veículo a circular em sentido oposto àquele em que sigo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se não se aproximar nenhum veículo em sentido contrário."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque a manobra de marcha atrás é proibida nos cruzamentos."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque as condições de visibilidade são reduzidas."
+   }
+  ],
+  "image": "data/theory/images/304e921b1a423de5.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "d6c0f6d90522",
+  "text": "Pretendo seguir em frente. No cruzamento, após a passagem do peão, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Retomar a marcha e passar antes do eléctrico."
+   },
+   {
+    "key": "b",
+    "text": "Avançar, só depois da passagem do eléctrico."
+   },
+   {
+    "key": "c",
+    "text": "Avançar, pois o eléctrico apresenta-se pela esquerda."
+   }
+  ],
+  "image": "data/theory/images/333c0712291bb6e9.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "21bca7254cb6",
+  "text": "Tendo-me enganado no caminho pretendido, como devo proceder para passar a circular em sentido oposto àquele em que sigo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Invertendo o sentido de marcha no local em que me encontro."
+   },
+   {
+    "key": "b",
+    "text": "Seguindo até à rotunda e optando aí pela direcção desejada."
+   },
+   {
+    "key": "c",
+    "text": "Fazendo marcha atrás pela berma e com as luzes de perigo ligadas."
+   }
+  ],
+  "image": "data/theory/images/36af7621e19b705f.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "0cf2b6ea8b42",
+  "text": "Neste cruzamento, avanço:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Antes dos outros dois veículos."
+   },
+   {
+    "key": "b",
+    "text": "Depois dos outros dois veículos."
+   },
+   {
+    "key": "c",
+    "text": "Depois do veículo ligeiro e antes do velocípede."
+   }
+  ],
+  "image": "data/theory/images/374d3978a9482bbc.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "5a76078d4796",
+  "text": "Durante a noite posso circular em auto-estrada com as luzes de cruzamento apagadas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, visto tratar-se de uma via com boas condições de iluminação."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas se a visibilidade for boa e com as luzes de presença ligadas."
+   },
+   {
+    "key": "c",
+    "text": "Não, excepto no caso de avaria."
+   },
+   {
+    "key": "d",
+    "text": "Não, nunca."
+   }
+  ],
+  "image": "data/theory/images/39b162a1def30727.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights",
+   "motorway",
+   "vehicle_mechanics",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "68ca292a5795",
+  "text": "Nesta situação posso buzinar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque me aproximo de um entroncamento."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se tiver pressa."
+   },
+   {
+    "key": "c",
+    "text": "Sim, para informar o agente da minha presença."
+   },
+   {
+    "key": "d",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/3b59e5aa5893f5f0.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "12bad936890c",
+  "text": "Neste cruzamento, se pretender mudar de direcção à direita, qual a ordem de passagem dos três veículos?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O meu veículo, o veículo de cor preta e por último o veículo de cor castanha."
+   },
+   {
+    "key": "b",
+    "text": "O veículo que se encontra à minha frente porque chegou primeiro ao cruzamento, o veículo de cor preta e, por último, o meu veículo."
+   },
+   {
+    "key": "c",
+    "text": "O veículo de cor castanha, o meu veículo e por último o veículo preto."
+   }
+  ],
+  "image": "data/theory/images/3e588840d1863619.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "bf9e3eac9d37",
+  "text": "As setas marcadas no pavimento indicam a conveniência de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Passar para a via de trânsito para onde elas apontam."
+   },
+   {
+    "key": "b",
+    "text": "Virar à esquerda no próximo entroncamento ou cruzamento."
+   }
+  ],
+  "image": "data/theory/images/407a875fe5c24a47.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "1785b0af6ab9",
+  "text": "As setas inscritas no pavimento são utilizadas para orientar os sentidos de trânsito na proximidade de cruzamentos ou entroncamentos.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/407a875fe5c24a47.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "cbce47c20d85",
+  "text": "A manobra de inversão do sentido de marcha é proibida:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Em todos os entroncamentos."
+   },
+   {
+    "key": "b",
+    "text": "Apenas nos entroncamentos de visibilidade reduzida."
+   },
+   {
+    "key": "c",
+    "text": "Única e exclusivamente nos cruzamentos."
+   }
+  ],
+  "image": "data/theory/images/40b119aec25b3a52.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "c74493b9b37f",
+  "text": "Sempre que se verifiquem condições meteorológicas ou ambientais que tornem a visibilidade insuficiente, nomeadamente, em caso de queda de neve, os condutores devem utilizar as luzes:",
+  "options": [
+   {
+    "key": "a",
+    "text": "De presença."
+   },
+   {
+    "key": "b",
+    "text": "De cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "De estrada."
+   }
+  ],
+  "image": "data/theory/images/41446484d3135159.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "efb0afa5250f",
+  "text": "O condutor pretende seguir pela primeira saída da rotunda, deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Encostar o veículo à placa central."
+   },
+   {
+    "key": "b",
+    "text": "Transitar o mais à direita possível."
+   },
+   {
+    "key": "c",
+    "text": "Contornar a rotunda pela esquerda."
+   }
+  ],
+  "image": "data/theory/images/46e4a6b2965c30a4.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "cb005b75bfde",
+  "text": "Perante a impossibilidade de cruzamento entre dois veículos da mesma categoria, está obrigado a realizar a manobra de marcha atrás o condutor do veículo que for a subir. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, deve sempre efectuar a manobra o condutor do veículo que for a subir."
+   },
+   {
+    "key": "b",
+    "text": "Sim, salvo se a manobra for mais fácil para o veículo que desce."
+   },
+   {
+    "key": "c",
+    "text": "Não, deve sempre efectuar a manobra o condutor do veículo que desce."
+   }
+  ],
+  "image": "data/theory/images/47dd94880ea86199.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "7dd424a7e855",
+  "text": "Dada a impossibilidade de cruzamento, quem deve efectuar a manobra de marcha atrás?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Eu, porque vou a subir e a manobra é mais fácil."
+   },
+   {
+    "key": "b",
+    "text": "O condutor do veículo que circula em sentido contrário."
+   },
+   {
+    "key": "c",
+    "text": "Perante veículos da mesma categoria deve sempre efectuar a manobra o veículo que desce."
+   }
+  ],
+  "image": "data/theory/images/47dd94880ea86199.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "6b9fccf73261",
+  "text": "Ao circular numa rotunda, o condutor de um velocípede:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pode ocupar a via de trânsito mais à direita, mas deve facultar a saída aos outros condutores que se posicionem à sua esquerda para sair da rotunda na via onde o velocípede circula."
+   },
+   {
+    "key": "b",
+    "text": "Pode ocupar a via trânsito mais à direita sem qualquer outra obrigação."
+   },
+   {
+    "key": "c",
+    "text": "Deve manter-se sempre na segunda via de saída e aproximar-se progressivamente para a sua via de saída."
+   }
+  ],
+  "image": "data/theory/images/4eb189b26e93b74b.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "d030d70654b9",
+  "text": "Como devo circular na rotunda de que me aproximo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "De forma a dar a esquerda à parte central da rotunda."
+   },
+   {
+    "key": "b",
+    "text": "De forma a dar a direita à parte central da rotunda."
+   },
+   {
+    "key": "c",
+    "text": "É indiferente, desde que sinalize correctamente a minha intenção."
+   }
+  ],
+  "image": "data/theory/images/4f11a324057c4d36.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "1aa0d459fdc8",
+  "text": "Na rotunda de que me aproximo posso circular de forma a dar a direita à parte central da mesma?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se for mais conveniente ao meu destino."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que sinalize antecipadamente a minha intenção."
+   },
+   {
+    "key": "c",
+    "text": "Não, em circunstância alguma."
+   }
+  ],
+  "image": "data/theory/images/4f11a324057c4d36.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "4e30ea04e9fd",
+  "text": "Na rotunda, devo circular:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pelo caminho mais curto, para não embaraçar o trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Pelo lado esquerdo, normalmente."
+   },
+   {
+    "key": "c",
+    "text": "Pelo lado que permita dar a esquerda à parte central da placa."
+   }
+  ],
+  "image": "data/theory/images/4f7f2e4844effbf0.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "f228c1ec1de2",
+  "text": "O que devo fazer nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ligar as luzes de estrada e estar atento à presença do peão."
+   },
+   {
+    "key": "b",
+    "text": "Ligar as luzes de presença e estar atento à presença do peão."
+   },
+   {
+    "key": "c",
+    "text": "Ligar as luzes de cruzamento e estar atento à presença do peão."
+   }
+  ],
+  "image": "data/theory/images/52b9ece0d1219caf.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "b88a37ceda69",
+  "text": "Para circular em segurança, o automobilista que circula à minha retaguarda, deve acender as luzes de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Presença."
+   },
+   {
+    "key": "b",
+    "text": "Cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "Estrada."
+   }
+  ],
+  "image": "data/theory/images/53423dcc3b88fbae.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "052d20bad603",
+  "text": "No cruzamento o condutor do veículo de polícia deve ceder-me a passagem.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/5b8a7c9e2e492382.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "7f750a720dcc",
+  "text": "O veículo da esquerda é um veículo prioritário:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sempre que circular na via pública."
+   },
+   {
+    "key": "b",
+    "text": "Quando assinalar adequadamente a marcha de urgência"
+   },
+   {
+    "key": "c",
+    "text": "Apenas na travessia de cruzamentos."
+   }
+  ],
+  "image": "data/theory/images/5b8a7c9e2e492382.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "dc198848f97d",
+  "text": "Posso efectuar a manobra de marcha atrás até ao entroncamento anterior que se encontra a uma distância de 250 metros?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, a marcha atrás só é permitida como manobra de recurso e deve efectuar-se no menor trajecto possível."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque existem duas vias de trânsito no mesmo sentido."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque circulo na via de trânsito da direita."
+   }
+  ],
+  "image": "data/theory/images/5cc4a3ba79880f59.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "5ac04e21716d",
+  "text": "Devo saber que a luz de cruzamento se destina a iluminar a via para a frente do veículo numa distância até:",
+  "options": [
+   {
+    "key": "a",
+    "text": "30 metros."
+   },
+   {
+    "key": "b",
+    "text": "50 metros."
+   },
+   {
+    "key": "c",
+    "text": "100 metros."
+   }
+  ],
+  "image": "data/theory/images/5d1c8cee4e05c1c7.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "01043f89cbb7",
+  "text": "Numa rotunda posso dar a direita à parte central da mesma?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/60ed84a6d5cfaee3.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "69ba1c7277e2",
+  "text": "Nesta situação devo utilizar as luzes de cruzamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, é obrigatório."
+   },
+   {
+    "key": "b",
+    "text": "Não, desde que não circule nenhum veículo à minha frente."
+   }
+  ],
+  "image": "data/theory/images/6479a092c8237cf0.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "c65559f115d3",
+  "text": "Nesta situação devo ligar as luzes de cruzamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, nunca."
+   },
+   {
+    "key": "b",
+    "text": "Sim."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas de noite."
+   }
+  ],
+  "image": "data/theory/images/64e39f3a82cfc394.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "ce6105db2d5f",
+  "text": "Diante do condutor encontra-se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Uma rotunda."
+   },
+   {
+    "key": "b",
+    "text": "Um entroncamento."
+   },
+   {
+    "key": "c",
+    "text": "Um cruzamento."
+   }
+  ],
+  "image": "data/theory/images/6b14e8fe81e19af4.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "c9acb50cd02f",
+  "text": "O condutor que pretende sair da rotunda na primeira via de saída e não se encontra corretamente posicionado nessa via:",
+  "options": [
+   {
+    "key": "a",
+    "text": "É sancionado com coima de € 60 a € 300."
+   },
+   {
+    "key": "b",
+    "text": "Não lhe é aplicada nenhuma coima."
+   },
+   {
+    "key": "c",
+    "text": "É sancionado com uma coima de €30 a €120."
+   }
+  ],
+  "image": "data/theory/images/6b8f566fbf497e73.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "law_fines"
+  ]
+ },
+ {
+  "id": "bf0bd7bd642a",
+  "text": "Nas rotundas, o condutor deve ter o seguinte comportamento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Se pretender sair da rotunda na primeira via de saída, deve ocupar a via da direita."
+   },
+   {
+    "key": "b",
+    "text": "Se pretender sair da rotunda na primeira via de saída, pode ocupar qualquer das vias."
+   },
+   {
+    "key": "c",
+    "text": "Se pretender sair da rotunda na primeira via de saída, pode ocupar qualquer das duas vias mais à direita."
+   }
+  ],
+  "image": "data/theory/images/6b8f566fbf497e73.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "4c28e263cd8c",
+  "text": "Nos túneis devo transitar com as luzes:",
+  "options": [
+   {
+    "key": "a",
+    "text": "De presença."
+   },
+   {
+    "key": "b",
+    "text": "De cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "De estrada."
+   }
+  ],
+  "image": "data/theory/images/6fc5f36973ef9ff6.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "4f63b02f8d9e",
+  "text": "Nos túneis é obrigatório:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Transitar com as luzes de estrada."
+   },
+   {
+    "key": "b",
+    "text": "Transitar com as luzes de cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "Transitar com as luzes de perigo."
+   }
+  ],
+  "image": "data/theory/images/6fc5f36973ef9ff6.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "351a3e95e779",
+  "text": "Nesta situação, encontrando-se o meu veículo mais próximo do local em que o cruzamento é possível, quem deve recuar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Eu."
+   },
+   {
+    "key": "b",
+    "text": "O condutor do outro veículo."
+   },
+   {
+    "key": "c",
+    "text": "O condutor que tiver chegado primeiro à passagem estreita."
+   }
+  ],
+  "image": "data/theory/images/708ab81e66e7fe0c.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "e0cf27824f28",
+  "text": "Nesta passagem estreita quem deve recuar para possibilitar o cruzamento dos veículos?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O outro condutor, porque chegou primeiro ao estreitamento da via."
+   },
+   {
+    "key": "b",
+    "text": "Eu, porque estou mais próximo do local em que o cruzamento é possível."
+   },
+   {
+    "key": "c",
+    "text": "O outro condutor, porque vem a descer."
+   }
+  ],
+  "image": "data/theory/images/708ab81e66e7fe0c.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "4ff8eeaa002c",
+  "text": "Não é possível o cruzamento dos dois veículos. Encontrando-se ambos a distância idêntica do local em que podem cruzar, qual dos condutores é obrigado a fazer marcha atrás?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O condutor do veículo que sobe."
+   },
+   {
+    "key": "b",
+    "text": "Eu, porque desço."
+   }
+  ],
+  "image": "data/theory/images/7212a7dec703e30f.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "9bde90879d2f",
+  "text": "Para seguir a direcção Areeiro devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mudar de direcção para a direita neste cruzamento."
+   },
+   {
+    "key": "b",
+    "text": "Manter-me na via de trânsito em que circulo."
+   },
+   {
+    "key": "c",
+    "text": "Sinalizar e mudar progressivamente para a via de trânsito à minha direita."
+   }
+  ],
+  "image": "data/theory/images/750068a753e8b804.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "b8942396b2af",
+  "text": "Posso fazer marcha atrás na rotunda de que me aproximo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas se não houver trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se a visibilidade for suficiente."
+   },
+   {
+    "key": "c",
+    "text": "Não, em circunstância alguma."
+   }
+  ],
+  "image": "data/theory/images/7b1b788ab76d8df5.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "2c9263875770",
+  "text": "Nesta situação, em que a visibilidade é reduzida, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Transitar com as luzes de nevoeiro apenas se circularem veículos atrás de mim."
+   },
+   {
+    "key": "b",
+    "text": "Transitar com as luzes de cruzamento e utilizar com frequência o travão de serviço para ser visto."
+   },
+   {
+    "key": "c",
+    "text": "Transitar com as luzes de cruzamento, de modo a ver e a ser visto."
+   }
+  ],
+  "image": "data/theory/images/7d113a1a3d36347d.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights",
+   "vehicle_mechanics",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "61a6be8fb637",
+  "text": "Nesta situação, devo circular utilizando as luzes:",
+  "options": [
+   {
+    "key": "a",
+    "text": "De perigo."
+   },
+   {
+    "key": "b",
+    "text": "Da estrada."
+   },
+   {
+    "key": "c",
+    "text": "De cruzamento."
+   }
+  ],
+  "image": "data/theory/images/7ea6f529457c17a9.png",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "0e220719a04d",
+  "text": "De noite devo circular:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas com luzes de presença, se o local for bem iluminado."
+   },
+   {
+    "key": "b",
+    "text": "Sempre com as luzes de cruzamento ligadas."
+   },
+   {
+    "key": "c",
+    "text": "Sempre com as luzes de estrada."
+   }
+  ],
+  "image": "data/theory/images/7ea6f529457c17a9.png",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "52b68f815322",
+  "text": "Ao circular neste local posso utilizar as luzes de estrada no cruzamento com um veículo que circule em sentido contrário?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas sem provocar encandeamento."
+   },
+   {
+    "key": "b",
+    "text": "Sim, o Código da Estrada não proíbe."
+   },
+   {
+    "key": "c",
+    "text": "Não, o Código da Estrada proíbe."
+   }
+  ],
+  "image": "data/theory/images/7f954ccbfc6e8aab.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "d6e2ba5b56b9",
+  "text": "Encontramo-nos a distância idêntica do local em que o cruzamento é possível Para que a manobra seja possível, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aguardar que o outro condutor recue, pois vou a subir."
+   },
+   {
+    "key": "b",
+    "text": "Recuar, porque vou a subir."
+   },
+   {
+    "key": "c",
+    "text": "Avançar, para que se torne mais fácil para o outro recuar."
+   }
+  ],
+  "image": "data/theory/images/813651360aa77feb.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "5e1d488794a0",
+  "text": "Encontramo-nos a distâncias idênticas do local onde o cruzamento é possível. Deverá o outro condutor recuar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre porque vem a descer."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque a manobra é mais fácil para ele."
+   },
+   {
+    "key": "c",
+    "text": "Não. Eu devo recuar porque vou a subir e a manobra é manifestamente mais fácil para mim."
+   }
+  ],
+  "image": "data/theory/images/813651360aa77feb.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "11b42a12f9ee",
+  "text": "Estamos a distância idêntica do local em que o cruzamento é possível. Qual deve recuar, para que a manobra seja possível?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Eu porque vou a subir."
+   },
+   {
+    "key": "b",
+    "text": "O outro condutor porque vem a descer."
+   },
+   {
+    "key": "c",
+    "text": "O condutor que não tomar a iniciativa de avançar."
+   }
+  ],
+  "image": "data/theory/images/813651360aa77feb.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "a40378b46b42",
+  "text": "Este condutor que inverte o sentido de marcha deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Desistir da manobra. No local em que se encontra está a cometer uma infracção."
+   },
+   {
+    "key": "b",
+    "text": "Executar a manobra rapidamente, continuando a recorrer à marcha atrás de maneira a não entrar na rotunda."
+   },
+   {
+    "key": "c",
+    "text": "Iniciar de imediato a manobra, sem recorrer à marcha atrás."
+   }
+  ],
+  "image": "data/theory/images/842b559bdcf267c6.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "321db5207630",
+  "text": "Ao circular nesta via pública sei que só vou encontrar cruzamentos desnivelados. A afirmação é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "Falsa."
+   }
+  ],
+  "image": "data/theory/images/89737fefa1f70b1a.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "73347861a33b",
+  "text": "Ao circular nesta via de trânsito estou correctamente posicionado para mudar de direcção à esquerda no próximo entroncamento. Concorda com a afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, a manobra é permitida."
+   },
+   {
+    "key": "b",
+    "text": "Não, a manobra é proibida."
+   }
+  ],
+  "image": "data/theory/images/8bfe735df1aaa9e0.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "af7ad9b58abf",
+  "text": "Ao entrar no túnel sou obrigado a fazer uso das luzes de cruzamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas só durante a noite."
+   },
+   {
+    "key": "c",
+    "text": "Não, as luzes obrigatórias são as de estrada."
+   }
+  ],
+  "image": "data/theory/images/8c68e08553143a1b.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "e6610fa9049b",
+  "text": "Quais as luzes que devo utilizar dentro do túnel?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Luzes de estrada."
+   },
+   {
+    "key": "b",
+    "text": "Luzes de nevoeiro."
+   },
+   {
+    "key": "c",
+    "text": "Luzes de cruzamento."
+   },
+   {
+    "key": "d",
+    "text": "Luzes de presença."
+   }
+  ],
+  "image": "data/theory/images/8c68e08553143a1b.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "cc9688c16592",
+  "text": "Em determinado troço de uma estrada nacional não urbana, é possível encontrar uma intersecção com a forma de rotunda?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, pois este tipo de intersecções podem encontrar-se em ambiente urbano ou inter-urbano."
+   },
+   {
+    "key": "b",
+    "text": "Não, pois este tipo de intersecções só se encontram em meios urbanos."
+   },
+   {
+    "key": "c",
+    "text": "Não, pois este tipo de intersecções só podem encontrar-se em estradas municipais."
+   }
+  ],
+  "image": "data/theory/images/8f3d953650313e53.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "7a6e7745741a",
+  "text": "Para mudar de direcção para a esquerda devo sinalizar a manobra:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançando com precaução."
+   },
+   {
+    "key": "b",
+    "text": "Cedendo a passagem ao veículo que se apresenta no cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "Avançando porque as nossas trajectórias não se interceptam."
+   }
+  ],
+  "image": "data/theory/images/902d65203b1aeaf9.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "80d23dc48b79",
+  "text": "No entroncamento posso:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mudar de direcção à esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Mudar de direcção à direita."
+   },
+   {
+    "key": "c",
+    "text": "Mudar de direcção à esquerda ou à direita."
+   }
+  ],
+  "image": "data/theory/images/90aaa8750636b036.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "57fd45a4a38d",
+  "text": "Quais as luzes que se destinam a iluminar a via para a frente do veículo numa distância até 30 metros?",
+  "options": [
+   {
+    "key": "a",
+    "text": "As luzes de presença."
+   },
+   {
+    "key": "b",
+    "text": "As luzes de nevoeiro da frente."
+   },
+   {
+    "key": "c",
+    "text": "As luzes de cruzamento."
+   }
+  ],
+  "image": "data/theory/images/94761e540d7dc4a4.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "6b5e6e883c8b",
+  "text": "As luzes de cruzamento destinam-se a iluminar a via numa distância:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Até 30 metros."
+   },
+   {
+    "key": "b",
+    "text": "Superior a 50 metros."
+   },
+   {
+    "key": "c",
+    "text": "De, pelo menos, 100 metros."
+   }
+  ],
+  "image": "data/theory/images/94761e540d7dc4a4.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "c86b4d4c755e",
+  "text": "Posso inverter o sentido de marcha neste cruzamento de visibilidade reduzida?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que o faça rapidamente."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque neste momento não existe trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Não, nunca."
+   }
+  ],
+  "image": "data/theory/images/95be3e699079acae.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "d8a56f82cea1",
+  "text": "Ao circular nesta via pública sei que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Os cruzamentos são sempre desnivelados uma vez que se trata de uma via destinada a trânsito rápido."
+   },
+   {
+    "key": "b",
+    "text": "A entrada na via de trânsito deve fazer-se obrigatoriamente pela via de abrandamento."
+   },
+   {
+    "key": "c",
+    "text": "Posso encontrar entroncamentos."
+   }
+  ],
+  "image": "data/theory/images/98cb0624f3a51ce5.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "1633de7bf7b8",
+  "text": "Uma das principais características de uma auto-estrada é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ser uma via pública destinada a trânsito rápido."
+   },
+   {
+    "key": "b",
+    "text": "Haver cruzamentos de nível e acesso a propriedades marginais."
+   },
+   {
+    "key": "c",
+    "text": "Ser uma via pública localizada numa zona com edificações."
+   }
+  ],
+  "image": "data/theory/images/a94eb5c0030a6219.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "motorway"
+  ]
+ },
+ {
+  "id": "4f50a6ea4b06",
+  "text": "Nesta situação, devo transitar com:",
+  "options": [
+   {
+    "key": "a",
+    "text": "As luzes de estrada."
+   },
+   {
+    "key": "b",
+    "text": "As luzes de cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "As luzes de presença."
+   }
+  ],
+  "image": "data/theory/images/a955cb93e3ddefa2.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "34f7ee43e842",
+  "text": "Nesta situação devo utilizar as luzes de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Estrada."
+   },
+   {
+    "key": "b",
+    "text": "Cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "Presença."
+   }
+  ],
+  "image": "data/theory/images/a955cb93e3ddefa2.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "16f28c8bb9d6",
+  "text": "Como devo proceder ao circular nesta rotunda?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo utilizar sempre a via de trânsito mais à direita."
+   },
+   {
+    "key": "b",
+    "text": "Devo utilizar sempre a via de trânsito mais à esquerda se circular dentro de uma localidade."
+   },
+   {
+    "key": "c",
+    "text": "Devo utilizar a via de trânsito mais conveniente ao meu destino."
+   }
+  ],
+  "image": "data/theory/images/ac6cb085fc997687.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "3800351dfb31",
+  "text": "Nas rotundas um condutor deve utilizar a via de trânsito mais conveniente ao seu destino?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas nas rotundas que se localizam dentro de uma localidade."
+   },
+   {
+    "key": "b",
+    "text": "Sim, dentro ou fora de uma localidade."
+   },
+   {
+    "key": "c",
+    "text": "Não, os condutores devem utilizar sempre a via de trânsito mais à direita."
+   }
+  ],
+  "image": "data/theory/images/ac6cb085fc997687.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "3b4755153bb5",
+  "text": "Se pretender sair da rotunda na terceira via de saída:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo ocupar desde logo a via da direita."
+   },
+   {
+    "key": "b",
+    "text": "Posso ocupar qualquer das vias na rotunda."
+   },
+   {
+    "key": "c",
+    "text": "Devo ocupar a via da direita, só após passar a primeira e segunda saídas da rotunda."
+   }
+  ],
+  "image": "data/theory/images/b07ab4d8f68a83fd.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "924029c70973",
+  "text": "Se pretender sair da rotunda na primeira via de saída:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo ocupar a via da direita."
+   },
+   {
+    "key": "b",
+    "text": "Devo ocupar a via da esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Posso ocupar qualquer das vias na rotunda."
+   }
+  ],
+  "image": "data/theory/images/b07ab4d8f68a83fd.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "a2f37345ab9c",
+  "text": "Porque circulo num local bem iluminado devo utilizar as luzes de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Presença."
+   },
+   {
+    "key": "b",
+    "text": "Cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "Estrada."
+   }
+  ],
+  "image": "data/theory/images/b1dffdd5f774efd9.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "07617d45fe49",
+  "text": "Para mudar de direcção à esquerda estou bem colocado?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, pois só junto ao entroncamento devo colocar-me à esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Não, já deveria estar colocado na via de trânsito da esquerda."
+   }
+  ],
+  "image": "data/theory/images/ba1985a641bdcd01.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "f48258a1faf2",
+  "text": "Num cruzamento os condutores devem ceder sempre a passagem aos veículos que se deslocam sobre carris.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/bf8715b5dfd80fe5.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "3f8455b1151b",
+  "text": "A via a que a ambulância pretende aceder:",
+  "options": [
+   {
+    "key": "a",
+    "text": "É destinada ao trânsito rápido."
+   },
+   {
+    "key": "b",
+    "text": "Pode ter cruzamentos de nível."
+   }
+  ],
+  "image": "data/theory/images/c5357febb8a8512b.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "5b75fcc3115d",
+  "text": "A via a que a ambulância pretende aceder:",
+  "options": [
+   {
+    "key": "a",
+    "text": "É uma via destinada ao trânsito local."
+   },
+   {
+    "key": "b",
+    "text": "É uma via de trânsito rápido, sem cruzamentos de nível, nem acesso a propriedades marginais."
+   }
+  ],
+  "image": "data/theory/images/c5357febb8a8512b.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "852e4c51c9a5",
+  "text": "Não sendo possível o cruzamento entre os dois veículos nesta via, e estando o meu mais próximo do local onde podem cruzar, quem deve fazer marcha atrás?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O condutor outro veículo."
+   },
+   {
+    "key": "b",
+    "text": "Eu."
+   }
+  ],
+  "image": "data/theory/images/c5875b014fc9b7b3.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "57316adbc373",
+  "text": "O que deve fazer o outro condutor?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Fazer marcha atrás para que eu possa avançar."
+   },
+   {
+    "key": "b",
+    "text": "Continuar parado no meio do cruzamento para que eu o contorne."
+   },
+   {
+    "key": "c",
+    "text": "Avançar."
+   }
+  ],
+  "image": "data/theory/images/ca0098ded3f5a3fa.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "f23cd4aa6ad5",
+  "text": "Posso mudar de direcção para a esquerda no próximo entroncamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/cb39dc5079feda99.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "7985e192a11a",
+  "text": "No próximo entroncamento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Posso mudar de direcção para a esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Não posso mudar de direcção para a esquerda."
+   }
+  ],
+  "image": "data/theory/images/cb39dc5079feda99.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "28f8a3cb73ab",
+  "text": "Se conduzir um automóvel ligeiro de passageiros, posso mudar de direcção à direita no próximo entroncamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/ccf3b262c941ba7f.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "93e345ec075b",
+  "text": "Nesta situação torna-se necessário recorrer à manobra de marcha atrás. Quem deve recuar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aquele que estiver mais próximo do local em que o cruzamento é possível."
+   },
+   {
+    "key": "b",
+    "text": "Aquele que chegou depois ao local."
+   },
+   {
+    "key": "c",
+    "text": "Aquele que chegou primeiro ao troço."
+   }
+  ],
+  "image": "data/theory/images/cdf84bd5b44ab4cc.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "5905f4a18d9c",
+  "text": "Nesta situação, estando o meu veículo mais próximo do local em que o cruzamento é possível, quem deve recuar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Eu."
+   },
+   {
+    "key": "b",
+    "text": "O condutor do veículo dos bombeiros."
+   },
+   {
+    "key": "c",
+    "text": "O condutor do veículo que está a subir."
+   }
+  ],
+  "image": "data/theory/images/cdf84bd5b44ab4cc.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "e567242b82f5",
+  "text": "O veículo dos bombeiros está mais próximo do local em que o cruzamento é possível. Quem deve recuar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O meu veículo."
+   },
+   {
+    "key": "b",
+    "text": "O veículo dos bombeiros."
+   },
+   {
+    "key": "c",
+    "text": "O que for de menores dimensões."
+   }
+  ],
+  "image": "data/theory/images/cdf84bd5b44ab4cc.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "2b64691f11ca",
+  "text": "Posso virar para a esquerda, no próximo cruzamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se fizer a manobra com especial precaução."
+   },
+   {
+    "key": "b",
+    "text": "Não, tenho que seguir em frente."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque não há trânsito."
+   }
+  ],
+  "image": "data/theory/images/ce786057bdca79ce.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "258e1d5c8cb8",
+  "text": "Nesta situação, devo acender de imediato as luzes de cruzamento. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, para aumentar a visibilidade."
+   },
+   {
+    "key": "b",
+    "text": "Não, devo acender as luzes de presença."
+   },
+   {
+    "key": "c",
+    "text": "Não, as luzes de cruzamento à frente e de presença atrás devem estar sempre acesas."
+   }
+  ],
+  "image": "data/theory/images/cf5902c44be61ca0.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "33e19b19120e",
+  "text": "Posso efectuar a manobra de marcha atrás neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, estou sempre proibido de efectuar a manobra em locais cuja via de trânsito, pela sua largura, seja inapropriada à realização da manobra."
+   },
+   {
+    "key": "b",
+    "text": "Não, a manobra de marcha atrás é proibida em entroncamentos."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se em caso de cruzamento de veiculos tiver necessidade de efectuar a manobra."
+   }
+  ],
+  "image": "data/theory/images/d133951ad52d8fea.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "4819ff453672",
+  "text": "Para mudar de direcção para a direita no próximo entroncamento estou correctamente posicionado?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/d3462ece18684b97.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "ee0e04f687ff",
+  "text": "Nesta passagem estreita, porque estou mais perto do local em que o cruzamento é possível, devo ser eu a recuar.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/d6f735e11d2a35a0.jpeg",
+  "topics": [
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "ec46c640b2e8",
+  "text": "Nestas condições ambientais devo utilizar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "As luzes de presença."
+   },
+   {
+    "key": "b",
+    "text": "As luzes de estrada."
+   },
+   {
+    "key": "c",
+    "text": "As luzes de nevoeiro à retaguarda e de cruzamento."
+   }
+  ],
+  "image": "data/theory/images/d744410099987a43.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "165dcb4e9761",
+  "text": "Se me encontrar em situação em que as condições atmosféricas não me permitam circular em boas condições de visibilidade, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Suspender a marcha."
+   },
+   {
+    "key": "b",
+    "text": "Utilizar as luzes de perigo."
+   },
+   {
+    "key": "c",
+    "text": "Utilizar as luzes de cruzamento."
+   }
+  ],
+  "image": "data/theory/images/d744410099987a43.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "5a23d5cc33f5",
+  "text": "No cruzamento com estes veículos devo utilizar as luzes de estrada. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas para assinalar a minha presença."
+   },
+   {
+    "key": "b",
+    "text": "Sim, devo circular com as luzes de estrada ligadas."
+   },
+   {
+    "key": "c",
+    "text": "Não, é proibida a sua utilização."
+   }
+  ],
+  "image": "data/theory/images/dae532227c2dc976.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "b5ed8534dae9",
+  "text": "Ao circular nesta via de trânsito devo utilizar as luzes de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Presença."
+   },
+   {
+    "key": "b",
+    "text": "Cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "Estrada."
+   }
+  ],
+  "image": "data/theory/images/dc0365f85542af8a.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "51a011a81f1c",
+  "text": "Atendendo a que nenhum dos veículos que se encontra neste cruzamento pretende mudar de direcção, qual o veículo que passa em primeiro lugar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O veículo de cor preta."
+   },
+   {
+    "key": "b",
+    "text": "O veículo cinzento."
+   },
+   {
+    "key": "c",
+    "text": "O meu veículo."
+   }
+  ],
+  "image": "data/theory/images/dd5ee6df5cc1eae2.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "2b1e511060b1",
+  "text": "Nesta situação é obrigatório circular com as luzes de cruzamento.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/e246784cd05bfd04.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "e6f8d3c39bf4",
+  "text": "Em que circunstâncias devo circular com as luzes de cruzamento à frente e de presença atrás ligadas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Em toda e qualquer circunstância."
+   },
+   {
+    "key": "b",
+    "text": "Apenas quando circulo em auto-estrada."
+   },
+   {
+    "key": "c",
+    "text": "Somente quando a redução da visibilidade o justificar."
+   },
+   {
+    "key": "d",
+    "text": "Apenas quando houver grande intensidade de tráfego."
+   }
+  ],
+  "image": "data/theory/images/e6a600c287d59fce.jpeg",
+  "topics": [
+   "roundabouts_junctions",
+   "lights",
+   "motorway",
+   "defensive_driving"
+  ]
+ }
+]

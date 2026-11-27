@@ -1,0 +1,602 @@
+{
+ "fd96aea9ffca": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "A linha longitudinal contínua não pode ser pisada nem transposta, pelo que a inversão de marcha neste local é proibida; não é proibida em todos os entroncamentos, apenas nos de visibilidade reduzida.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "6759b609826e": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A marcha atrás só é proibida nos cruzamentos ou entroncamentos de visibilidade reduzida, não em todos.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "8781730e6a02": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Para mudar de direção à direita, o condutor deve aproximar-se, com a necessária antecedência, do limite direito da faixa de rodagem.",
+  "legal_reference": "CE art. 43.º"
+ },
+ "c41a2094c539": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "O condutor e todos os passageiros transportados são obrigados a usar os cintos de segurança com que o veículo esteja equipado.",
+  "legal_reference": "CE art. 82.º"
+ },
+ "875a9dab9140": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Os sistemas de retenção são obrigatórios em qualquer deslocação, independentemente da distância.",
+  "legal_reference": "CE art. 55.º"
+ },
+ "17c2f12f4932": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "É o condutor quem responde pelo transporte de menores sem os acessórios de segurança obrigatórios.",
+  "legal_reference": "CE art. 145.º"
+ },
+ "7bb7fdd468e9": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O transporte de passageiros menores sem os acessórios de segurança obrigatórios é uma infração imputada ao condutor.",
+  "legal_reference": "CE art. 145.º"
+ },
+ "754b6ac8561a": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Pelo transporte de menores sem cinto ou sistema de retenção responde o condutor, seja ou não progenitor.",
+  "legal_reference": "CE art. 145.º"
+ },
+ "20638f220bfd": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "O uso do cinto de segurança é obrigatório em qualquer via, dentro e fora das localidades.",
+  "legal_reference": "CE art. 82.º"
+ },
+ "d48a5b811d70": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Primeiro regula-se o banco, porque a posição de condução determina o ajuste dos espelhos; só depois se regulam os retrovisores.",
+  "legal_reference": null
+ },
+ "06fcea42eda9": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "Quem colocar o sinal de pré-sinalização, reparar o veículo ou remover o veículo ou a carga deve usar o colete retrorrefletor.",
+  "legal_reference": "CE art. 88.º"
+ },
+ "a3c1dbb9574b": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O cinto de segurança atua para reduzir as consequências de um acidente, por isso é um elemento de segurança passiva.",
+  "legal_reference": null
+ },
+ "7b4658e49177": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A responsabilidade pelo transporte de menores sem cinto recai sobre o condutor.",
+  "legal_reference": "CE art. 145.º"
+ },
+ "faab6b70ddf9": {
+  "answer": "c",
+  "confidence": 0.92,
+  "explanation": "Se o veículo está equipado com cintos, os ocupantes devem usá-los sempre que circulem na via pública.",
+  "legal_reference": "CE art. 82.º"
+ },
+ "da0cf32e07ca": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "O Código não impõe a almofada de ar em todos os ligeiros; o que é obrigatório é usar os dispositivos de segurança com que o veículo esteja equipado.",
+  "legal_reference": "CE art. 82.º"
+ },
+ "f1d484adc4d9": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O airbag atua para reduzir os ferimentos num acidente, sendo um elemento de segurança passiva.",
+  "legal_reference": null
+ },
+ "2ce8abcd181b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A almofada de ar frontal diminui as consequências de um embate, sendo um elemento de segurança passiva.",
+  "legal_reference": null
+ },
+ "5c1071455d0a": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Quem não utilizar os dispositivos de segurança, incluindo os passageiros, é sancionado com coima.",
+  "legal_reference": "CE art. 82.º"
+ },
+ "7ce38bdf27c5": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Quem proceder à remoção da carga de um veículo imobilizado deve usar o colete retrorrefletor.",
+  "legal_reference": "CE art. 88.º"
+ },
+ "336576eff66d": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Um passageiro adulto que não use o cinto é ele próprio responsável pela infração.",
+  "legal_reference": "CE art. 82.º"
+ },
+ "ba901c82bc1d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O sinal triangular com o peão sobre a passadeira adverte para a aproximação de uma passagem de peões.",
+  "legal_reference": "RST, sinal A16a"
+ },
+ "9239f1b93b7a": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "Com o semáforo verde para os veículos, os peões têm sinal vermelho; pode avançar-se com precaução, deixando passar quem já tenha iniciado a travessia.",
+  "legal_reference": "CE art. 103.º"
+ },
+ "6c7272c1c9d8": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O sinal adverte para a aproximação de uma passagem para peões.",
+  "legal_reference": "RST, sinal A16a"
+ },
+ "7dc00a6b7adc": {
+  "answer": "c",
+  "confidence": 0.92,
+  "explanation": "Mesmo com a luz verde, o peão só deve atravessar depois de se certificar de que o pode fazer em segurança.",
+  "legal_reference": null
+ },
+ "1f9a8bae5497": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A linha amarela contínua junto ao limite da faixa de rodagem indica que é proibido parar ou estacionar desse lado.",
+  "legal_reference": "RST, marca M12"
+ },
+ "b41028eb0f73": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A linha amarela contínua junto ao limite da faixa de rodagem proíbe parar ou estacionar desse lado em toda a sua extensão.",
+  "legal_reference": "RST, marca M12"
+ },
+ "f83b514f1e28": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O sinal fixa a velocidade máxima de 60 km/h, pelo que não se pode circular a 70 km/h.",
+  "legal_reference": "RST, sinal C13"
+ },
+ "016cd8e811b4": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "Não se deve iniciar a ultrapassagem sem condições de segurança; aguarda-se que o condutor da frente conclua a sua manobra antes de ultrapassar, respeitando o limite de 60 km/h.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "cfc40adcd30a": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "As raias oblíquas delimitadas por linha descontínua proíbem estacionar e entrar na área, salvo para manobras que manifestamente não apresentem perigo.",
+  "legal_reference": "RST art. 64.º, n.º 2"
+ },
+ "f896979cb70a": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As marcas formadas por barras inclinadas paralelas designam-se raias oblíquas.",
+  "legal_reference": "RST, marca M17"
+ },
+ "f6a1fcac94d1": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Numa rua estreita, marginada por edificações e com pouca visibilidade, deve moderar-se a velocidade e parar se necessário.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "6fc2807d91f7": {
+  "answer": "a",
+  "confidence": 0.92,
+  "explanation": "As ordens dos agentes reguladores do trânsito prevalecem sobre as prescrições dos sinais e sobre as regras de trânsito.",
+  "legal_reference": "CE art. 7.º, n.º 3"
+ },
+ "f4161511ca92": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "O braço levantado verticalmente é um sinal de paragem; os condutores que se apresentam na intersecção devem parar.",
+  "legal_reference": "RST art. 103.º"
+ },
+ "2453bd61b968": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "O sinal assinalado, de fundo azul com a indicação 'Lisboa A5 portagem', é um sinal de indicação de direção.",
+  "legal_reference": null
+ },
+ "a333a639f65e": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Embora o outro condutor devesse ter parado no STOP, já está dentro da intersecção; deve avançar-se com precaução, deixando-o concluir a manobra.",
+  "legal_reference": "CE art. 3.º"
+ },
+ "7e22c435d1cf": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Como o outro condutor já está muito adiantado na intersecção, deve aguardar-se que ele avance, evitando um acidente.",
+  "legal_reference": null
+ },
+ "290a405a82e3": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Nos locais assinalados com sinais de perigo, o condutor deve moderar especialmente a velocidade; aqui o semáforo controla a velocidade.",
+  "legal_reference": "CE art. 25.º, n.º 1, al. l)"
+ },
+ "c926fc850dae": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O sinal de perigo A22 indica a proximidade de um local regulado por sinalização luminosa.",
+  "legal_reference": "RST, sinal A22"
+ },
+ "7a2f999ad84a": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Deve ultrapassar-se pela direita o veículo cujo condutor assinalou que vai mudar de direção para a esquerda, desde que tenha deixado livre a parte direita da faixa.",
+  "legal_reference": "CE art. 37.º"
+ },
+ "2f5569932194": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Perante o sinal de perigo de animais, deve prestar-se atenção e moderar especialmente a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "52201c9b4bcd": {
+  "answer": "d",
+  "confidence": 0.92,
+  "explanation": "O sinal A19a indica um troço de via onde podem ser encontrados animais sem condutor.",
+  "legal_reference": "RST, sinal A19a"
+ },
+ "aeafbca63f1f": {
+  "answer": "a",
+  "confidence": 0.88,
+  "explanation": "As setas de desvio indicam que a via da direita vai ser suprimida, devendo passar-se em segurança para a via da esquerda.",
+  "legal_reference": "RST, marca M16"
+ },
+ "7aaefe7f7cac": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É proibido parar ou estacionar a menos de 5 m para a frente e 25 m para trás dos sinais de paragem de transporte coletivo de passageiros.",
+  "legal_reference": "CE art. 49.º, n.º 1, al. c)"
+ },
+ "d72c8d826ad9": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "O sinal H20a indica o local destinado à paragem, sendo colocado no próprio local de paragem.",
+  "legal_reference": "RST, sinal H20a"
+ },
+ "4c332eb7de66": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O sinal H20a indica a paragem de veículos de transporte coletivo de passageiros.",
+  "legal_reference": "RST, sinal H20a"
+ },
+ "00c06f374d1b": {
+  "answer": "b",
+  "confidence": 0.92,
+  "explanation": "O sinal C14a proíbe a ultrapassagem de outros veículos, exceto velocípedes, ciclomotores e motociclos de duas rodas.",
+  "legal_reference": "RST, sinal C14a"
+ },
+ "3b1ca7ff7400": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sinal B5 obriga a ceder a passagem aos veículos que transitam em sentido contrário no estreitamento.",
+  "legal_reference": "RST, sinal B5"
+ },
+ "d7d3c929395a": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sinal B5 obriga-me a ceder a passagem a quem vem em sentido contrário, não me dá prioridade.",
+  "legal_reference": "RST, sinal B5"
+ },
+ "079414026a8d": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "O sinal B5 regula a passagem num estreitamento, onde os veículos não podem cruzar-se em simultâneo; obriga a ceder a passagem a quem vem em sentido contrário.",
+  "legal_reference": "RST, sinal B5"
+ },
+ "ce2d98884a25": {
+  "answer": "c",
+  "confidence": 0.88,
+  "explanation": "Quem vem em sentido contrário encontra o sinal B6, que lhe dá prioridade de passagem no estreitamento.",
+  "legal_reference": "RST, sinal B6"
+ },
+ "f26731312968": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O sinal B5 significa cedência de passagem nos estreitamentos da faixa de rodagem aos veículos que circulam em sentido contrário.",
+  "legal_reference": "RST, sinal B5"
+ },
+ "b712a7aceb7b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O sinal C13 fixa a velocidade máxima de 80 km/h, que não pode ser excedida.",
+  "legal_reference": "RST, sinal C13"
+ },
+ "3c9cacccd754": {
+  "answer": "b",
+  "confidence": 0.92,
+  "explanation": "O sinal C14a proíbe a ultrapassagem de automóveis; só é permitida a de velocípedes, ciclomotores e motociclos de duas rodas.",
+  "legal_reference": "RST, sinal C14a"
+ },
+ "0d68b0836284": {
+  "answer": "b",
+  "confidence": 0.92,
+  "explanation": "O sinal de pavimento escorregadio com a indicação 'Gelo' obriga a moderar a velocidade.",
+  "legal_reference": "CE art. 25.º, n.º 1, al. j) e l)"
+ },
+ "4985cd971a65": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Com menos aderência a distância de travagem aumenta, por isso deve diminuir-se a velocidade e aumentar a distância de segurança.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "92db89a1de7a": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Perante um ciclista à frente, o condutor deve adaptar a sua condução ao comportamento dos outros utentes, prevendo as suas reações.",
+  "legal_reference": null
+ },
+ "c6929d20ca8c": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Numa via sem marcas e com um ciclista à frente, deve estar-se atento a toda a informação relevante para a condução.",
+  "legal_reference": null
+ },
+ "6cba2a2250f7": {
+  "answer": "c",
+  "confidence": 0.92,
+  "explanation": "A curva à frente, com visibilidade reduzida pelo nevoeiro, obriga a moderar especialmente a velocidade.",
+  "legal_reference": "CE art. 25.º, n.º 1, al. h)"
+ },
+ "be6b47e185e5": {
+  "answer": "c",
+  "confidence": 0.88,
+  "explanation": "Termina a limitação de 40 km/h e passa a aplicar-se o limite geral fora das localidades para ligeiros, 90 km/h.",
+  "legal_reference": "RST, sinal C20a"
+ },
+ "2b64a8a04ae7": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O sinal C20a indica o fim da limitação de velocidade indicada no sinal.",
+  "legal_reference": "RST, sinal C20a"
+ },
+ "142cc5d5ac55": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O sinal circular branco com o número barrado indica o fim da limitação de velocidade de 40 km/h.",
+  "legal_reference": "RST, sinal C20a"
+ },
+ "58dc44fcb224": {
+  "answer": "b",
+  "confidence": 0.92,
+  "explanation": "Antes de ultrapassar, deve verificar-se pelos espelhos que nenhum condutor que segue atrás iniciou já a ultrapassagem.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "341529c05483": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "O sinal de pavimento escorregadio (gelo) exige velocidade moderada, adequada ao perigo sinalizado.",
+  "legal_reference": "RST, sinal A5"
+ },
+ "8573ec5e169c": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "O sinal de perigo de pavimento escorregadio obriga a especial atenção; não fixa nenhum limite de 40 km/h nem se refere a bermas baixas.",
+  "legal_reference": "RST, sinal A5"
+ },
+ "994e2b1edd01": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O sinal A17 indica a proximidade de um local frequentemente utilizado por velocípedes que entram ou atravessam a via.",
+  "legal_reference": "RST, sinal A17"
+ },
+ "5d41fe28479c": {
+  "answer": "b",
+  "confidence": 0.92,
+  "explanation": "O sinal com a locomotiva (A27) indica a aproximação de uma passagem de nível sem guarda.",
+  "legal_reference": "RST, sinal A27"
+ },
+ "61dbdc37d61a": {
+  "answer": "a",
+  "confidence": 0.92,
+  "explanation": "O sinal A27 indica a proximidade de uma passagem de nível sem cancelas ou barreiras.",
+  "legal_reference": "RST, sinal A27"
+ },
+ "d17c2a88c230": {
+  "answer": "c",
+  "confidence": 0.92,
+  "explanation": "Na aproximação de uma passagem de nível deve reduzir-se a velocidade.",
+  "legal_reference": "CE art. 25.º, n.º 1, al. i)"
+ },
+ "c556468430bf": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "O sinal de passagem estreita obriga a reduzir a velocidade; dentro das localidades os sinais sonoros só se usam em caso de perigo iminente.",
+  "legal_reference": "CE art. 22.º"
+ },
+ "aa430fba3458": {
+  "answer": "b",
+  "confidence": 0.88,
+  "explanation": "O sinal de perigo de passagem estreita exige velocidade especialmente moderada; não define quem passa primeiro.",
+  "legal_reference": "RST, sinal A4"
+ },
+ "5589a180c470": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Dentro das localidades os sinais sonoros só podem ser usados em caso de perigo iminente.",
+  "legal_reference": "CE art. 22.º"
+ },
+ "3db4e6e70698": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O sinal de velocidade máxima é um sinal de proibição.",
+  "legal_reference": "RST, sinal C13"
+ },
+ "67a8749c66ce": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O sinal proíbe exceder a velocidade nele indicada, 50 km/h.",
+  "legal_reference": "RST, sinal C13"
+ },
+ "15939845f13f": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Após o sinal, não se pode ultrapassar a velocidade de 50 km/h indicada.",
+  "legal_reference": "RST, sinal C13"
+ },
+ "f79355dd8aec": {
+  "answer": "a",
+  "confidence": 0.92,
+  "explanation": "Mesmo em missão urgente, os condutores são obrigados a suspender a marcha perante o sinal de paragem obrigatória em cruzamento ou entroncamento.",
+  "legal_reference": "CE art. 64.º, n.º 2, al. b)"
+ },
+ "3dfe4591da45": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Perante a linha de paragem com o sinal STOP, é obrigatório parar antes da marca e só depois avançar, cedendo a passagem.",
+  "legal_reference": "RST, sinal B2"
+ },
+ "075f138a62d6": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sinal de perigo de passagem estreita obriga a circular a velocidade especialmente moderada.",
+  "legal_reference": "CE art. 25.º, n.º 1, al. l)"
+ },
+ "f5cdbe01d9f1": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O sinal A4 indica uma passagem estreita, ou seja, um estreitamento da via.",
+  "legal_reference": "RST, sinal A4"
+ },
+ "425c062eab66": {
+  "answer": "b",
+  "confidence": 0.88,
+  "explanation": "O sinal triangular com o peão sobre as barras da passadeira (A16a) indica a aproximação de uma passagem para peões.",
+  "legal_reference": "RST, sinal A16a"
+ },
+ "495f6ae75244": {
+  "answer": "a",
+  "confidence": 0.88,
+  "explanation": "O sinal A16a avisa da aproximação de uma passagem para peões, pelo que se deve moderar a velocidade.",
+  "legal_reference": "CE art. 25.º, n.º 1, al. a)"
+ },
+ "ce7c00c6b404": {
+  "answer": "a",
+  "confidence": 0.92,
+  "explanation": "As marcas amarelas são de sinalização temporária e têm o mesmo valor das brancas; a linha contínua não pode ser transposta.",
+  "legal_reference": "RST art. 77.º, n.º 3 e art. 91.º"
+ },
+ "837041e44adf": {
+  "answer": "c",
+  "confidence": 0.92,
+  "explanation": "Na sinalização temporária usam-se marcas rodoviárias de cor amarela.",
+  "legal_reference": "RST art. 91.º"
+ },
+ "dc55959b9f53": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "É proibido parar ou estacionar a menos de 5 m para a frente e 25 m para trás dos sinais de paragem de transporte coletivo de passageiros.",
+  "legal_reference": "CE art. 49.º, n.º 1, al. c)"
+ },
+ "34cb18ecd72d": {
+  "answer": "c",
+  "confidence": 0.88,
+  "explanation": "Junto ao sinal de paragem de transportes coletivos é proibido parar ou estacionar.",
+  "legal_reference": "CE art. 49.º, n.º 1, al. c)"
+ },
+ "1c3a240b1ae0": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "As faixas estão separadas por raias oblíquas delimitadas por linha contínua e o sinal de obrigação impõe o sentido; a inversão de marcha não é possível neste local.",
+  "legal_reference": "RST, marcas M17"
+ },
+ "9a5b8900c81c": {
+  "answer": "b",
+  "confidence": 0.92,
+  "explanation": "Atrás de um veículo longo, deve manter-se uma distância de segurança suficiente para evitar acidentes.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "1f472f11ae38": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A linha contínua no eixo da via proíbe a transposição, impedindo a ultrapassagem neste local.",
+  "legal_reference": "RST, marca M1"
+ },
+ "1a2441fd5d52": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O sinal A14 indica um lugar frequentado por crianças, como uma escola ou parque.",
+  "legal_reference": "RST, sinal A14"
+ },
+ "aa32e6a06f60": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O sinal A14 indica a proximidade de um local frequentado por crianças.",
+  "legal_reference": "RST, sinal A14"
+ },
+ "af5772f47f00": {
+  "answer": "c",
+  "confidence": 0.88,
+  "explanation": "O sinal indica uma via reservada a automóveis e motociclos, onde o limite geral para ligeiros é 100 km/h.",
+  "legal_reference": "RST, sinal H25"
+ },
+ "30b301a55484": {
+  "answer": "a",
+  "confidence": 0.88,
+  "explanation": "Numa via reservada a automóveis e motociclos, um ligeiro de passageiros pode circular até 100 km/h.",
+  "legal_reference": "RST, sinal H25"
+ },
+ "1bff777fa0d9": {
+  "answer": "a",
+  "confidence": 0.88,
+  "explanation": "Fora das autoestradas cada barra do sinal de aproximação de saída vale 150 m; as duas barras correspondem aos 300 m indicados.",
+  "legal_reference": "RST, sinais O4"
+ },
+ "88d6758ec5be": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A cor verde nos sinais de indicação corresponde aos itinerários principais.",
+  "legal_reference": "RST art. 18.º"
+ },
+ "dee0c5264212": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O sinal A20 indica a proximidade de um túnel.",
+  "legal_reference": "RST, sinal A20"
+ },
+ "35d336b541dc": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sinal de aproximação de saída indica a distância a que se encontra a próxima saída.",
+  "legal_reference": "RST, sinais O4"
+ },
+ "d1fbd6ec0e9c": {
+  "answer": "a",
+  "confidence": 0.92,
+  "explanation": "O sinal azul de aproximação de saída indica que a próxima saída da autoestrada fica a 750 m.",
+  "legal_reference": "RST, sinais O4"
+ },
+ "254aebcbbbfc": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Nas autoestradas cada barra vale 250 m, pelo que antes da saída surgem ainda os sinais dos 500 m e dos 250 m.",
+  "legal_reference": "RST, sinais O4"
+ },
+ "7e4819d2ffb5": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sinal C16 proíbe parar e estacionar, mas não proíbe a inversão do sentido de marcha.",
+  "legal_reference": "RST, sinal C16"
+ },
+ "e74e47c20b8f": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O sinal com as setas horizontais e '2 m' (C8) proíbe o trânsito a veículos com largura superior a 2 metros.",
+  "legal_reference": "RST, sinal C8"
+ },
+ "da75c54c766c": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O limite de altura (C9) é de 2,5 m; um veículo com mais de 2 m pode passar desde que não exceda essa altura.",
+  "legal_reference": "RST, sinal C9"
+ }
+}

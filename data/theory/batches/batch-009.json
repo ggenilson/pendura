@@ -1,0 +1,2134 @@
+[
+ {
+  "id": "e843969f9d1f",
+  "text": "Nesta situação, quem tem o direito de passar em primeiro lugar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O outro condutor, porque se apresenta pela direita."
+   },
+   {
+    "key": "b",
+    "text": "Eu, porque o outro condutor está a entrar numa auto-estrada."
+   }
+  ],
+  "image": "data/theory/images/83e8817fea579320.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "09f9bcc24251",
+  "text": "Colocar correctamente as mãos no volante deve ser um princípio para uma condução mais segura?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas enquanto o condutor não tiver muita experiência."
+   },
+   {
+    "key": "b",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque colocar as duas mãos no volante é necessário apenas quando se circula em auto-estrada."
+   }
+  ],
+  "image": "data/theory/images/897a6b9913b457cf.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "652f1f4da38e",
+  "text": "Como se designa a via de trânsito à minha direita e que permite a entrada na auto-estrada?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Via reversível."
+   },
+   {
+    "key": "b",
+    "text": "Via de abrandamento."
+   },
+   {
+    "key": "c",
+    "text": "Via de aceleração."
+   }
+  ],
+  "image": "data/theory/images/99589365f74be2f3.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "ece8da258ab7",
+  "text": "A via de abrandamento é a via de trânsito mais à direita e destinada aos veículos que pretendam sair da auto-estrada.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/a55ebdee8c3d728e.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "b2503c3976a6",
+  "text": "Ao circular em auto-estrada estou obrigado a circular:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pela via de trânsito mais conveniente ao meu destino."
+   },
+   {
+    "key": "b",
+    "text": "Pela via de trânsito mais à esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Pela via de trânsito mais à direita."
+   }
+  ],
+  "image": "data/theory/images/a94eb5c0030a6219.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "9917aeb22568",
+  "text": "Para facilitar a passagem de um veículo que segue em missão urgente de socorro numa auto-estrada devo desviar-me:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Para a esquerda, aproximando-me do eixo da faixa de rodagem se necessário."
+   },
+   {
+    "key": "b",
+    "text": "Para a direita, utilizando a berma se necessário."
+   },
+   {
+    "key": "c",
+    "text": "De modo a facilitar a sua passagem pela berma."
+   }
+  ],
+  "image": "data/theory/images/bef71599eda69484.jpeg",
+  "topics": [
+   "motorway",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "ec60b3ece9e3",
+  "text": "Sempre que entro numa auto-estrada, pelo ramal de acesso, sou obrigado a ceder passagem aos veículos que nela circulam?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/c5357febb8a8512b.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "4066ae2b05c3",
+  "text": "Nesta situação, que veículo é obrigado a ceder passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O veículo que circular mais devagar."
+   },
+   {
+    "key": "b",
+    "text": "A ambulância, porque vai entrar numa auto-estrada."
+   },
+   {
+    "key": "c",
+    "text": "O meu automóvel, porque se vai cruzar com a ambulância."
+   }
+  ],
+  "image": "data/theory/images/c5357febb8a8512b.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "ea4235697b6a",
+  "text": "Para seguir em direcção à auto-estrada do norte:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ocupo a via de trânsito adequada."
+   },
+   {
+    "key": "b",
+    "text": "Devo mudar rapidamente de via de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Devo mudar com muita precaução de via de trânsito."
+   }
+  ],
+  "image": "data/theory/images/c9eba665f2d8e82b.jpeg",
+  "topics": [
+   "motorway",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "31e50ed35bc7",
+  "text": "No planeamento de um serviço de transporte, no qual a rapidez do mesmo é importante, deve verificar-se no mapa:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A representação de auto-estradas, IP`s, IC`s e outras estradas que melhor sirvam o itinerário pretendido;"
+   },
+   {
+    "key": "b",
+    "text": "As estradas que servem o destino pretendido, já que actualmente todas as estradas são igualmente rápidas;"
+   },
+   {
+    "key": "c",
+    "text": "Principalmente, a representação de IC´s e estradas municipais, já que estas vias são das mais rápidas e isentas de portagem."
+   }
+  ],
+  "image": "data/theory/images/f04866923f3a08a2.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "50c54b28498c",
+  "text": "Regra geral, nas auto-estradas, devo transitar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Na via de trânsito da esquerda, porque é mais rápido."
+   },
+   {
+    "key": "b",
+    "text": "Sempre na via de trânsito da esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Na via de trânsito mais à direita."
+   }
+  ],
+  "image": "data/theory/images/f3b572f80932d22a.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "630a2bf12e88",
+  "text": "Como regra geral nas auto-estradas, a circulação deve ser feita:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pela faixa de rodagem da esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Pelo lado direito da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Pela via de trânsito da esquerda."
+   }
+  ],
+  "image": "data/theory/images/f3b572f80932d22a.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "2a319837eb3c",
+  "text": "Os efeitos do vento lateral podem de um modo geral, ser mais nocivos, quando conduzo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Num itinerário complementar."
+   },
+   {
+    "key": "b",
+    "text": "Numa via urbana."
+   },
+   {
+    "key": "c",
+    "text": "Numa auto-estrada."
+   }
+  ],
+  "image": "data/theory/images/f642679c2e7a288c.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "05245f3884b3",
+  "text": "Os mapas de estradas incluem a identificação numérica das diferentes estradas neles representadas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim;"
+   },
+   {
+    "key": "b",
+    "text": "Não, somente incluem a identificação alfabética;"
+   },
+   {
+    "key": "c",
+    "text": "Não, excepto no caso das auto-estradas."
+   }
+  ],
+  "image": "data/theory/images/fa2d10477e3f54dc.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "d684734522f8",
+  "text": "O veículo que circula à minha frente vai:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mudar de direcção."
+   },
+   {
+    "key": "b",
+    "text": "Ultrapassar."
+   },
+   {
+    "key": "c",
+    "text": "Inverter a marcha."
+   }
+  ],
+  "image": "data/theory/images/00c3c5e527e1aac1.jpeg",
+  "topics": [
+   "overtaking",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "a4b1d0593392",
+  "text": "Posso ultrapassar o veículo da frente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que sinalize correctamente a manobra."
+   },
+   {
+    "key": "b",
+    "text": "Não, pois o veículo da frente manifesta a mesma intenção."
+   },
+   {
+    "key": "c",
+    "text": "Não, é proibido ultrapassar neste local."
+   }
+  ],
+  "image": "data/theory/images/01046a1bd038acaa.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "f0e07bd1588b",
+  "text": "Nesta situação, a ultrapassagem pela direita é permitida?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se o condutor do veículo de tracção animal mudar de direcção à esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Sim, independentemente do trajecto a seguir pelo condutor de tracção animal."
+   },
+   {
+    "key": "c",
+    "text": "Não, nunca é permitido ultrapassar nas intersecções."
+   }
+  ],
+  "image": "data/theory/images/01b497372dffb516.jpeg",
+  "topics": [
+   "overtaking",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "d25426f904a6",
+  "text": "O condutor do veículo de tracção animal muda de direcção à esquerda. Posso ultrapassar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, posso ultrapassar pelo lado esquerdo, porque conduzo um veículo mais rápido."
+   },
+   {
+    "key": "b",
+    "text": "Não posso ultrapassar, porque me encontro num entroncamento."
+   },
+   {
+    "key": "c",
+    "text": "Posso ultrapassar pela direita, se pretender seguir em frente."
+   }
+  ],
+  "image": "data/theory/images/01b497372dffb516.jpeg",
+  "topics": [
+   "overtaking",
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "ec22fbcb5b33",
+  "text": "Neste local, posso circular na via mais à esquerda:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Para inverter o sentido de marcha."
+   },
+   {
+    "key": "b",
+    "text": "Para mudar de direcção para a esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Para efectuar uma ultrapassagem."
+   }
+  ],
+  "image": "data/theory/images/057ce886a75389dc.jpeg",
+  "topics": [
+   "overtaking",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "06969ae04eec",
+  "text": "Circulo dentro de uma localidade, posso utilizar a via de trânsito mais à esquerda?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que seja conveniente ao meu destino ou para ultrapassar."
+   },
+   {
+    "key": "b",
+    "text": "Sim, para mudar de direcção para a direita."
+   },
+   {
+    "key": "c",
+    "text": "Sim, apenas para efectuar uma ultrapassagem."
+   }
+  ],
+  "image": "data/theory/images/057ce886a75389dc.jpeg",
+  "topics": [
+   "overtaking",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "3e8107c4555d",
+  "text": "Que manobra estou proibido de realizar no local em que me encontro?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ultrapassagem."
+   },
+   {
+    "key": "b",
+    "text": "A paragem fora da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "O estacionamento na faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/0ce20d83f09fffb2.jpeg",
+  "topics": [
+   "overtaking",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "1cd5f04b12c0",
+  "text": "O veículo que me ultrapassa procede correctamente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, a linha marcada no pavimento permite."
+   },
+   {
+    "key": "b",
+    "text": "Não, a linha marcada no pavimento não o permite."
+   }
+  ],
+  "image": "data/theory/images/112605487681c55c.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "7061fcbbdc82",
+  "text": "Onde estou proibido de realizar a manobra de ultrapassagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas antes da passagem assinalada para a travessia de peões."
+   },
+   {
+    "key": "b",
+    "text": "Apenas na passagem assinalada para a travessia de peões."
+   },
+   {
+    "key": "c",
+    "text": "Imediatamente antes e na passagem assinalada para a travessia de peões."
+   }
+  ],
+  "image": "data/theory/images/1daa066b2f13a17b.jpeg",
+  "topics": [
+   "overtaking",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "a56591e7184b",
+  "text": "Posso ser ultrapassado no local em que me encontro?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, em circunstância alguma."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que sejam tomadas as devidas precauções."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desde que não haja peões que pretendam atravessar a faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/1daa066b2f13a17b.jpeg",
+  "topics": [
+   "overtaking",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "4c218ea5380d",
+  "text": "Posso transpor a marca longitudinal contínua existente nesta via pública?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas para ultrapassar."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas para mudar de direcção à esquerda no entroncamento."
+   },
+   {
+    "key": "c",
+    "text": "Não, a marca não pode ser transposta nem pisada."
+   }
+  ],
+  "image": "data/theory/images/248b611197d52f78.jpeg",
+  "topics": [
+   "overtaking",
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "52cb05f831d7",
+  "text": "Neste local não posso ultrapassar um automóvel.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/2b7de01e64fa34a9.png",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "e07903aa8282",
+  "text": "É proibida a ultrapassagem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Somente mas passagens assinaladas para a travessia de peões."
+   },
+   {
+    "key": "b",
+    "text": "Imediatamente antes e nas passagens assinaladas para a travessia de peões e velocípedes."
+   },
+   {
+    "key": "c",
+    "text": "Somente nas lombas."
+   }
+  ],
+  "image": "data/theory/images/2ed5beae915ea185.jpeg",
+  "topics": [
+   "overtaking",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "744aa119282e",
+  "text": "A carga de um veículo pode ultrapassar, na largura, os contornos envolventes do veículo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que não exceda 10 cm."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desde que não exceda 20 cm."
+   }
+  ],
+  "image": "data/theory/images/2fa14ba33a160d94.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "27bfd1c96acb",
+  "text": "Nesta situação, devo ultrapassar o condutor do velocípede.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/3007ba2e207e94cc.jpeg",
+  "topics": [
+   "overtaking",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "f5262cb08ad3",
+  "text": "Nesta situação posso ultrapassar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que não transponha a guia."
+   }
+  ],
+  "image": "data/theory/images/3615872f24b94f28.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "8885d6f21e1d",
+  "text": "Posso utilizar os máximos?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se iniciar uma ultrapassagem."
+   },
+   {
+    "key": "b",
+    "text": "Não, caso exista perigo de encandeamento."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se durante o percurso encontrar nevoeiro."
+   }
+  ],
+  "image": "data/theory/images/37673311b943fc4f.jpeg",
+  "topics": [
+   "overtaking",
+   "lights"
+  ]
+ },
+ {
+  "id": "d1c2f7ccbcf4",
+  "text": "Neste local condicionado ao pagamento de taxa, terá estacionado abusivamente o condutor que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Deixar ultrapassar uma hora para além do tempo pago."
+   },
+   {
+    "key": "b",
+    "text": "Não efectuar o pagamento."
+   },
+   {
+    "key": "c",
+    "text": "Estacionar o seu veículo por tempo superior a 30 minutos."
+   }
+  ],
+  "image": "data/theory/images/3ab5c63868c88ba2.jpeg",
+  "topics": [
+   "overtaking",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "9f2c5639bb64",
+  "text": "O condutor do veículo que circula à minha frente pode realizar a manobra de ultrapassagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, dado que sinaliza correctamente a sua intenção."
+   },
+   {
+    "key": "b",
+    "text": "Sim, uma vez que não há trânsito em sentido contrário."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque a ultrapassagem é proibida no local em que se encontra."
+   }
+  ],
+  "image": "data/theory/images/400d34f89cf326f8.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "92f26857d6c6",
+  "text": "Qual o tipo de visão mais importante para a realização de uma ultrapassagem em condições de segurança?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Visão cromática."
+   },
+   {
+    "key": "b",
+    "text": "Visão periférica."
+   },
+   {
+    "key": "c",
+    "text": "Visão em profundidade."
+   }
+  ],
+  "image": "data/theory/images/453360f67d1e8f5c.jpeg",
+  "topics": [
+   "overtaking",
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "295c52e9c064",
+  "text": "Posso utilizar o lado esquerdo da faixa de rodagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, para ultrapassar."
+   },
+   {
+    "key": "b",
+    "text": "Sim, para circular."
+   },
+   {
+    "key": "c",
+    "text": "Não, nunca posso."
+   }
+  ],
+  "image": "data/theory/images/468e72a92876fda8.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "bad4ec30d7ce",
+  "text": "Posso utilizar o lado esquerdo da faixa de rodagem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Como posição normal de circulação."
+   },
+   {
+    "key": "b",
+    "text": "Para parar."
+   },
+   {
+    "key": "c",
+    "text": "Para ultrapassar o veículo."
+   }
+  ],
+  "image": "data/theory/images/468e72a92876fda8.jpeg",
+  "topics": [
+   "overtaking",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "5cd936edca68",
+  "text": "Neste local posso ultrapassar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/47867112e941600d.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "ecc53c13e7f9",
+  "text": "Posso pisar ou transpor a linha longitudinal contínua à minha direita?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, para efectuar a manobra de ultrapassagem."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas para entrar na área de serviço."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/4880319b51642e3d.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "c612a1a059d7",
+  "text": "Conduzo um veículo de reduzidas dimensões. Havendo espaço posso ultrapassar pela direita.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/495c754c6d863b07.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "a7833290ec0e",
+  "text": "Um dos cuidados a ter na disposição da carga, é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O equilíbrio do veículo."
+   },
+   {
+    "key": "b",
+    "text": "A altura da carga não ultrapassar os 3 metros."
+   },
+   {
+    "key": "c",
+    "text": "O peso total do veículo, tendo em conta que este não pode ultrapassar a tara."
+   }
+  ],
+  "image": "data/theory/images/49e2fa23fc525dce.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "b9a00a0873b1",
+  "text": "Nesta situação posso ultrapassar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/4a453eb535f727d1.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "f2a8c6f2f8d9",
+  "text": "Neste local, os utentes de veículos de duas rodas devem realizar a manobra de ultrapassagem pelo lado direito.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/4baab5a6046bcc23.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "7cd669ddb740",
+  "text": "Neste local, estou proibido de ultrapassar o velocípede.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/4d191e1dc33864a4.jpeg",
+  "topics": [
+   "overtaking",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "81d2c06f22dc",
+  "text": "Dentro do túnel não posso:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Inverter o sentido de marcha."
+   },
+   {
+    "key": "b",
+    "text": "Ultrapassar."
+   },
+   {
+    "key": "c",
+    "text": "Ultrapassar e inverter o sentido de marcha."
+   }
+  ],
+  "image": "data/theory/images/5211571b180f83d6.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "c250aee4fae8",
+  "text": "Nos túneis é permitido:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Inverter o sentido de marcha."
+   },
+   {
+    "key": "b",
+    "text": "Ultrapassar."
+   },
+   {
+    "key": "c",
+    "text": "Ultrapassar e inverter o sentido de marcha."
+   }
+  ],
+  "image": "data/theory/images/5211571b180f83d6.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "8a99902fda6c",
+  "text": "Posso utilizar o lado esquerdo da faixa de rodagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, para ultrapassar ou mudar de direcção."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas para ultrapassar."
+   },
+   {
+    "key": "c",
+    "text": "Não, nunca posso utilizar o lado esquerdo da faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/548b0121244d586d.jpeg",
+  "topics": [
+   "overtaking",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "b7d272d9e7fd",
+  "text": "Nesta situação posso iniciar a ultrapassagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/5637e5376e367462.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "3aefe75d31f3",
+  "text": "O condutor que está a ultrapassar, executa correctamente os procedimentos necessários para efectuar a manobra em segurança?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim"
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/5637e5376e367462.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "57ffbe01d483",
+  "text": "Circulo correctamente nesta via de trânsito?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque transito em auto-estrada."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se estiver a ultrapassar."
+   },
+   {
+    "key": "c",
+    "text": "Não, nunca posso circular na via da esquerda."
+   }
+  ],
+  "image": "data/theory/images/582453771cf31ffc.jpeg",
+  "topics": [
+   "overtaking",
+   "motorway"
+  ]
+ },
+ {
+  "id": "cc3e501ce846",
+  "text": "Circulo numa auto-estrada. Cometo uma infracção ao circular na via de trânsito da esquerda?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque estou a iniciar uma ultrapassagem."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque na auto-estrada é indiferente a via de trânsito em que circulo."
+   }
+  ],
+  "image": "data/theory/images/582453771cf31ffc.jpeg",
+  "topics": [
+   "overtaking",
+   "motorway"
+  ]
+ },
+ {
+  "id": "97a4d57efc50",
+  "text": "Dadas as reduzidas dimensões do veículo que conduzo a manobra de ultrapassagem deve ser realizada pelo lado direito.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/5cd7a75cd50a0f73.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "28fc4c047ea2",
+  "text": "Ao ultrapassar devo ter em atenção:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas a distância que me separa do veículo que circula à minha frente."
+   },
+   {
+    "key": "b",
+    "text": "Apenas a distância lateral face aos veículos que circulam ao meu lado."
+   },
+   {
+    "key": "c",
+    "text": "Todas as distâncias a manter em relação aos outros veículos."
+   }
+  ],
+  "image": "data/theory/images/5cd7a75cd50a0f73.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "d2508a7ad9e9",
+  "text": "Nesta faixa de rodagem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não posso ultrapassar."
+   },
+   {
+    "key": "b",
+    "text": "Não circulam veículos em sentido contrário."
+   },
+   {
+    "key": "c",
+    "text": "Como regra geral, não devo circular na via de trânsito mais á direita."
+   }
+  ],
+  "image": "data/theory/images/5ce192806f6dd318.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "26723eecf361",
+  "text": "Posso entrar no corredor de circulação:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Para mudar de direcção à direita."
+   },
+   {
+    "key": "b",
+    "text": "Para ultrapassar um veículo que pretenda mudar de direcção à esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Para seguir em frente, desde que não mude de direcção."
+   }
+  ],
+  "image": "data/theory/images/5ce192806f6dd318.jpeg",
+  "topics": [
+   "overtaking",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "f48fb03ad0a1",
+  "text": "Posso ultrapassar o condutor da frente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, uma vez que circulam veículos em sentido contrário."
+   },
+   {
+    "key": "b",
+    "text": "Sim posso, devendo sinalizar correctamente a manobra."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desde que realize a manobra pela direita."
+   }
+  ],
+  "image": "data/theory/images/5ce192806f6dd318.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "e6614dad1af5",
+  "text": "Sempre que pretender mudar de via de trânsito estou obrigado a assinalar a manobra?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, apenas estou obrigado a sinalizar as manobras de mudança de direcção, ultrapassagem ou inversão do sentido de marcha."
+   },
+   {
+    "key": "b",
+    "text": "Sim, estou sempre obrigado a sinalizar a manobra."
+   },
+   {
+    "key": "c",
+    "text": "Sim, estou obrigado a sinalizar a manobra, excepto se a faixa de rodagem tiver mais de duas vias de trânsito no mesmo sentido."
+   }
+  ],
+  "image": "data/theory/images/5cef1c9aadcf0a8e.jpeg",
+  "topics": [
+   "overtaking",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "27650eef97c9",
+  "text": "Devo iniciar a manobra de ultrapassagem imediatamente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque não existe trânsito em sentido oposto."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque neste local é proibida a execução de qualquer manobra."
+   },
+   {
+    "key": "c",
+    "text": "Não, não me é permitido."
+   }
+  ],
+  "image": "data/theory/images/5ffff4a4395720ce.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "38698d6f47a7",
+  "text": "Nestas condições atmosféricas devo utilizar os médios para:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avisar os outros condutores da aproximação de perigo."
+   },
+   {
+    "key": "b",
+    "text": "Assinalar a intenção de ultrapassar."
+   },
+   {
+    "key": "c",
+    "text": "Cruzar com o automóvel que transita em sentido oposto."
+   }
+  ],
+  "image": "data/theory/images/607c7d9998c70868.jpeg",
+  "topics": [
+   "overtaking",
+   "lights"
+  ]
+ },
+ {
+  "id": "c8d23bb8613e",
+  "text": "A manobra de ultrapassagem é proibida nesta curva de visibilidade reduzida. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/677dc156ad237ff5.jpeg",
+  "topics": [
+   "overtaking",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "52edf2a14163",
+  "text": "Posso realizar a manobra de ultrapassagem neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, a manobra é permitida."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas para veículos ligeiros."
+   },
+   {
+    "key": "c",
+    "text": "Não, a manobra é proibida."
+   }
+  ],
+  "image": "data/theory/images/677dc156ad237ff5.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "163a19705fe9",
+  "text": "Neste local posso ultrapassar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque é proibido ultrapassar em todas as curvas."
+   },
+   {
+    "key": "b",
+    "text": "Sim, caso possa realizar a manobra em segurança."
+   }
+  ],
+  "image": "data/theory/images/69156650b48505ab.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "9103a3200e14",
+  "text": "As luzes de cruzamento servem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Para indicar a manobra de ultrapassagem."
+   },
+   {
+    "key": "b",
+    "text": "Para iluminar o solo, simultaneamente com os máximos."
+   },
+   {
+    "key": "c",
+    "text": "Para iluminar a via sem causar encandeamento."
+   }
+  ],
+  "image": "data/theory/images/6ab1c7a0b4f928aa.jpeg",
+  "topics": [
+   "overtaking",
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "59e61ecbc5c5",
+  "text": "Nesta situação, se pretender ultrapassar o veículo que circula à minha frente devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certificar-me que posso retomar a direita sem perigo para aqueles que aí transitam."
+   },
+   {
+    "key": "b",
+    "text": "Efectuar a manobra pelo lado direito da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Manter uma distância de segurança em relação ao veículo da frente não inferior a 50 metros."
+   }
+  ],
+  "image": "data/theory/images/6c2094bbb60b384d.jpeg",
+  "topics": [
+   "overtaking",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "857c6ffa6e7d",
+  "text": "Posso iniciar a manobra de ultrapassagem se o condutor do veículo que circula à minha frente assinalar a sua intenção de ultrapassar um terceiro veículo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que ainda não tenha dado início à manobra de ultrapassagem."
+   },
+   {
+    "key": "b",
+    "text": "Sim, posso iniciar mas não concluir a manobra de ultrapassagem."
+   },
+   {
+    "key": "c",
+    "text": "Não, estou proibido de iniciar a manobra."
+   }
+  ],
+  "image": "data/theory/images/6c2094bbb60b384d.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "04cd42a91059",
+  "text": "Estou a ser correctamente ultrapassado?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, estou."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque a realização da manobra pode provocar embaraço para o trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque é proibido ultrapassar nas pontes."
+   }
+  ],
+  "image": "data/theory/images/6fe820d8df9c2863.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "94be505d81db",
+  "text": "Neste local é proibido ultrapassar.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/70d05f2e28bbbb98.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "464c8f5811a2",
+  "text": "Se pretender ultrapassar o veículo de mercadorias que circula à minha frente, devo fazê-lo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas pela esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Apenas pela direita."
+   },
+   {
+    "key": "c",
+    "text": "Por qualquer um dos lados."
+   }
+  ],
+  "image": "data/theory/images/70d05f2e28bbbb98.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "d019a0e94652",
+  "text": "Sempre que à minha frente circula um veículo de marcha lenta, a manobra de ultrapassagem é permitida.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/72190cd4d6247377.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "6a87d996b2a7",
+  "text": "Existindo mais do que uma via de trânsito no mesmo sentido, na realização de uma manobra de ultrapassagem, o condutor:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Deve ocupar a via de trânsito à esquerda daquela em que circula o veículo ultrapassado."
+   },
+   {
+    "key": "b",
+    "text": "Pode ocupar qualquer das vias à esquerda do veículo ultrapassado."
+   }
+  ],
+  "image": "data/theory/images/72286094be8cc020.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "4e824a6be791",
+  "text": "Sempre que no mesmo sentido existem duas ou mais vias de trânsito, o condutor deve circular pela via mais à direita:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Podendo utilizar outra se não houver lugar naquela e somente para mudar de direção."
+   },
+   {
+    "key": "b",
+    "text": "Podendo utilizar outra se não houver lugar naquela e também para ultrapassar ou mudar de direção."
+   },
+   {
+    "key": "c",
+    "text": "Podendo utilizar outra se não houver lugar naquela e somente para ultrapassar."
+   }
+  ],
+  "image": "data/theory/images/72286094be8cc020.jpeg",
+  "topics": [
+   "overtaking",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "c47c6af8b281",
+  "text": "Ao ultrapassar o velocípede, devo ter especial atenção à distância lateral devido:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ao facto de circular numa via com trânsito num só sentido."
+   },
+   {
+    "key": "b",
+    "text": "À instabilidade característica deste veículo."
+   },
+   {
+    "key": "c",
+    "text": "Ao tipo de pavimento."
+   }
+  ],
+  "image": "data/theory/images/742c4f4118843c23.png",
+  "topics": [
+   "overtaking",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "f90c2a77d163",
+  "text": "Nesta situação, ao ultrapassar o velocípede, devo estar atento à sua instabilidade.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Errado, porque o condutor do velocípede, não pode alterar a trajectória."
+   },
+   {
+    "key": "b",
+    "text": "Certo, porque o condutor pode ter necessidade de alterar a trajectória."
+   },
+   {
+    "key": "c",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/742c4f4118843c23.png",
+  "topics": [
+   "overtaking",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "4562c398a545",
+  "text": "Nesta situação devo utilizar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sempre a via de trânsito da direita."
+   },
+   {
+    "key": "b",
+    "text": "A via de trânsito mais conveniente ao meu destino."
+   },
+   {
+    "key": "c",
+    "text": "A via de trânsito da direita, excepto para ultrapassar."
+   }
+  ],
+  "image": "data/theory/images/750068a753e8b804.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "bfc9fc09227e",
+  "text": "Na distribuição da mercadoria a transportar é necessário garantir:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Que o peso da tara não seja ultrapassado."
+   },
+   {
+    "key": "b",
+    "text": "O equilíbrio do veículo."
+   },
+   {
+    "key": "c",
+    "text": "Que tudo seja transportado independentemente de quaisquer regras de segurança."
+   }
+  ],
+  "image": "data/theory/images/75fe5cfe44c63781.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "2f2b89f7340f",
+  "text": "Perante esta situação posso transpor a linha existente no eixo da via?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, para mudar de direcção."
+   },
+   {
+    "key": "b",
+    "text": "Sim, para ultrapassar."
+   },
+   {
+    "key": "c",
+    "text": "Não, nunca posso."
+   }
+  ],
+  "image": "data/theory/images/76b992da2bdce406.jpeg",
+  "topics": [
+   "overtaking",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "c5de6225f048",
+  "text": "Posso transitar na via de trânsito em que me encontro?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se estiver a ultrapassar."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque existem duas vias em cada sentido, podendo transitar em qualquer uma."
+   },
+   {
+    "key": "c",
+    "text": "Sim, para inverter o sentido de marcha."
+   }
+  ],
+  "image": "data/theory/images/7708ec29b5f7a501.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "a32e4d2d014c",
+  "text": "Neste local a ultrapassagem é permitida?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque me aproximo duma curva."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque me aproximo duma curva e a visibilidade é reduzida."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque existem no mesmo sentido duas vias de trânsito."
+   }
+  ],
+  "image": "data/theory/images/7708ec29b5f7a501.jpeg",
+  "topics": [
+   "overtaking",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "00ea4c108779",
+  "text": "Ao ultrapassar um velocípede, devo ter em atenção:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas a distância de segurança que me separa do velocípede."
+   },
+   {
+    "key": "b",
+    "text": "Apenas a distância lateral que me separa do velocípede."
+   },
+   {
+    "key": "c",
+    "text": "Todas as distâncias a manter em relação ao velocípede."
+   }
+  ],
+  "image": "data/theory/images/777c741fa5c1cd19.jpeg",
+  "topics": [
+   "overtaking",
+   "vulnerable_users",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "523a8823a5ef",
+  "text": "Um condutor, ao conduzir um automóvel, deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Olhar só para os espelhos retrovisores pois pode estar a ser ultrapassado por algum veículo."
+   },
+   {
+    "key": "b",
+    "text": "Olhar de modo a explorar visualmente, e em pouco tempo, o maior número de pormenores que o rodeiam."
+   },
+   {
+    "key": "c",
+    "text": "Concentrar toda a sua visão no que se pode desenrolar na frente do veículo."
+   }
+  ],
+  "image": "data/theory/images/84ad7a43691eaa65.jpeg",
+  "topics": [
+   "overtaking",
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "29dab0e547a0",
+  "text": "Nesta situação, estou correctamente posicionado para proceder à ultrapassagem do veículo que circula à minha frente.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/86dec0c5b787ca56.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "c4e909341a70",
+  "text": "Conduzindo um veículo de duas rodas, a largura da faixa de rodagem é um factor a ter em atenção sempre que realizo a manobra de ultrapassagem.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/86dec0c5b787ca56.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "09cb01ea0fea",
+  "text": "Que manobra estou proibido de realizar no local em que me encontro?",
+  "options": [
+   {
+    "key": "a",
+    "text": "A ultrapassagem."
+   },
+   {
+    "key": "b",
+    "text": "A paragem."
+   },
+   {
+    "key": "c",
+    "text": "O estacionamento."
+   }
+  ],
+  "image": "data/theory/images/8744c28611285800.jpeg",
+  "topics": [
+   "overtaking",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "a4d685d1eef8",
+  "text": "Nesta situação, posso ultrapassar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/87c98ed11390f301.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "fd6638a8d6f8",
+  "text": "Neste local posso ultrapassar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que avise o outro condutor."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que realize a manobra com precaução."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/87c98ed11390f301.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "18d3393b08ca",
+  "text": "Posso ultrapassar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, não posso."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que o veículo da frente não pretenda mudar de direcção."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desde que sinalize a manobra."
+   }
+  ],
+  "image": "data/theory/images/87c98ed11390f301.jpeg",
+  "topics": [
+   "overtaking",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "52204215178f",
+  "text": "Regra geral a ultrapassagem deve efectuar-se pelo lado esquerdo. Concorda?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Sim, salvo se existir mais de uma via de trânsito no mesmo sentido."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/8820aabc79cf0ef2.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "7dc081be4182",
+  "text": "Se pretender ultrapassar o veículo que circula à minha frente, como devo efectuar a manobra?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pelo lado direito."
+   },
+   {
+    "key": "b",
+    "text": "Pelo lado esquerdo."
+   },
+   {
+    "key": "c",
+    "text": "Posso ultrapassar pelo lado direito ou esquerdo, desde que sinalize a manobra."
+   }
+  ],
+  "image": "data/theory/images/8820aabc79cf0ef2.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "b9b0be0d34ab",
+  "text": "A minha intenção é seguir em frente. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mudar de via de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Ultrapassar."
+   },
+   {
+    "key": "c",
+    "text": "Mudar de via de trânsito se pretender ultrapassar."
+   }
+  ],
+  "image": "data/theory/images/898045030919b212.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "953cc93bdaee",
+  "text": "Nesta situação, posso ultrapassar em segurança?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/8b510b5586671f37.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "3c642c8acfe0",
+  "text": "Nesta situação, posso ultrapassar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/8de19585c52d2c94.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "ad5fa5e2c06d",
+  "text": "Posso ultrapassar o veículo que circula à minha frente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque no local em que me encontro a manobra não é proibida."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que não se aproximem veículos em sentido contrário."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/90b2b28a82603198.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "327a836b79dd",
+  "text": "Tendo acabado de ultrapassar o veículo que circulava na via mais à direita, posso continuar a circular nesta via ou estou obrigado a passar para a via da direita?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Estou obrigado a passar para a via de trânsito mais à direita, logo que o possa fazer sem perigo."
+   },
+   {
+    "key": "b",
+    "text": "Posso continuar a circular nesta via de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Posso continuar a circular nesta ou na via de trânsito mais à esquerda."
+   }
+  ],
+  "image": "data/theory/images/953404ee27890da1.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "4af939917442",
+  "text": "Neste local é proibida a ultrapassagem.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/95be3e699079acae.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "05333cfadc2f",
+  "text": "Os condutores devem colocar a carga nos veículos de modo a:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não ultrapassar a tara do veículo."
+   },
+   {
+    "key": "b",
+    "text": "Não reduzir a visibilidade do condutor."
+   }
+  ],
+  "image": "data/theory/images/973a2e07fef33800.png",
+  "topics": [
+   "overtaking",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "df8946cf9a99",
+  "text": "Se eu não estiver a ultrapassar, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Continuar nesta via de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Mudar para a via de trânsito da direita."
+   },
+   {
+    "key": "c",
+    "text": "Mudar para a via de trânsito da esquerda."
+   }
+  ],
+  "image": "data/theory/images/97c62a24b6818e75.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "c70e6c93aeef",
+  "text": "Ao transitar nesta via de trânsito cometo uma infracção?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se não estiver a ultrapassar."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque existem três vias no mesmo sentido."
+   },
+   {
+    "key": "c",
+    "text": "Sim, independentemente de estar ou não a ultrapassar."
+   }
+  ],
+  "image": "data/theory/images/97c62a24b6818e75.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "f97b99539284",
+  "text": "Um dos cuidados a considerar no transporte de qualquer mercadoria, é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A segurança de todos os utentes."
+   },
+   {
+    "key": "b",
+    "text": "A autorização especial para o transporte de mercadorias."
+   },
+   {
+    "key": "c",
+    "text": "Que a carga não ultrapasse a altura do veículo."
+   }
+  ],
+  "image": "data/theory/images/99602bc92fa5d557.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ },
+ {
+  "id": "14a7eb3e214a",
+  "text": "Nesta situação, encontro-me correctamente posicionado nesta via de trânsito se pretender:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ultrapassar."
+   },
+   {
+    "key": "b",
+    "text": "Seguir em frente."
+   },
+   {
+    "key": "c",
+    "text": "Mudar de direcção à esquerda."
+   }
+  ],
+  "image": "data/theory/images/99dcf2e83ac88d24.jpeg",
+  "topics": [
+   "overtaking",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "c9a920a44589",
+  "text": "O que devo fazer relativamente ao veículo que segue à minha frente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Manter uma distância que me permita parar em segurança."
+   },
+   {
+    "key": "b",
+    "text": "Diminuir a distância de segurança."
+   },
+   {
+    "key": "c",
+    "text": "Aumentar a distância de segurança, para iniciar a ultrapassagem."
+   }
+  ],
+  "image": "data/theory/images/9c9f503bac6e74ca.jpeg",
+  "topics": [
+   "overtaking",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "9edd10e86763",
+  "text": "Nesta situação posso ultrapassar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/a147639abbd5e8de.jpeg",
+  "topics": [
+   "overtaking"
+  ]
+ }
+]

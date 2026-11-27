@@ -1,0 +1,2171 @@
+[
+ {
+  "id": "b4e02d731bd0",
+  "text": "Um condutor pode ser titular de mais do que uma carta de condução de modelo comunitário?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pode."
+   },
+   {
+    "key": "b",
+    "text": "Não pode."
+   }
+  ],
+  "image": "data/theory/images/e1d90750ed3b2dc4.jpeg",
+  "topics": [
+   "law_fines"
+  ]
+ },
+ {
+  "id": "9a02c094f89e",
+  "text": "Quem conduzir um veículo de qualquer categoria para a qual a respetiva carta de condução não confira habilitação é sancionado com:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Coima."
+   },
+   {
+    "key": "b",
+    "text": "Coima e inibição de conduzir por um período de um mês a um ano."
+   },
+   {
+    "key": "c",
+    "text": "Coima e inibição de conduzir por um período de dois meses a dois anos."
+   }
+  ],
+  "image": "data/theory/images/e1d90750ed3b2dc4.jpeg",
+  "topics": [
+   "law_fines"
+  ]
+ },
+ {
+  "id": "528dbd88355b",
+  "text": "O Código da Estrada sanciona o condutor de um veículo de tracção animal que cause impedimento para o trânsito?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, com coima."
+   },
+   {
+    "key": "b",
+    "text": "Não, excepto nos casos de perigo iminente."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/ee91125dccf29dc8.jpeg",
+  "topics": [
+   "law_fines"
+  ]
+ },
+ {
+  "id": "fe305dc9e32a",
+  "text": "Quando pela prática de uma infracção, é aplicada ao condutor uma coima, de quanto tempo dispõe para efectuar o seu pagamento voluntário?",
+  "options": [
+   {
+    "key": "a",
+    "text": "No máximo 10 dias úteis."
+   },
+   {
+    "key": "b",
+    "text": "15 dias úteis"
+   },
+   {
+    "key": "c",
+    "text": "30 dias."
+   }
+  ],
+  "image": "data/theory/images/f0d1f54d56d66522.jpeg",
+  "topics": [
+   "law_fines"
+  ]
+ },
+ {
+  "id": "129364a45217",
+  "text": "O documento de identificação do veículo pode ser apreendido pelas autoridades de fiscalização?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se o condutor não for o proprietário."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se estiver em mau estado de conservação, tornando ilegível qualquer informação."
+   }
+  ],
+  "image": "data/theory/images/f4fcf2675be5b701.png",
+  "topics": [
+   "law_fines"
+  ]
+ },
+ {
+  "id": "dc9a5d452d00",
+  "text": "É proibida a utilização das luzes de estrada?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se provocarem encandeamento."
+   },
+   {
+    "key": "b",
+    "text": "Sim."
+   },
+   {
+    "key": "c",
+    "text": "Sim, de noite."
+   }
+  ],
+  "image": "data/theory/images/048f254e74e85e85.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "7c92c1fd0603",
+  "text": "Nos automóveis, quais são as luzes obrigatórias destinadas a iluminar a via para a frente do veículo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Os mínimos e os médios."
+   },
+   {
+    "key": "b",
+    "text": "Os médios e as luzes de nevoeiro."
+   },
+   {
+    "key": "c",
+    "text": "Os mínimos e os máximos."
+   },
+   {
+    "key": "d",
+    "text": "Os médios e os máximos."
+   }
+  ],
+  "image": "data/theory/images/0faa0d2ec980aebd.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "916b4380d9f3",
+  "text": "Que luzes brancas são permitidas à retaguarda dos veículos?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Nenhumas, todas têm que ter a cor vermelha ou alaranjada."
+   },
+   {
+    "key": "b",
+    "text": "As luzes de marcha-atrás e da chapa de matrícula."
+   },
+   {
+    "key": "c",
+    "text": "As luzes de nevoeiro e de presença."
+   }
+  ],
+  "image": "data/theory/images/10f88f3120f9d3e2.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "e87edd6bdd63",
+  "text": "O painel de instrumentos que se apresenta na figura, pode ser legendado da seguinte forma:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A (indicador luminoso da pressão do óleo do motor), B (indicador luminoso da luz de máximos) e C (indicador luminoso da posição de ponto morto)."
+   },
+   {
+    "key": "b",
+    "text": "A (indicador luminoso da pressão do óleo do motor), B (indicador luminoso da luz de médios) e C (indicador luminoso da luz de máximos)."
+   },
+   {
+    "key": "c",
+    "text": "A (indicador luminoso de temperatura do motor), B (indicador luminoso da posição de ponto morto) e C (indicador luminoso da luz de máximos)."
+   }
+  ],
+  "image": "data/theory/images/197f76ab531453b3.jpeg",
+  "topics": [
+   "lights",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "e4bff2b2d014",
+  "text": "Depois de lavar o veículo, é necessário o condutor testar principalmente:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A bateria."
+   },
+   {
+    "key": "b",
+    "text": "As luzes."
+   },
+   {
+    "key": "c",
+    "text": "Os travões."
+   }
+  ],
+  "image": "data/theory/images/1fd6b5f68b24ede9.jpeg",
+  "topics": [
+   "lights",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "53b914e6fcee",
+  "text": "O veículo verde está imobilizado correctamente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque o local tem muita visibilidade."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque não tem ligadas as luzes de presença."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque ocupa parte da faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/20082e3dffe58ac4.jpeg",
+  "topics": [
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "2c6812d44521",
+  "text": "Em qual dos seguintes casos o condutor deve, durante a noite, apagar os máximos?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ao entrar numa auto-estrada."
+   },
+   {
+    "key": "b",
+    "text": "Ao cruzar-se com outros veículos ou com animais."
+   },
+   {
+    "key": "c",
+    "text": "Ao entrar numa localidade mal iluminada."
+   }
+  ],
+  "image": "data/theory/images/26d9e0a4f89cd594.jpeg",
+  "topics": [
+   "lights",
+   "motorway"
+  ]
+ },
+ {
+  "id": "948639843dc4",
+  "text": "Neste local, pratico uma condução defensiva, se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Adaptar a minha condução às características do local."
+   },
+   {
+    "key": "b",
+    "text": "Transitar no eixo da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Circular com as luzes de perigo ligadas."
+   }
+  ],
+  "image": "data/theory/images/27846f07ab48a31c.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "1dc77020e230",
+  "text": "Qual das seguintes luzes, à retaguarda, deve utilizar o veículo que segue à minha frente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Luz de marcha atrás."
+   },
+   {
+    "key": "b",
+    "text": "Luzes de presença e de nevoeiro."
+   },
+   {
+    "key": "c",
+    "text": "Indicador de mudança de direcção à esquerda."
+   }
+  ],
+  "image": "data/theory/images/2aea88f93a9f73e6.jpeg",
+  "topics": [
+   "lights",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "2d319aaef8ce",
+  "text": "Nesta situação de nevoeiro posso inverter o sentido de marcha?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque a visibilidade é insuficiente."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se fizer a manobra muito rapidamente."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque há pouca intensidade de trânsito."
+   }
+  ],
+  "image": "data/theory/images/2aea88f93a9f73e6.jpeg",
+  "topics": [
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "8d48db084a62",
+  "text": "Estando já imobilizado, que luzes devo utilizar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Os médios."
+   },
+   {
+    "key": "b",
+    "text": "Os máximos."
+   },
+   {
+    "key": "c",
+    "text": "Os mínimos."
+   }
+  ],
+  "image": "data/theory/images/2bf983ecb2d97daa.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "e7637e05576a",
+  "text": "O estado de limpeza dos faróis pode influenciar a eficácia das luzes.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/2f70e51641647694.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "24972553f237",
+  "text": "Nesta situação, devo circular unicamente com as luzes de presença porque circulo num local com iluminação.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/332be566a5e35da7.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "5c6106723bdb",
+  "text": "Nesta situação, que luzes devo utilizar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "'Mínimos'."
+   },
+   {
+    "key": "b",
+    "text": "'Médios'."
+   },
+   {
+    "key": "c",
+    "text": "'Máximos'."
+   }
+  ],
+  "image": "data/theory/images/332be566a5e35da7.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "9d833c8969de",
+  "text": "Neste local posso utilizar os ' máximos' quando:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Estiver a menos de 100 metros do veículo que segue à minha frente."
+   },
+   {
+    "key": "b",
+    "text": "Dessa utilização não resulte perigo de encandeamento."
+   },
+   {
+    "key": "c",
+    "text": "Em qualquer situação."
+   }
+  ],
+  "image": "data/theory/images/37673311b943fc4f.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "01105d4b31f2",
+  "text": "Transito a menos de 100 metros do veículo da frente. Devo circular com:",
+  "options": [
+   {
+    "key": "a",
+    "text": "'Médios'."
+   },
+   {
+    "key": "b",
+    "text": "'Médios' ou os 'máximos'."
+   },
+   {
+    "key": "c",
+    "text": "'Máximos'."
+   }
+  ],
+  "image": "data/theory/images/37673311b943fc4f.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "50462aeb0bb8",
+  "text": "Estou a menos de 100 metros do veículo da frente. Posso circular em 'máximos'?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque posso encandear o condutor do veículo da frente."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se mantiver a mesma distância do veículo da frente."
+   },
+   {
+    "key": "c",
+    "text": "Sempre, visto que não circulam veículos em sentido contrário."
+   }
+  ],
+  "image": "data/theory/images/37673311b943fc4f.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "4a0c462c9c99",
+  "text": "A utilização dos máximos de modo a provocar encandeamento é considerada uma:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Contra-ordenação leve."
+   },
+   {
+    "key": "b",
+    "text": "Uma contra-ordenação grave."
+   },
+   {
+    "key": "c",
+    "text": "Uma contra-ordenação muito grave."
+   }
+  ],
+  "image": "data/theory/images/37673311b943fc4f.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "00f5adfc85fe",
+  "text": "Neste local, se o meu veículo avariar devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Retirá-lo da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Mantê-lo na faixa de rodagem com as luzes de perigo ligadas."
+   },
+   {
+    "key": "c",
+    "text": "Mantê-lo na faixa de rodagem com as luzes de médios acesas."
+   }
+  ],
+  "image": "data/theory/images/3a59892d82eaf556.jpeg",
+  "topics": [
+   "lights",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "30c0c4b443fc",
+  "text": "Ao circular num túnel devo saber que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Só posso efectuar a manobra de marcha atrás se a visibilidade for suficiente ou se a via, pela sua largura ou outras características, for apropriada à realização da manobra."
+   },
+   {
+    "key": "b",
+    "text": "É proibida a manobra de marcha atrás, ainda que pela berma."
+   },
+   {
+    "key": "c",
+    "text": "Sou obrigado a ligar os médios ou as luzes de estrada se não tiver uma visibilidade mínima de 100 metros."
+   }
+  ],
+  "image": "data/theory/images/3a741857d2cc95cb.jpeg",
+  "topics": [
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "074d6e0d781b",
+  "text": "Em veículos não equipados com avisadores sonoros e luminosos especiais a marcha de urgência pode ser assinalada através do uso alternado dos máximos com os médios.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/3de100533bb91565.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "1b868142d6a6",
+  "text": "Os indicadores de mudança de direcção estão avariados. Pretendo mudar de direcção à esquerda. Devo assinalar a manobra:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Com os médios."
+   },
+   {
+    "key": "b",
+    "text": "Com o braço."
+   },
+   {
+    "key": "c",
+    "text": "Com a buzina."
+   }
+  ],
+  "image": "data/theory/images/40151453561e3bd2.jpeg",
+  "topics": [
+   "lights",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "008f59435ae8",
+  "text": "Os condutores apenas devem utilizar as luzes de nevoeiro quando as condições meteorológicas ou ambientais o justifiquem. Concorda com a afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/41446484d3135159.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "81c8d1dc108e",
+  "text": "Posso circular apenas com as luzes de presença?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/467eaaf78545c884.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "ebd5c4ff03be",
+  "text": "A carga e descarga de veículos na via pública deverá fazer-se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Tão rápido quanto possível e sem embaraço para a circulação."
+   },
+   {
+    "key": "b",
+    "text": "Dentro das localidades durante o dia."
+   },
+   {
+    "key": "c",
+    "text": "Por períodos máximos de meia-hora."
+   }
+  ],
+  "image": "data/theory/images/46dba1c98cb73ef2.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "b958f69eddf7",
+  "text": "Enquanto aguardo a abertura de uma passagem de nível e sempre que existam condições ambientais que tornem a visibilidade insuficiente estou obrigado a utilizar as luzes de presença?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mesmo durante o dia e desde o anoitecer ao amanhecer."
+   },
+   {
+    "key": "b",
+    "text": "Sim, apenas desde o anoitecer ao amanhecer."
+   },
+   {
+    "key": "c",
+    "text": "Não, o Código da Estrada não estabelece qualquer obrigação."
+   }
+  ],
+  "image": "data/theory/images/4b29a36306f00a64.jpeg",
+  "topics": [
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "4fd2bf55e488",
+  "text": "Nesta situação posso circular com as luzes de estrada.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/4e9e95fd002622a3.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "2dbb2eb23a20",
+  "text": "Nesta situação, o condutor que circula à minha retaguarda deve circular com as luzes acesas de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mínimos."
+   },
+   {
+    "key": "b",
+    "text": "Médios."
+   },
+   {
+    "key": "c",
+    "text": "Máximos."
+   }
+  ],
+  "image": "data/theory/images/53423dcc3b88fbae.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "fa61a2f03b95",
+  "text": "De que cor devem ser as luzes de presença colocadas à retaguarda dos automóveis?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Alaranjada."
+   },
+   {
+    "key": "b",
+    "text": "Vermelha ou amarela."
+   },
+   {
+    "key": "c",
+    "text": "Vermelha."
+   }
+  ],
+  "image": "data/theory/images/5875d806eb4e9066.png",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "96dd15853307",
+  "text": "O condutor com o qual me vou cruzar faz uso das luzes de estrada. Comete uma contra-ordenação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, grave."
+   },
+   {
+    "key": "b",
+    "text": "Sim, muito grave."
+   },
+   {
+    "key": "c",
+    "text": "Sim, leve."
+   }
+  ],
+  "image": "data/theory/images/5a3193a9ac3ba31e.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "259bd5a7e9a2",
+  "text": "Circulo em médios. Estas luzes devem iluminar o solo numa distância máxima de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "100 metros."
+   },
+   {
+    "key": "b",
+    "text": "150 metros."
+   },
+   {
+    "key": "c",
+    "text": "30 metros."
+   },
+   {
+    "key": "d",
+    "text": "80 metros."
+   }
+  ],
+  "image": "data/theory/images/5a3193a9ac3ba31e.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "ecbd2462d11a",
+  "text": "Devo saber que as luzes de estrada se destinam a iluminar a via para a frente do veículo numa distância mínima de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "30 metros."
+   },
+   {
+    "key": "b",
+    "text": "50 metros."
+   },
+   {
+    "key": "c",
+    "text": "100 metros."
+   }
+  ],
+  "image": "data/theory/images/5d1c8cee4e05c1c7.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "8feb02155958",
+  "text": "Nesta situação, se decidir contornar o veículo imobilizado, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certificar-me que o posso fazer em segurança."
+   },
+   {
+    "key": "b",
+    "text": "Ligar as luzes de perigo."
+   },
+   {
+    "key": "c",
+    "text": "Alertar o condutor do veículo imobilizado para o facto de estar a praticar uma infracção."
+   }
+  ],
+  "image": "data/theory/images/5eef6c7a0a6ee15b.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "e78ad1313a2a",
+  "text": "Nesta situação, para assinalar a presença do meu veículo, devo utilizar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Os médios."
+   },
+   {
+    "key": "b",
+    "text": "Os mínimos."
+   },
+   {
+    "key": "c",
+    "text": "Os máximos ou os mínimos."
+   }
+  ],
+  "image": "data/theory/images/607c7d9998c70868.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "92051244f83d",
+  "text": "O painel de instrumentos dos automóveis, tem diversos instrumentos e luzes avisadoras/indicadoras que o condutor deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Observar e verificar sistematicamente;"
+   },
+   {
+    "key": "b",
+    "text": "Verificar no início e, especialmente, no fim de cada viagem, unicamente;"
+   },
+   {
+    "key": "c",
+    "text": "Unicamente observar no momento do início de marcha, já que durante a condução basta ter em atenção os avisadores sonoros."
+   }
+  ],
+  "image": "data/theory/images/64f252881a379ae5.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "84756d907128",
+  "text": "A partir deste momento devo utilizar as luzes de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mínimos."
+   },
+   {
+    "key": "b",
+    "text": "Médios."
+   },
+   {
+    "key": "c",
+    "text": "Máximos."
+   }
+  ],
+  "image": "data/theory/images/67728de7aef1e1aa.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "0ca9589bb608",
+  "text": "Os médios devem projectar-se no solo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "E no mínimo, iluminá-lo a 100 metros."
+   },
+   {
+    "key": "b",
+    "text": "E iluminá-lo eficazmente numa distância de 30 metros."
+   },
+   {
+    "key": "c",
+    "text": "E iluminá-lo eficazmente numa distância de 50 metros."
+   }
+  ],
+  "image": "data/theory/images/6ab1c7a0b4f928aa.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "06a4994a14f3",
+  "text": "Para iluminação os automóveis devem ter:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Médios e máximos."
+   },
+   {
+    "key": "b",
+    "text": "Mínimos e máximos."
+   },
+   {
+    "key": "c",
+    "text": "Mínimos e médios."
+   }
+  ],
+  "image": "data/theory/images/6ab1c7a0b4f928aa.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "45d1fb560ecc",
+  "text": "É obrigatória a utilização do triângulo, quando:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O sistema de luzes do veículo imobilizado estiver avariado."
+   },
+   {
+    "key": "b",
+    "text": "O veículo imobilizado não for visível a 200 metros."
+   },
+   {
+    "key": "c",
+    "text": "O veículo ou carga imobilizados na faixa de rodagem, não forem visíveis a 100 metros."
+   }
+  ],
+  "image": "data/theory/images/6ae3547a2b49ac57.jpeg",
+  "topics": [
+   "lights",
+   "vehicle_mechanics",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "b788aefc5105",
+  "text": "O sistema de iluminação exterior dos automóveis compreende:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Luzes de máximos, de médios, de mínimos, de travagem, do painel de instrumentos, de marcha atrás, de iluminação da chapa de matrícula e de nevoeiro;"
+   },
+   {
+    "key": "b",
+    "text": "Luzes de máximos, de médios, de mínimos, de travagem, de mudança de direcção, de marcha atrás, de iluminação da chapa de matrícula e de nevoeiro;"
+   },
+   {
+    "key": "c",
+    "text": "Luzes de máximos, de médios, de mínimos, de travagem, de mudança de direcção, de iluminação interior, de iluminação da chapa de matrícula e isqueiro."
+   }
+  ],
+  "image": "data/theory/images/70b497f8fdbd409a.jpeg",
+  "topics": [
+   "lights",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "5aa75fba27b4",
+  "text": "Nos automóveis, as luzes de presença devem ser colocadas:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Duas à frente e duas atrás."
+   },
+   {
+    "key": "b",
+    "text": "Somente duas à frente."
+   },
+   {
+    "key": "c",
+    "text": "Duas à frente e uma atrás."
+   }
+  ],
+  "image": "data/theory/images/739bdf95c79f675e.png",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "8953553e4d3d",
+  "text": "Que distância devem atingir os máximos, de noite, em condições climatéricas normais?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pelo menos 100 metros."
+   },
+   {
+    "key": "b",
+    "text": "Pelo menos 120 metros."
+   },
+   {
+    "key": "c",
+    "text": "Pelo menos 130 metros."
+   }
+  ],
+  "image": "data/theory/images/739bdf95c79f675e.png",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "2282c91d5007",
+  "text": "Os médios devem iluminar a faixa de rodagem numa distância de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "20 metros."
+   },
+   {
+    "key": "b",
+    "text": "30 metros."
+   },
+   {
+    "key": "c",
+    "text": "50 metros."
+   },
+   {
+    "key": "d",
+    "text": "100 metros."
+   }
+  ],
+  "image": "data/theory/images/739bdf95c79f675e.png",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "3364368fabba",
+  "text": "Sempre que as condições ambientais exijam os veículos devem utilizar as luzes de nevoeiro.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/7890e62a65a0454a.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "5479ca8ebb15",
+  "text": "Nesta situação em que as condições atmosféricas tornam a visibilidade bastante reduzida, que luzes devo utilizar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "As luzes de presença."
+   },
+   {
+    "key": "b",
+    "text": "As luzes de perigo."
+   },
+   {
+    "key": "c",
+    "text": "As luzes de nevoeiro."
+   }
+  ],
+  "image": "data/theory/images/7890e62a65a0454a.jpeg",
+  "topics": [
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "86daa777cbc0",
+  "text": "Nesta situação posso inverter o sentido de marcha?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Posso, se buzinar ao mesmo tempo."
+   },
+   {
+    "key": "b",
+    "text": "Posso, se acender os ' máximos'."
+   },
+   {
+    "key": "c",
+    "text": "Não posso."
+   }
+  ],
+  "image": "data/theory/images/7b1bdd2319a12929.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "cc9b67b5a59a",
+  "text": "Devo utilizar algum sistema de iluminação neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas por precaução."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque vou entrar num túnel sinalizado como tal."
+   },
+   {
+    "key": "c",
+    "text": "Não, apenas estou obrigado a ligar as luzes durante a noite."
+   }
+  ],
+  "image": "data/theory/images/7d939d963b8b4e72.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "94c39e2583b1",
+  "text": "É permitida a utilização das luzes de nevoeiro ainda que as condições meteorológicas não justifiquem. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que não provoque encandeamento."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque estas luzes não causam encandeamento."
+   },
+   {
+    "key": "c",
+    "text": "Não, a sua utilização apenas é permitida se as condições meteorológicas justificarem."
+   }
+  ],
+  "image": "data/theory/images/7f954ccbfc6e8aab.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "75a512b656b6",
+  "text": "Sempre que a iluminação de um local não é suficiente, posso utilizar as luzes de estrada.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/815f9fdd2fd661e6.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "320bc6ff13a2",
+  "text": "No local em que vou transitar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A visibilidade pode ser insuficiente."
+   },
+   {
+    "key": "b",
+    "text": "Vou encontrar neve."
+   },
+   {
+    "key": "c",
+    "text": "Sou obrigado a ligar as luzes de presença."
+   }
+  ],
+  "image": "data/theory/images/8959a6cda53245ca.jpeg",
+  "topics": [
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "de25add9dc00",
+  "text": "Quando, de noite, me aproximo de uma passagem de nível fechada, posso ligar as luzes de estrada?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que nenhum veículo esteja parado à minha frente."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Sim, sempre."
+   }
+  ],
+  "image": "data/theory/images/8aabd8538a2806ab.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "0843729b5695",
+  "text": "Na condução à noite devo saber que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A utilização dos máximos de modo a provocar encandeamento é uma infracção sancionada com coima e inibição de conduzir com a duração mínima de um mês e máxima de um ano."
+   },
+   {
+    "key": "b",
+    "text": "A utilização dos máximos de modo a provocar encandeamento é uma infracção sancionada com coima e inibição de conduzir com a duração mínima de dois meses e máxima de dois anos."
+   },
+   {
+    "key": "c",
+    "text": "A utilização dos máximos de modo a provocar encandeamento é uma infracção classificada de contra-ordenação leve, sancionada com coima."
+   }
+  ],
+  "image": "data/theory/images/8e370558170542cd.jpeg",
+  "topics": [
+   "lights",
+   "law_fines"
+  ]
+ },
+ {
+  "id": "688556f767e2",
+  "text": "Ao circular à noite, devo saber que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "É proibido utilizar os máximos de modo a provocar encandeamento, podendo utilizar em sua substituição as luzes de nevoeiro ainda que as condições ambientais não o justifiquem."
+   },
+   {
+    "key": "b",
+    "text": "É proibido o uso das luzes de nevoeiro sempre que as condições meteorológicas ou ambientais não o justifiquem."
+   },
+   {
+    "key": "c",
+    "text": "É permitido o uso das luzes de nevoeiro mesmo que as condições meteorológicas ou ambientais não o justifiquem."
+   }
+  ],
+  "image": "data/theory/images/8e370558170542cd.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "c1eef60186b4",
+  "text": "Quando devem ser utilizadas as luzes avisadoras de perigo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sempre que o condutor esteja indeciso acerca da direcção a seguir."
+   },
+   {
+    "key": "b",
+    "text": "Sempre que o condutor pretenda assinalar a sua intenção de realizar uma manobra."
+   },
+   {
+    "key": "c",
+    "text": "Quando o veículo represente um perigo para os outros utentes."
+   }
+  ],
+  "image": "data/theory/images/8f12adbad2220c2c.jpeg",
+  "topics": [
+   "lights",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "c26be5b173f1",
+  "text": "Neste local é possível imobilizar o meu veículo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, na faixa de rodagem por circunstâncias motivadas pela própria circulação."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas na berma."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desde que ligue as luzes de perigo."
+   }
+  ],
+  "image": "data/theory/images/91047205109cba0f.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "2443eebf4c46",
+  "text": "Todas as manobras, que são executadas, com o pavimento molhado ou escorregadio, devem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ser feitas rapidamente."
+   },
+   {
+    "key": "b",
+    "text": "Implicar uma atenção especial."
+   },
+   {
+    "key": "c",
+    "text": "Ser feitas com as luzes de perigo ligadas."
+   }
+  ],
+  "image": "data/theory/images/9e6335e73e9d5218.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "f29e9f60cbc1",
+  "text": "Em caso de acidente é sempre obrigatório:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Retirar o veículo da faixa de rodagem, independentemente da gravidade do acidente."
+   },
+   {
+    "key": "b",
+    "text": "Sinalizar correctamente o local."
+   },
+   {
+    "key": "c",
+    "text": "Ligar as luzes de perigo."
+   }
+  ],
+  "image": "data/theory/images/a006828198c5a098.jpeg",
+  "topics": [
+   "lights",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "bf2bba508416",
+  "text": "As entidades fiscalizadoras do trânsito devem apreender o documento de identificação do veículo por circular:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sem oferecer condições de segurança."
+   },
+   {
+    "key": "b",
+    "text": "Sem luzes de estrada."
+   },
+   {
+    "key": "c",
+    "text": "Sem pneumático de reserva."
+   }
+  ],
+  "image": "data/theory/images/a20cc0a19ed196d3.jpeg",
+  "topics": [
+   "lights",
+   "vehicle_mechanics",
+   "law_fines"
+  ]
+ },
+ {
+  "id": "67c51fb7ba2f",
+  "text": "Ao circular nesta via pública com nevoeiro intenso devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminuir a distância em relação ao veículo da frente para aumentar a minha visibilidade."
+   },
+   {
+    "key": "b",
+    "text": "Aumentar a distância em relação ao veículo da frente para aumentar a minha visibilidade."
+   }
+  ],
+  "image": "data/theory/images/a41615a99ff79bc2.jpeg",
+  "topics": [
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "13074767a9fb",
+  "text": "Um dos factores a considerar ao circular com muita intensidade de trânsito deve ser:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A distância que mantenho em relação ao veículo que transita à minha frente."
+   },
+   {
+    "key": "b",
+    "text": "Ocupar sempre a fila de trânsito que circula mais depressa, mesmo que para isso seja necessário alterar constantemente a trajectória."
+   },
+   {
+    "key": "c",
+    "text": "A utilização permanente das luzes de perigo."
+   }
+  ],
+  "image": "data/theory/images/a6d919355da78306.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "192acd07d0c4",
+  "text": "Devo fazer uso das luzes avisadoras de perigo sempre que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Exista grande intensidade de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Me aproxime de uma curva de visibilidade reduzida."
+   },
+   {
+    "key": "c",
+    "text": "O veículo represente perigo para os outros utentes."
+   }
+  ],
+  "image": "data/theory/images/a94d540a628645aa.jpeg",
+  "topics": [
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "8284c4b68a85",
+  "text": "Nesta situação posso utilizar as luzes de máximos.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/a955cb93e3ddefa2.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "e63a0e13b7a6",
+  "text": "Nesta situação se utilizar as luzes de estrada de modo a provocar encandeamento, incorro numa contra-ordenação:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Leve."
+   },
+   {
+    "key": "b",
+    "text": "Grave."
+   },
+   {
+    "key": "c",
+    "text": "Muito grave."
+   }
+  ],
+  "image": "data/theory/images/a955cb93e3ddefa2.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "1636cd32db18",
+  "text": "Para ver e ser visto devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ligar os 'mínimos'."
+   },
+   {
+    "key": "b",
+    "text": "Ligar os 'médios' e as luzes de nevoeiro."
+   },
+   {
+    "key": "c",
+    "text": "Ligar os 'máximos'"
+   }
+  ],
+  "image": "data/theory/images/adb79cf48830441f.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "c6c1716d0e31",
+  "text": "Neste local, caso tenha uma avaria nas luzes da retaguarda do veículo, posso:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Circular com apenas um indicador de presença do lado esquerdo e uma das luzes de travagem."
+   },
+   {
+    "key": "b",
+    "text": "Circular com apenas um indicador de presença do lado direito e uma das luzes de travagem."
+   }
+  ],
+  "image": "data/theory/images/b1dffdd5f774efd9.jpeg",
+  "topics": [
+   "lights",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "84766006b06c",
+  "text": "É permitido o trânsito de veículos com avaria nas luzes, desde que disponham de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O médio do lado esquerdo, conjuntamente com dois mínimos e à retaguarda, o indicador de presença do lado esquerdo e uma das luzes de travagem, quando obrigatória."
+   },
+   {
+    "key": "b",
+    "text": "O médio do lado direito, conjuntamente com dois mínimos e à retaguarda, o indicador de presença do lado esquerdo e uma das luzes de travagem, quando obrigatória."
+   },
+   {
+    "key": "c",
+    "text": "O médio do lado direito, conjuntamente com um dos mínimos e à retaguarda, o indicador de presença do lado esquerdo e uma das luzes de travagem, quando obrigatória."
+   }
+  ],
+  "image": "data/theory/images/b1dffdd5f774efd9.jpeg",
+  "topics": [
+   "lights",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "a44183d8943a",
+  "text": "Nesta situação posso circular com as luzes de máximos?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não"
+   }
+  ],
+  "image": "data/theory/images/b97c0460b7c98c69.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "33440c5d04e9",
+  "text": "O veículo que se encontra à minha frente tem ligada a luz de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Nevoeiro."
+   },
+   {
+    "key": "b",
+    "text": "Presença."
+   },
+   {
+    "key": "c",
+    "text": "Marcha atrás."
+   }
+  ],
+  "image": "data/theory/images/be2b3ebe39ef5241.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "aa0c9d020505",
+  "text": "Esta situação é bastante perigosa. Compete ao condutor, antes de iniciar a manobra:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Verificar se o pode fazer em segurança."
+   },
+   {
+    "key": "b",
+    "text": "Ligar as luzes de marcha atrás, sendo o suficiente para que todos se apercebam da sua intenção."
+   },
+   {
+    "key": "c",
+    "text": "Ligar as luzes de perigo e todos os utentes têm assim o dever de sair do seu caminho."
+   }
+  ],
+  "image": "data/theory/images/bfed4557a2e43f7c.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "42597068723e",
+  "text": "Sempre que se verifiquem condições meteorológicas ou ambientais que tornem a visibilidade insuficiente, os condutores devem utilizar as luzes do seu veículo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas durante a noite."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/c6ca92b313bfc28c.jpeg",
+  "topics": [
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "6c6a24c0a327",
+  "text": "Este veículo pode transitar com as luzes desligadas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque o local é bem iluminado."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desde que por motivo de avaria."
+   }
+  ],
+  "image": "data/theory/images/cadd7e2f59ba659c.jpeg",
+  "topics": [
+   "lights",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "c93db0741e74",
+  "text": "Se o condutor que circula à minha frente ligar as luzes de estrada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Estará a praticar uma infracção."
+   },
+   {
+    "key": "b",
+    "text": "Terá uma maior visibilidade da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Terá uma menor visibilidade da faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/e246784cd05bfd04.jpeg",
+  "topics": [
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "1d0bb13fe9e3",
+  "text": "O comportamento do condutor do veículo de duas rodas:",
+  "options": [
+   {
+    "key": "a",
+    "text": "É correcto, desde que transite lentamente."
+   },
+   {
+    "key": "b",
+    "text": "É correcto, porque o condutor ligou as luzes do seu veículo."
+   },
+   {
+    "key": "c",
+    "text": "É perigoso e coloca em risco não só o próprio condutor, como outros utentes que dividem o mesmo espaço com ele."
+   }
+  ],
+  "image": "data/theory/images/e93dc1aa8209a5bd.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "4f07c578d648",
+  "text": "Quando podem ser utilizadas as luzes de nevoeiro?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sempre, desde que seja durante a noite."
+   },
+   {
+    "key": "b",
+    "text": "Sempre que as condições atmosféricas o justifiquem."
+   },
+   {
+    "key": "c",
+    "text": "Sempre que eu não consiga avistar nenhum veículo a uma distância de 30 metros."
+   }
+  ],
+  "image": "data/theory/images/f0c99b94d3b87c7c.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "3ff6189803c6",
+  "text": "Um dos factores que caracteriza o condutor defensivo é ter:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sempre as luzes avisadoras de perigo ligadas."
+   },
+   {
+    "key": "b",
+    "text": "Uma atitude de respeito para com os outros utentes da via."
+   },
+   {
+    "key": "c",
+    "text": "Um comportamento na maioria das vezes desajustado da realidade."
+   }
+  ],
+  "image": "data/theory/images/f288ef0ea5e45f8c.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "e6ff18060cf5",
+  "text": "As luzes de estrada devem iluminar a uma distância:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não inferior a 100 metros."
+   },
+   {
+    "key": "b",
+    "text": "Não superior a 100 metros."
+   },
+   {
+    "key": "c",
+    "text": "Não superior a 30 metros."
+   }
+  ],
+  "image": "data/theory/images/f343561299b5ff12.jpeg",
+  "topics": [
+   "lights"
+  ]
+ },
+ {
+  "id": "33adf028a492",
+  "text": "Ao circular numa auto-estrada com muita intensidade de trânsito devo encostar-me o mais possível à berma de modo a facilitar a passagem dos veículos prioritários. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/0f32daeb8b86b817.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "15af315f4a3a",
+  "text": "Ao circular numa auto-estrada congestionada devo deixar a berma livre de modo a permitir a passagem dos veículos prioritários?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não, devo encostar-me o mais possível à direita, ocupando, se necessário, a berma."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/0f32daeb8b86b817.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "bc9c685b7875",
+  "text": "Estou habilitado a conduzir automóveis da categoria B. Posso circular nesta auto-estrada com um triciclo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas se o triciclo tiver cilindrada superior a 50 cm3."
+   },
+   {
+    "key": "b",
+    "text": "Não, os triciclos nunca podem circular nesta via pública."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque não estou habilitado a conduzir triciclos."
+   }
+  ],
+  "image": "data/theory/images/13db0e59c56347f0.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "c829c67ea4ea",
+  "text": "Circulo numa via equiparada a auto-estrada. Posso efectuar a manobra de marcha de atrás neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, antes da lomba e no menor trajecto possível porque não circulo numa auto-estrada."
+   },
+   {
+    "key": "b",
+    "text": "Sim, junto à berma e porque existem três vias de trânsito no mesmo sentido."
+   },
+   {
+    "key": "c",
+    "text": "Não, a manobra é sempre proibida."
+   }
+  ],
+  "image": "data/theory/images/187936ad75bea9ef.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "29a1a0ad801b",
+  "text": "A realização de obras na via pública necessita de autorização prévia por parte das entidades competentes?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas quando as obras são feitas em auto-estrada."
+   },
+   {
+    "key": "c",
+    "text": "Não, em circunstância alguma."
+   }
+  ],
+  "image": "data/theory/images/32d689dd92c2f364.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "dd2b1956935e",
+  "text": "Existem manobras perigosas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, todas as manobras executadas em auto-estrada."
+   },
+   {
+    "key": "b",
+    "text": "Não, desde que executadas com alguma perícia e rapidez."
+   },
+   {
+    "key": "c",
+    "text": "Sim, qualquer manobra se for executada de forma imprudente."
+   }
+  ],
+  "image": "data/theory/images/376757baab610490.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "23c74a4356e7",
+  "text": "A condução em auto-estrada é regra geral:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Uma condução perigosa."
+   },
+   {
+    "key": "b",
+    "text": "Uma condução rápida e perigosa."
+   },
+   {
+    "key": "c",
+    "text": "Uma condução cómoda e rápida se todas as regras de segurança forem cumpridas."
+   }
+  ],
+  "image": "data/theory/images/376757baab610490.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "3f829d5e4320",
+  "text": "Ao circular numa auto-estrada devo saber que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A manobra de marcha atrás só é permitida como manobra auxiliar ou de recurso e deve efectuar-se lentamente e no menor trajecto possível."
+   },
+   {
+    "key": "b",
+    "text": "A manobra de marcha atrás só é permitida se na faixa de rodagem existirem duas ou mais filas de trânsito no mesmo sentido."
+   },
+   {
+    "key": "c",
+    "text": "É proibido fazer marcha atrás ainda que fora da faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/41035659ee2a4bc3.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "8ee468846d9e",
+  "text": "Ao circular numa auto-estrada, devo saber que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A manobra de marcha atrás é proibida e é uma contra-ordenação leve sancionada com coima."
+   },
+   {
+    "key": "b",
+    "text": "Se efectuar a manobra de marcha atrás posso ficar inibido de conduzir pelo período de um mês a um ano."
+   },
+   {
+    "key": "c",
+    "text": "Se efectuar a manobra de marcha atrás posso ficar inibido de conduzir pelo período de dois meses a dois anos."
+   }
+  ],
+  "image": "data/theory/images/41035659ee2a4bc3.jpeg",
+  "topics": [
+   "motorway",
+   "law_fines"
+  ]
+ },
+ {
+  "id": "5023dd678903",
+  "text": "Como devo proceder para sair da auto-estrada e entrar na estação de serviço?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Manter-me na via de trânsito em que circulo."
+   },
+   {
+    "key": "b",
+    "text": "Mudar para a via de abrandamento."
+   }
+  ],
+  "image": "data/theory/images/446abc804d020d7f.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "6a6c4d51ce1c",
+  "text": "Ao sair de uma auto-estrada, devo utilizar a:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Via de aceleração."
+   },
+   {
+    "key": "b",
+    "text": "Via de abrandamento."
+   }
+  ],
+  "image": "data/theory/images/446abc804d020d7f.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "1cb37a5c6600",
+  "text": "Posso transpor os separadores de trânsito existentes nesta via pública?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Sim, excepto nas auto-estradas."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/4ba96772645e998c.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "54fd3f886555",
+  "text": "A condução em auto-estrada implica:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A redução da distância de segurança."
+   },
+   {
+    "key": "b",
+    "text": "A manutenção da distância de segurança."
+   },
+   {
+    "key": "c",
+    "text": "O aumento da distância de segurança."
+   }
+  ],
+  "image": "data/theory/images/54c0568f4fdbaec1.jpeg",
+  "topics": [
+   "motorway",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "2f51db311662",
+  "text": "Na auto-estrada, o trânsito deve fazer-se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sempre na via da esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Na via adequada ao destino de cada condutor."
+   },
+   {
+    "key": "c",
+    "text": "Na via mais à direita."
+   }
+  ],
+  "image": "data/theory/images/582453771cf31ffc.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "3beed96a6a7d",
+  "text": "Ao entrar nesta auto-estrada, como se chama a via de trânsito onde circulo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Via de aceleração."
+   },
+   {
+    "key": "b",
+    "text": "Via de abrandamento."
+   },
+   {
+    "key": "c",
+    "text": "Via de travagem."
+   }
+  ],
+  "image": "data/theory/images/58cbb77c907ffbd1.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "c2c3864065b0",
+  "text": "Esta via é uma auto-estrada.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/632a9cc6f70bce55.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "5c37a5e45aaa",
+  "text": "Os veículos de duas rodas:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não podem transitar dentro das localidades."
+   },
+   {
+    "key": "b",
+    "text": "Requerem uma atenção especial."
+   },
+   {
+    "key": "c",
+    "text": "Requerem uma atenção especial e não podem transitar na auto-estrada."
+   }
+  ],
+  "image": "data/theory/images/66e375741d1bc3d9.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "7ff480df89db",
+  "text": "Circulo numa auto-estrada. Posso inverter o sentido da marcha?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, é proibido."
+   },
+   {
+    "key": "b",
+    "text": "É permitido junto às portagens."
+   },
+   {
+    "key": "c",
+    "text": "É permitido com baixo volume de trânsito."
+   }
+  ],
+  "image": "data/theory/images/6eda02f3be0f99f7.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ },
+ {
+  "id": "06e8a9d22e04",
+  "text": "Como devo proceder perante a aproximação de uma ambulância que circule na via de aceleração e pretenda entrar nesta auto-estrada?",
+  "options": [
+   {
+    "key": "a",
+    "text": "A ambulância deve ceder-me a passagem. No entanto, posso abrandar e ceder-lhe a passagem se daí não resultar perigo para todos os utentes da via."
+   },
+   {
+    "key": "b",
+    "text": "Devo ceder sempre a passagem ao veículo prioritário mesmo que não assinale devidamente a sua marcha."
+   }
+  ],
+  "image": "data/theory/images/75b9928e35b35dae.jpeg",
+  "topics": [
+   "motorway"
+  ]
+ }
+]

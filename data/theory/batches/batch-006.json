@@ -1,0 +1,2058 @@
+[
+ {
+  "id": "e59d765bccff",
+  "text": "As regras do Código da Estrada aplicam-se em todas as vias do domínio público?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/a28143bdf0c50f40.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "ee606fa946df",
+  "text": "Circulo correctamente nesta fila de trânsito?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se for adequada ao meu destino."
+   },
+   {
+    "key": "b",
+    "text": "Sim, unicamente porque circula dentro da localidade."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque independentemente das circunstâncias, é sempre obrigatório circular na fila da direita."
+   }
+  ],
+  "image": "data/theory/images/a290566a3d4c3302.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "f6b2a6b4c7fd",
+  "text": "A manobra de inversão do sentido de marcha é sempre proibida numa passagem de nível?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não, se for utilizada como manobra auxiliar ou de recurso."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/a3ea6be22a36dfcb.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "fe948747f515",
+  "text": "Em qual das fases da tarefa da condução se revela fundamental o papel desempenhado pela audição?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Na recolha de informação."
+   },
+   {
+    "key": "b",
+    "text": "No tratamento da informação."
+   },
+   {
+    "key": "c",
+    "text": "Na execução da resposta."
+   }
+  ],
+  "image": "data/theory/images/a42cac89bb3e182e.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "33de318de253",
+  "text": "A que veículos se aplica a proibição sinalizada?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aos veículos de peso total superior a 2,4t."
+   },
+   {
+    "key": "b",
+    "text": "Aos veículos de peso por eixo superior a 2,4t."
+   },
+   {
+    "key": "c",
+    "text": "Aos veículos de peso por eixo inferior a 2,4t."
+   }
+  ],
+  "image": "data/theory/images/a5af7819daec0146.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "3b38da16f6fb",
+  "text": "Numa viagem longa é aconselhável o condutor descansar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas de 4 em 4 horas."
+   },
+   {
+    "key": "b",
+    "text": "De 2 em 2 horas."
+   },
+   {
+    "key": "c",
+    "text": "Só depois de ter percorrido os primeiros 400 km."
+   }
+  ],
+  "image": "data/theory/images/a5dcada96e0bb434.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "61228aabd8f6",
+  "text": "A que distância devo circular do veículo que se encontra à minha frente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Nunca a menos de 25 metros."
+   },
+   {
+    "key": "b",
+    "text": "A uma distância que não permita a entrada de outro veículo."
+   },
+   {
+    "key": "c",
+    "text": "A uma distância que me permita fazer uma condução segura, evitando sempre situações de risco."
+   }
+  ],
+  "image": "data/theory/images/a6d919355da78306.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "5ae25a03cf39",
+  "text": "A ordem dada pelo agente regulador de trânsito destina-se aos veículos, que estão:",
+  "options": [
+   {
+    "key": "a",
+    "text": "À sua frente."
+   },
+   {
+    "key": "b",
+    "text": "À sua retaguarda."
+   },
+   {
+    "key": "c",
+    "text": "Do seu lado esquerdo."
+   }
+  ],
+  "image": "data/theory/images/a859a913d184cb3a.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "85c9c0cf8573",
+  "text": "A largura máxima de um veículo equipado com caixa frigorífica para transporte de mercadorias, é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "2,50 metros;"
+   },
+   {
+    "key": "b",
+    "text": "2,40 metros;"
+   },
+   {
+    "key": "c",
+    "text": "2,60 metros."
+   }
+  ],
+  "image": "data/theory/images/a9a2d456cfe2e4cf.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "9ee69b1a357f",
+  "text": "Nesta situação devo circular o mais afastado possível da berma.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/aafd6fbd3c0aea92.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "fc9a30a97081",
+  "text": "Nesta situação, em que a temperatura do ar é muito baixa, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Utilizar equipamentos que evitem a perda de demasiado calor por parte do organismo e não ingerir água nem alimentos quentes."
+   },
+   {
+    "key": "b",
+    "text": "Utilizar equipamentos que sejam impermeáveis, mesmo que não evitem a perda de demasiado calor por parte do organismo."
+   },
+   {
+    "key": "c",
+    "text": "Utilizar equipamentos que evitem a perda de demasiado calor por parte do organismo."
+   }
+  ],
+  "image": "data/theory/images/abd7ed0661e1eaa1.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "fdf697810bdb",
+  "text": "A condução defensiva tem como principal objectivo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Cumprir apenas o Código da Estrada."
+   },
+   {
+    "key": "b",
+    "text": "A segurança rodoviária."
+   },
+   {
+    "key": "c",
+    "text": "Ser sempre o primeiro a avançar."
+   }
+  ],
+  "image": "data/theory/images/abf45ee83be87250.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "4fd2e418a489",
+  "text": "Esta faixa de rodagem, tem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Um sentido de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Três vias de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Duas vias de trânsito para cada sentido."
+   }
+  ],
+  "image": "data/theory/images/ad43758aa6157409.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "ce808f0cae03",
+  "text": "Em qual das vias de trânsito, devo circular?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Regra geral, na via de trânsito da esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Em qualquer das vias, porque ambas se destinam a seguir em frente."
+   },
+   {
+    "key": "c",
+    "text": "Regra geral, na via de trânsito da direita."
+   }
+  ],
+  "image": "data/theory/images/ad43758aa6157409.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "11463a7b352e",
+  "text": "Em circulação, devo considerar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Todas as distâncias a manter em relação aos outros veículos."
+   },
+   {
+    "key": "b",
+    "text": "Apenas a distância lateral."
+   },
+   {
+    "key": "c",
+    "text": "Unicamente a distância que guardo do veículo que circula à minha frente."
+   }
+  ],
+  "image": "data/theory/images/ad43758aa6157409.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "e08ae13ac79c",
+  "text": "As protecções existentes nas luvas destinam-se a proteger o condutor nas zonas das mãos mais expostas ao frio. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/ad9f0b88f1d530d1.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "afa78cb18b6f",
+  "text": "Durante o exame de condução a responsabilidade pelas infracções praticadas, é do:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Examinador."
+   },
+   {
+    "key": "b",
+    "text": "Instrutor."
+   },
+   {
+    "key": "c",
+    "text": "Examinando."
+   }
+  ],
+  "image": "data/theory/images/addf3e859b880c5b.png",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "663a00a4b7a5",
+  "text": "Durante o ensino da condução a responsabilidade pelas infracções praticadas, é do:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Instruendo quando desobedeça a ordem prévia do instrutor."
+   },
+   {
+    "key": "b",
+    "text": "Proprietário da escola de condução."
+   },
+   {
+    "key": "c",
+    "text": "Instrutor, sempre."
+   }
+  ],
+  "image": "data/theory/images/addf3e859b880c5b.png",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "f18aac27c520",
+  "text": "No contexto da ventilação artificial, os métodos mais eficazes são os de insuflação através da boca e nariz?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, pois são necessárias duas pessoas para os realizar;"
+   },
+   {
+    "key": "b",
+    "text": "Não, já que somente podem ser realizados por médicos;"
+   },
+   {
+    "key": "c",
+    "text": "Sim."
+   }
+  ],
+  "image": "data/theory/images/aec6e00d0770d200.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "296ad2a1564a",
+  "text": "Pretendo seguir em frente, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Manter-me na fila de trânsito em que circulo."
+   },
+   {
+    "key": "b",
+    "text": "Mudar para a fila de trânsito mais à direita."
+   },
+   {
+    "key": "c",
+    "text": "Mudar para a fila de trânsito da esquerda."
+   }
+  ],
+  "image": "data/theory/images/af4905648b5fef51.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "9b7e1c6120bd",
+  "text": "A condução sob influência de substâncias psicotrópicas pode ser punida como crime.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/b0475c30e7f2cdc7.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "fb18ac63d613",
+  "text": "Qualquer veículo que saia de uma passagem de nível:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não tem que ceder passagem."
+   },
+   {
+    "key": "b",
+    "text": "Deve ceder passagem."
+   }
+  ],
+  "image": "data/theory/images/b1043fc7d5d6c33c.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "35993d1cb3cc",
+  "text": "A correcta distribuição da carga é uma das formas de garantir o equilíbrio do veículo.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/b40348560e046aa1.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "d2ab754cff9a",
+  "text": "No transporte de mercadorias, deve ficar assegurado o equilíbrio do veículo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas em marcha."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas quando estiver parado."
+   },
+   {
+    "key": "c",
+    "text": "Sim, parado e em marcha."
+   }
+  ],
+  "image": "data/theory/images/b40348560e046aa1.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "9ed857ea270f",
+  "text": "Um comboio turístico pode considerar-se um veículo único?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim;"
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/b488182d2d71e89e.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "4af4abae3150",
+  "text": "Pretendo inverter o sentido de marcha neste local. Posso efectuar a manobra?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas antes da curva."
+   },
+   {
+    "key": "b",
+    "text": "Sim, a manobra é permitida."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/b54d4c198a74417a.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "bb9bbe950f6d",
+  "text": "Neste local, devo estar atento porque:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não sei que perigo irei encontrar."
+   },
+   {
+    "key": "b",
+    "text": "Existe a possibilidade de vento lateral."
+   },
+   {
+    "key": "c",
+    "text": "Sei que está vento."
+   }
+  ],
+  "image": "data/theory/images/b5b4f64bc5cdf395.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "e688290b00e4",
+  "text": "O estado emocional do condutor pode influenciar a sua atenção na condução?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/b5f3ac73dfc1736e.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "c04a217783ba",
+  "text": "Um condutor perturbado emocionalmente reage:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mais lentamente."
+   },
+   {
+    "key": "b",
+    "text": "Mais rapidamente."
+   }
+  ],
+  "image": "data/theory/images/b5f3ac73dfc1736e.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "ceaaa4baf7a8",
+  "text": "Neste local, posso transpor a linha marcada no pavimento.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Errado."
+   },
+   {
+    "key": "b",
+    "text": "Certo."
+   }
+  ],
+  "image": "data/theory/images/b6bfe1bde5cd79eb.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "dc051380a610",
+  "text": "A via de trânsito destina-se à circulação de quantas filas de veículos?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Uma."
+   },
+   {
+    "key": "b",
+    "text": "Duas."
+   },
+   {
+    "key": "c",
+    "text": "Três ou mais."
+   }
+  ],
+  "image": "data/theory/images/b7551af9304e9cc8.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "e1519056985c",
+  "text": "O que se entende por via de trânsito?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Via de tráfego resultante do alargamento da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Via de comunicação terrestre do domínio privado aberta ao trânsito público."
+   },
+   {
+    "key": "c",
+    "text": "Zona longitudinal da faixa de rodagem destinada à circulação de uma única fila de veículos."
+   }
+  ],
+  "image": "data/theory/images/b7551af9304e9cc8.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "22f1327e5926",
+  "text": "Neste local, posso inverter o sentido de marcha?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que não transponha a raia oblíqua."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que ocupe a metade esquerda da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/b7596928d7a69e47.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "900c1f108d8e",
+  "text": "O estado emocional do condutor influencia a forma como desempenha a tarefa da condução.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/b7ba3c933b7ec1ef.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "3c8fa8097981",
+  "text": "Considera que o comportamento deste condutor é adequado a uma condução segura?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque a distracção não influencia a condução."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se estiver a praticar uma condução urbana."
+   }
+  ],
+  "image": "data/theory/images/b7ba3c933b7ec1ef.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "a3bebf369832",
+  "text": "Posso efectuar a manobra de marcha atrás neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, a marcha atrás é permitida como manobra auxiliar ou de recurso e deve efectuar-se rapidamente para não causar embaraço para o trânsito e num trajecto mínimo de 50 metros."
+   },
+   {
+    "key": "b",
+    "text": "Sim, a marcha atrás é permitida como manobra auxiliar ou de recurso e deve efectuar-se lentamente e no menor trajecto possível."
+   },
+   {
+    "key": "c",
+    "text": "Não, a manobra é proibida."
+   }
+  ],
+  "image": "data/theory/images/b7c0c8f97279c980.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "8bb5513f456f",
+  "text": "Quando for determinada a cassação do título de condução ao condutor não pode ser concedido novo título, por período mínimo de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Três meses."
+   },
+   {
+    "key": "b",
+    "text": "Seis meses."
+   },
+   {
+    "key": "c",
+    "text": "Dois anos."
+   }
+  ],
+  "image": "data/theory/images/b8e422f7049f0425.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "833526b94eee",
+  "text": "A avaliação que cada condutor faz de uma situação, depende muito da experiência na condução.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/b93e69a78846b06b.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "b78c726efc2f",
+  "text": "Nesta situação, não sou obrigado a assinalar a realização de manobras.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/ba906e879d9900c4.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "de3922205a11",
+  "text": "Um condutor ingeriu em excesso bebidas alcoólicas. Pode conduzir sem problemas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, após dormir uma hora, desaparece o efeito da bebida alcoólica."
+   },
+   {
+    "key": "b",
+    "text": "Sim, bebendo café forte passa o efeito da bebida alcoólica."
+   },
+   {
+    "key": "c",
+    "text": "Não. Não é possível restabelecer-se rapidamente para fazer uma condução segura."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "21fac991fed2",
+  "text": "A ingestão de bebidas alcoólicas provoca no condutor:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Reacções mais rápidas."
+   },
+   {
+    "key": "b",
+    "text": "Uma diminuição das capacidades físicas e psíquicas."
+   },
+   {
+    "key": "c",
+    "text": "Um aumento da capacidade visual."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "5413173af23b",
+  "text": "Um automóvel que transporta uma carga muito alta, ao curvar para a direita, a carga tende a cair para:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A esquerda;"
+   },
+   {
+    "key": "b",
+    "text": "A direita;"
+   },
+   {
+    "key": "c",
+    "text": "A retaguarda."
+   }
+  ],
+  "image": "data/theory/images/bce1b37699df6f2b.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "d641fad80a19",
+  "text": "Cedo a passagem à ambulância porque:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Assinala adequadamente a marcha de urgência."
+   },
+   {
+    "key": "b",
+    "text": "Sai de um parque e se apresenta pela direita."
+   },
+   {
+    "key": "c",
+    "text": "É sempre um veículo prioritário."
+   }
+  ],
+  "image": "data/theory/images/bd3f249a8d335e01.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "e92360144fe2",
+  "text": "Se pretender inverter o sentido de marcha devo aproximar-me o mais possível do eixo da faixa de rodagem. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/bd746116fee9d5ac.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "92b58e922952",
+  "text": "Sempre que se substitui um fusível no circuito eléctrico, este funde. A causa pode ser:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Uma lâmpada fundida;"
+   },
+   {
+    "key": "b",
+    "text": "Interrupção de um condutor eléctrico;"
+   },
+   {
+    "key": "c",
+    "text": "Curto-circuito."
+   }
+  ],
+  "image": "data/theory/images/bdad53fc8affb380.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "843b874c0c85",
+  "text": "Para efectuar uma viagem entre Lisboa e determinado arruamento em Paris apoiada por GPS (Sistema de Posicionamento Global), o condutor deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Colocar os mapas no enrolador do aparelho;"
+   },
+   {
+    "key": "b",
+    "text": "Entrar em contacto, via rádio ou telefone, com o satélite;"
+   },
+   {
+    "key": "c",
+    "text": "Introduzir no aparelho os dados referentes ao ponto de chegada, para que o itinerário apareça assinalado no mapa,"
+   }
+  ],
+  "image": "data/theory/images/bdad53fc8affb380.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "46e7378e3639",
+  "text": "A indicação dada pelo agente regulador de trânsito, destina-se ao trânsito:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Em sentido contrário ao meu."
+   },
+   {
+    "key": "b",
+    "text": "Que circula à minha retaguarda."
+   },
+   {
+    "key": "c",
+    "text": "Da direita."
+   }
+  ],
+  "image": "data/theory/images/bfb6cf6537212eab.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "7588f93f14ae",
+  "text": "Que manobra o condutor não pode efectuar nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "A manobra de inversão do sentido de marcha."
+   },
+   {
+    "key": "b",
+    "text": "A manobra de marcha atrás."
+   }
+  ],
+  "image": "data/theory/images/bfed4557a2e43f7c.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "7154d17de52a",
+  "text": "Posso inverter o sentido da marcha no local em que me encontro?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que assinale correctamente a manobra."
+   },
+   {
+    "key": "b",
+    "text": "Sim, após deixar passar o veículo que circula em sentido contrário."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/bffc5751e5985253.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "4082dd7e8989",
+  "text": "Nesta situação, qual o veículo que passa em primeiro lugar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "A ambulância."
+   },
+   {
+    "key": "b",
+    "text": "O meu."
+   }
+  ],
+  "image": "data/theory/images/c0336f9960ad299b.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "e1c31ae9a9a9",
+  "text": "Nesta situação, a presença de vento lateral pode afectar a minha condução?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/c0ddc598f7fbe47b.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "73d76be106e0",
+  "text": "Praticar uma condução defensiva, é uma atitude que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ajuda a diminuir a sinistralidade rodoviária."
+   },
+   {
+    "key": "b",
+    "text": "Embaraça o trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Em nada influencia os números da sinistralidade."
+   }
+  ],
+  "image": "data/theory/images/c127c48f55864c14.png",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "05fbe14c9e65",
+  "text": "Nesta intersecção, devo avançar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Em primeiro lugar."
+   },
+   {
+    "key": "b",
+    "text": "Antes do automóvel azul."
+   },
+   {
+    "key": "c",
+    "text": "Antes do automóvel cinzento."
+   }
+  ],
+  "image": "data/theory/images/c174ceb62a624dd5.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "f1d7b5b25585",
+  "text": "Nesta situação, devo mudar para a via da esquerda de forma a dispor de mais espaço para curvar em segurança.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/c25590cfe006d288.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "b231585432da",
+  "text": "Na ponte onde circulo, posso fazer marcha atrás?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que sinalize correctamente a manobra."
+   },
+   {
+    "key": "b",
+    "text": "Não, excepto como manobra de recurso."
+   },
+   {
+    "key": "c",
+    "text": "Não, nunca."
+   }
+  ],
+  "image": "data/theory/images/c25a3c57504ffe7d.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "07135285031a",
+  "text": "Posso inverter o sentido de marcha neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas antes do estreitamento da via que se aproxima."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/c4d16236e44adea1.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "d9e9f6ec91b1",
+  "text": "A ambulância encontra-se numa via de aceleração?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/c5357febb8a8512b.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "189c24fc1ca9",
+  "text": "A ambulância encontra-se numa via de abrandamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/c5357febb8a8512b.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "42f11c208741",
+  "text": "A ambulância encontra-se numa via de aceleração ou de abrandamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "De aceleração."
+   },
+   {
+    "key": "b",
+    "text": "De abrandamento."
+   }
+  ],
+  "image": "data/theory/images/c5357febb8a8512b.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "7c389b52cfcb",
+  "text": "Não é permitido realizar qualquer manobra de que resulte embaraço para o trânsito.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/c5f839dee0e581af.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "2bf318d39fae",
+  "text": "A manobra de marcha atrás:",
+  "options": [
+   {
+    "key": "a",
+    "text": "É permitida como manobra de recurso."
+   },
+   {
+    "key": "b",
+    "text": "Deve efectuar-se rapidamente."
+   },
+   {
+    "key": "c",
+    "text": "Deve efectuar-se sempre que se verifique grande intensidade de trânsito."
+   }
+  ],
+  "image": "data/theory/images/c5f839dee0e581af.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "fde71ec8d182",
+  "text": "A manobra de marcha atrás deve ser realizada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "No maior trajecto possível."
+   },
+   {
+    "key": "b",
+    "text": "No menor trajecto possível."
+   },
+   {
+    "key": "c",
+    "text": "No trajecto que o condutor considerar necessário."
+   }
+  ],
+  "image": "data/theory/images/c5f839dee0e581af.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "3e691dbf42f8",
+  "text": "Na condução nocturna há maior risco de encandeamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/c648e95d476173b6.png",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "859b3e2bfdef",
+  "text": "Ao efectuar o atravessamento de uma passagem de nível, devo saber que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas posso inverter o sentido de marcha depois de me certificar que a intensidade do trânsito não me obriga a imobilizar o veículo sobre a passagem de nível."
+   },
+   {
+    "key": "b",
+    "text": "Não posso inverter o sentido de marcha, salvo no caso de uma passagem de nível com guarda."
+   },
+   {
+    "key": "c",
+    "text": "Não posso inverter o sentido de marcha."
+   }
+  ],
+  "image": "data/theory/images/c666b20275940134.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "7031283c9274",
+  "text": "Posso efectuar a manobra de marcha atrás numa passagem de nível?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se não se verificar qualquer trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Não, uma vez que se trata da aproximação de uma passagem de nível sem guarda."
+   },
+   {
+    "key": "c",
+    "text": "Não, a manobra de marcha atrás numa passagem de nível é proibida."
+   }
+  ],
+  "image": "data/theory/images/c666b20275940134.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "5665c3578cab",
+  "text": "Via pública é uma via de comunicação terrestre afecta ao trânsito público. Esta afirmação é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "Falsa."
+   }
+  ],
+  "image": "data/theory/images/c6690027ef3d6ab9.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "d5047be08022",
+  "text": "Uma máquina industrial é considerada um veículo ligeiro, quando:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O peso bruto não excede os 5000 Kg;"
+   },
+   {
+    "key": "b",
+    "text": "O peso do equipamento não excede os 2000 Kg;"
+   },
+   {
+    "key": "c",
+    "text": "A tara não excede os 3500 Kg."
+   }
+  ],
+  "image": "data/theory/images/c73c9b57a5b39954.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "b6e685cf9704",
+  "text": "Posso realizar a manobra de inversão do sentido de marcha nesta lomba?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, tomando as devidas precauções e apenas como manobra de recurso."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque não circula nenhum veículo à minha retaguarda."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/c88efb6917d76c5b.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "26710dc30da0",
+  "text": "As funções dum sistema de escape com silencioso incluído, consistem na:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Condução de gases quentes, com multiplicação de ruído;"
+   },
+   {
+    "key": "b",
+    "text": "Condução de gases, com redução de ruído;"
+   },
+   {
+    "key": "c",
+    "text": "Condução de gases quentes e sua rápida expansão."
+   }
+  ],
+  "image": "data/theory/images/c890bbe7016c43b4.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "b6bb83ce0651",
+  "text": "Nesta situação devo passar para a via de trânsito da esquerda, por forma a ter mais espaço para curvar.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/c968090c5db2288f.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "8cf053c9f1a1",
+  "text": "Entende-se por corredor de circulação:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A via de trânsito destinada à circulação de veículos."
+   },
+   {
+    "key": "b",
+    "text": "A via de trânsito reservada a veículos de determinada espécie ou afectos a determinados transportes."
+   },
+   {
+    "key": "c",
+    "text": "Toda a faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/c96a79d145c6254f.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "2a7f7852ae4a",
+  "text": "Na condução de um veículo de duas rodas o condutor deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Usar botas sem atacadores."
+   },
+   {
+    "key": "b",
+    "text": "Usar um blusão de cabedal bastante largo."
+   },
+   {
+    "key": "c",
+    "text": "Usar luvas de lã."
+   }
+  ],
+  "image": "data/theory/images/cbfb340552e69830.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "73a7ad47b6a3",
+  "text": "Nesta situação, posso fazer uso do espaço livre entre os veículos para circular mais depressa?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se circular dentro de uma localidade."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se circular em meio não urbano."
+   },
+   {
+    "key": "c",
+    "text": "Não, em circunstância alguma."
+   }
+  ],
+  "image": "data/theory/images/cceaf89a10b1a82f.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "11687dcf5aed",
+  "text": "Nesta situação o condutor da frente incorre numa contra-ordenação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/cd022d659a1abbff.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "ceb7e562363e",
+  "text": "Nesta situação a carga do veículo que circula à minha frente pode constituir perigo ou embaraço para os outros utentes da via?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/cd022d659a1abbff.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "6378ccee844e",
+  "text": "O veículo à minha frente circula com a carga bem acondicionada?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/cd022d659a1abbff.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "ef7da7a56294",
+  "text": "Um incorrecto acondicionamento da carga no veículo que vai à minha frente pode facilitar a ocorrência de situações de insegurança.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/cd022d659a1abbff.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "2b4ba876bd56",
+  "text": "O condutor do veículo que me precede incorre numa contra-ordenação:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Leve."
+   },
+   {
+    "key": "b",
+    "text": "Grave."
+   },
+   {
+    "key": "c",
+    "text": "Muito grave."
+   }
+  ],
+  "image": "data/theory/images/cd022d659a1abbff.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "9c58332307f8",
+  "text": "Um condutor sabe que a superfície da via pública não especialmente destinada ao trânsito de veículos e que ladeia a faixa de rodagem chama- se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Caminho."
+   },
+   {
+    "key": "b",
+    "text": "Pista especial."
+   },
+   {
+    "key": "c",
+    "text": "Berma."
+   }
+  ],
+  "image": "data/theory/images/cd6da24529a20768.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "9c46e23e12ee",
+  "text": "Num automóvel, os amortecedores:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Contrariam as oscilações das molas."
+   },
+   {
+    "key": "b",
+    "text": "Suportam o excesso de carga."
+   },
+   {
+    "key": "c",
+    "text": "Auxiliam a travagem."
+   }
+  ],
+  "image": "data/theory/images/ce325a01eaf5f9c5.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "8d52888fc7b5",
+  "text": "A condução de veículo sob a influência de substâncias psicotrópicas pode ser sancionada com pena de prisão. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas se perturbarem a aptidão física do condutor."
+   },
+   {
+    "key": "b",
+    "text": "Sim, o condutor pode ser sancionado com pena de prisão até um ano."
+   },
+   {
+    "key": "c",
+    "text": "Não, o condutor fica apenas inibido de conduzir."
+   }
+  ],
+  "image": "data/theory/images/cf9281865102e47d.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "d817b36f5aa1",
+  "text": "Um condutor está obrigado a sinalizar todas as manobras que pretenda efectuar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, excepto se não circular nenhum veículo à retaguarda."
+   },
+   {
+    "key": "b",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/cfa51703512ee463.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "ca920f4a79bf",
+  "text": "A manobra de marcha atrás é proibida nos túneis.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/d046b5a5cc65f770.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "af51df3809ec",
+  "text": "A manobra de inversão do sentido de marcha é permitida nos túneis que tenham mais de uma via de trânsito.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/d046b5a5cc65f770.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "88db81e830f8",
+  "text": "Nesta situação como tenho as mãos livres não cometo qualquer infracção.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/d3b954e441710b7d.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "73ddecd663a4",
+  "text": "O uso de auscultadores sonoros é permitido durante a condução.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/d3b954e441710b7d.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "d53e97578651",
+  "text": "É importante para a segurança do condutor que as luvas sejam de tamanho adequado e permitam boa ventilação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/d6ff44746baef6db.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "f820ae21c6be",
+  "text": "Sou advertido(a) para a situação de perigo que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Se encontra a 1,45 km."
+   },
+   {
+    "key": "b",
+    "text": "Irá manter-se numa extensão de 1,3 km."
+   },
+   {
+    "key": "c",
+    "text": "Tem início dentro de 1,3 km."
+   }
+  ],
+  "image": "data/theory/images/d7af580f5b6edf75.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "dcb10c094395",
+  "text": "A indicação dada pelo agente regulador de trânsito, destina-se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ao trânsito à sua retaguarda."
+   },
+   {
+    "key": "b",
+    "text": "Ao trânsito à sua direita."
+   },
+   {
+    "key": "c",
+    "text": "Ao trânsito da frente."
+   }
+  ],
+  "image": "data/theory/images/d8633cee2a788b28.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "0783dc18b2cd",
+  "text": "Neste momento o agente manda avançar, o trânsito que vem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Da frente."
+   },
+   {
+    "key": "b",
+    "text": "Da direita."
+   },
+   {
+    "key": "c",
+    "text": "Da esquerda."
+   }
+  ],
+  "image": "data/theory/images/d8633cee2a788b28.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "aa1590bc7f84",
+  "text": "Qual deve ser a ordem correcta de passagem nesta intersecção?",
+  "options": [
+   {
+    "key": "a",
+    "text": "A ambulância em primeiro lugar, seguida do meu veículo e do veículo de tracção animal."
+   },
+   {
+    "key": "b",
+    "text": "O meu veículo em primeiro lugar seguido da ambulância e em último lugar o veículo de tracção animal."
+   },
+   {
+    "key": "c",
+    "text": "A ambulância em primeiro lugar, seguido do veículo de tracção animal e o meu veículo em último lugar."
+   }
+  ],
+  "image": "data/theory/images/d87a0d09c91ef42c.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "c8ba6a18fa7a",
+  "text": "Nesta situação, qual deve ser o primeiro veículo a avançar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O meu veículo."
+   },
+   {
+    "key": "b",
+    "text": "O veículo de tracção animal."
+   },
+   {
+    "key": "c",
+    "text": "A ambulância."
+   }
+  ],
+  "image": "data/theory/images/d87a0d09c91ef42c.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "dbdcf33c4d4d",
+  "text": "Quando posso avançar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Antes da ambulância e depois do veículo de tracção animal."
+   },
+   {
+    "key": "b",
+    "text": "Depois da ambulância."
+   },
+   {
+    "key": "c",
+    "text": "Em primeiro lugar."
+   }
+  ],
+  "image": "data/theory/images/d87a0d09c91ef42c.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "f3963bcac039",
+  "text": "Estou proibido de efectuar a manobra de marcha atrás neste local porque:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A faixa de rodagem tem apenas uma via de trânsito afecta a cada sentido."
+   },
+   {
+    "key": "b",
+    "text": "A berma não tem largura suficiente para, com segurança, efectuar a manobra."
+   },
+   {
+    "key": "c",
+    "text": "É proibido efectuar a manobra numa lomba"
+   }
+  ],
+  "image": "data/theory/images/d8f58610f33345fc.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "21589f7eaab2",
+  "text": "Caminho é uma via de trânsito que não está sujeita às regras do Código da Estrada.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/da47d2be0e21db85.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "14061aaf5aad",
+  "text": "Posso inverter o sentido de marcha neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/dc61c498ee5d7cd2.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "702e00e59327",
+  "text": "O peso bruto máximo legalmente admitido para um veículo de dois eixos, é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "19 toneladas."
+   },
+   {
+    "key": "b",
+    "text": "26 toneladas."
+   },
+   {
+    "key": "c",
+    "text": "32 toneladas."
+   }
+  ],
+  "image": "data/theory/images/dc7fbe329f367301.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "48f2c50a9872",
+  "text": "Em caso de imobilização forçada de veículo de transporte rodoviário de mercadorias por conta de outrem, os danos causados nas mercadorias, são:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Da responsabilidade da entidade que realiza o transporte, sem prejuízo do direito de regresso;"
+   },
+   {
+    "key": "b",
+    "text": "Da responsabilidade do destinatário das mercadorias, sem prejuízo do direito de regresso;"
+   },
+   {
+    "key": "c",
+    "text": "Da responsabilidade do expedidor e do destinatário, sem prejuízo do direito de regresso."
+   }
+  ],
+  "image": "data/theory/images/dc971d248a372f8a.jpeg",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "732356771d26",
+  "text": "É sempre proibido buzinar, quando o condutor circular:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Durante a noite, fora das localidades."
+   },
+   {
+    "key": "b",
+    "text": "Durante a noite, dentro das localidades."
+   },
+   {
+    "key": "c",
+    "text": "Durante o dia, dentro das localidades."
+   }
+  ],
+  "image": "data/theory/images/dce1b1f57d92c63c.png",
+  "topics": [
+   "general"
+  ]
+ },
+ {
+  "id": "56c671964858",
+  "text": "Neste local a manobra de marcha atrás:",
+  "options": [
+   {
+    "key": "a",
+    "text": "É proibida."
+   },
+   {
+    "key": "b",
+    "text": "Deve ser efectuada rapidamente."
+   },
+   {
+    "key": "c",
+    "text": "Deve ser efectuada junto ao eixo da via."
+   }
+  ],
+  "image": "data/theory/images/dd186c73d5ac2ebf.jpeg",
+  "topics": [
+   "general"
+  ]
+ }
+]

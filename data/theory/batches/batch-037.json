@@ -1,0 +1,2137 @@
+[
+ {
+  "id": "3facddbb85d5",
+  "text": "O condutor deve, periodicamente, observar e garantir a substituição:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Dos filtros de óleo, gasóleo e ar;"
+   },
+   {
+    "key": "b",
+    "text": "Do óleo da embraiagem automática;"
+   },
+   {
+    "key": "c",
+    "text": "Dos veios de excêntricos."
+   }
+  ],
+  "image": "data/theory/images/ded98fdf8ebb0b8d.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "382bb011857e",
+  "text": "As avarias mais frequentes na bateria, são:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Escovas e elementos avariados;"
+   },
+   {
+    "key": "b",
+    "text": "Fusíveis e elementos queimados;"
+   },
+   {
+    "key": "c",
+    "text": "Elementos avariados."
+   }
+  ],
+  "image": "data/theory/images/ded98fdf8ebb0b8d.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "567dbb9760f0",
+  "text": "A libertação excessiva de fumo negro pelo tubo de escape de um veículo com motor a diesel, significa:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Rupturas no silencioso ou panela de escape;"
+   },
+   {
+    "key": "b",
+    "text": "Folga excessiva nas válvulas de escape;"
+   },
+   {
+    "key": "c",
+    "text": "Injectores mal regulados."
+   }
+  ],
+  "image": "data/theory/images/ded98fdf8ebb0b8d.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "2ce5890abde4",
+  "text": "A suspensão de rodas independentes tem duas características muito importantes, Quais são?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Extrema simplicidade do conjunto e elevada capacidade de carga;"
+   },
+   {
+    "key": "b",
+    "text": "Extrema simplicidade do conjunto e reduzida manutenção;"
+   },
+   {
+    "key": "c",
+    "text": "Grande adaptabilidade de cada roda ao solo e redução do peso não suspenso."
+   }
+  ],
+  "image": "data/theory/images/e03bd6194026add9.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "92a1bcb45339",
+  "text": "Quais as consequências para um veículo equipado com amortecedores danificados/avariados, quando circula em piso irregular?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Menor estabilidade e maior conforto, dado o maior molejamento das molas;"
+   },
+   {
+    "key": "b",
+    "text": "Maior estabilidade em recta e menor em curva;"
+   },
+   {
+    "key": "c",
+    "text": "Maior oscilação das molas e menor estabilidade."
+   }
+  ],
+  "image": "data/theory/images/e03bd6194026add9.jpeg",
+  "topics": [
+   "vehicle_mechanics",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "c29ec6be993b",
+  "text": "O amortecedor oleopneumático telescópico tem, no seu interior como elemento básico para o seu funcionamento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Uma câmara de gás e uma outra de óleo;"
+   },
+   {
+    "key": "b",
+    "text": "Uma câmara de ar à pressão atmosférica e uma outra de óleo;"
+   },
+   {
+    "key": "c",
+    "text": "Um reservatório de ar à pressão atmosférica, com sistema de purga, uma câmara de ar e uma outra de óleo."
+   }
+  ],
+  "image": "data/theory/images/e03bd6194026add9.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "f9322235c745",
+  "text": "Para mudar de direcção à esquerda, nesta via de sentido único, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Olhar ao espelho retrovisor, sinalizar e aproximar o veículo do eixo da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Ocupar a via de trânsito da esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Ocupar qualquer das vias de trânsito, porque não circulam veículos em sentido contrário."
+   }
+  ],
+  "image": "data/theory/images/e25d9f090a7f8809.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "e0e057aa8f11",
+  "text": "Nesta via de um só sentido, se aproximar o veículo do lado esquerdo da faixa de rodagem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo mudar de direcção à esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Estarei a praticar uma infracção."
+   },
+   {
+    "key": "c",
+    "text": "Posso mudar de direcção à esquerda, mas também à direita."
+   }
+  ],
+  "image": "data/theory/images/e25d9f090a7f8809.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "f7e48a232888",
+  "text": "Perante a manga de vento do lado esquerdo da via, fico a saber que o vento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Afecta o consumo do combustível no veículo."
+   },
+   {
+    "key": "b",
+    "text": "Não afecta o consumo do combustível no veículo."
+   }
+  ],
+  "image": "data/theory/images/e4d4abfa5f6cf18c.jpeg",
+  "topics": [
+   "vehicle_mechanics",
+   "eco_driving"
+  ]
+ },
+ {
+  "id": "87ad44274e4c",
+  "text": "Uma mola auxiliar típica é constituída por:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Um tubo onde trabalha um êmbolo que pressiona o óleo, forçando-o a passar por tubos calibrados;"
+   },
+   {
+    "key": "b",
+    "text": "Borracha, oferecendo rigidez progressiva e funcionando como bloco fim de curso;"
+   },
+   {
+    "key": "c",
+    "text": "Um cilindro de compressão, um pistão operador e uma membrana."
+   }
+  ],
+  "image": "data/theory/images/e7177c9c1ceeca37.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "8197ddb13cd1",
+  "text": "Num motor a diesel, o início da combustão deve-se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "À faísca produzida entre os pólos da vela;"
+   },
+   {
+    "key": "b",
+    "text": "À descarga da vela de incandescência;"
+   },
+   {
+    "key": "c",
+    "text": "À compressão do ar, consequente temperatura elevada e injecção de combustível."
+   }
+  ],
+  "image": "data/theory/images/e7178d2515118191.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "48e8e4c460d1",
+  "text": "Se no cárter do motor se verificar a presença de água, a causa pode ser:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Radiador danificado;"
+   },
+   {
+    "key": "b",
+    "text": "Termóstato avariado;"
+   },
+   {
+    "key": "c",
+    "text": "Cabeça do motor mal apertada ao bloco dos cilindros."
+   }
+  ],
+  "image": "data/theory/images/e7178d2515118191.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "bf24f8e93472",
+  "text": "Verificando-se frequente necessidade de acrescentar óleo no motor, bem como derramamento do mesmo, pode concluir-se que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A bomba de água está avariada;"
+   },
+   {
+    "key": "b",
+    "text": "Está a utilizar-se óleo muito fluído;"
+   },
+   {
+    "key": "c",
+    "text": "O cárter e ou a respectiva junta estão a vedar mal."
+   }
+  ],
+  "image": "data/theory/images/e7178d2515118191.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "e90987c751a7",
+  "text": "A falta do filtro do ar no motor, facilita a entrada de impurezas nos cilindros, o que pode causar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Perda de potência;"
+   },
+   {
+    "key": "b",
+    "text": "Desgaste prematuro do motor;"
+   },
+   {
+    "key": "c",
+    "text": "Redução do consumo de combustível."
+   }
+  ],
+  "image": "data/theory/images/e7178d2515118191.jpeg",
+  "topics": [
+   "vehicle_mechanics",
+   "eco_driving"
+  ]
+ },
+ {
+  "id": "4a7a367cdd8a",
+  "text": "'TRAVE COM MOTOR' significa:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Utilizar o motor de arranque como auxiliar de travagem."
+   },
+   {
+    "key": "b",
+    "text": "Desligar o motor, mantendo uma mudança engrenada."
+   },
+   {
+    "key": "c",
+    "text": "Engrenar uma mudança de força em andamento."
+   }
+  ],
+  "image": "data/theory/images/e81edd4d5b53540b.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "3604c439ff8c",
+  "text": "O motor que se apresenta na figura tem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Um êmbolo."
+   },
+   {
+    "key": "b",
+    "text": "Dois êmbolos."
+   },
+   {
+    "key": "c",
+    "text": "Três êmbolos."
+   },
+   {
+    "key": "d",
+    "text": "Quatro êmbolos."
+   }
+  ],
+  "image": "data/theory/images/ea467a8d64b646ee.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "99cced06bc09",
+  "text": "Em caso de avaria no meu veículo posso usar este telefone para:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Informar as entidades competentes."
+   },
+   {
+    "key": "b",
+    "text": "Telefonar para uma oficina."
+   },
+   {
+    "key": "c",
+    "text": "Chamar um táxi."
+   }
+  ],
+  "image": "data/theory/images/ecfde7e79e05d233.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "1fe104d39e32",
+  "text": "Uma falha súbita dos travões de serviço num sistema de travagem do tipo pneumático, pode ter como causa directa:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Desgaste das pastilhas de travão;"
+   },
+   {
+    "key": "b",
+    "text": "Fuga de ar no circuito;"
+   },
+   {
+    "key": "c",
+    "text": "Afinação incorrecta do sistema de suspensão pneumática."
+   }
+  ],
+  "image": "data/theory/images/ed1ed48ae7c4c18d.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "46f3d09d09fa",
+  "text": "De um modo geral, o retardador ou travão eléctrico funciona:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Através da força de atrito entre duas superfícies em contacto que o condutor controla por meio de manípulo próprio;"
+   },
+   {
+    "key": "b",
+    "text": "Através de correntes parasitas, reagindo por acção de sucessivos curto- circuitos e reduzindo a rotação de um veio;"
+   },
+   {
+    "key": "c",
+    "text": "Gerando um campo magnético, com produção de corrente induzida que se opõe ao movimento de dois discos ligados à transmissão."
+   }
+  ],
+  "image": "data/theory/images/edc14e7d17047b5e.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "bf5f3b0f15a5",
+  "text": "Encontro-me correctamente posicionado nesta via de trânsito se pretender seguir a direcção de Elvas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, é esta a via que me permite seguir na direcção pretendida."
+   },
+   {
+    "key": "b",
+    "text": "Não, deveria estar já posicionado na via à minha direita."
+   },
+   {
+    "key": "c",
+    "text": "Não, deveria ocupar a via imediatamente à minha esquerda."
+   }
+  ],
+  "image": "data/theory/images/ee8aeaf9c3c74be5.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "9bfb36d0a067",
+  "text": "Nesta via pública só podem circular veículos com correntes de neve colocadas:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Em todas as rodas."
+   },
+   {
+    "key": "b",
+    "text": "Em duas rodas motoras."
+   }
+  ],
+  "image": "data/theory/images/eff70d17fe048aaf.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "b4fc99c80726",
+  "text": "Considera estar correctamente posicionado para mudar de direcção à esquerda?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque não necessito de passar para a via mais à esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Não, devido à intensidade de trânsito, deveria estar já na via mais à esquerda."
+   }
+  ],
+  "image": "data/theory/images/f167677b104ce267.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "9b11f96df5aa",
+  "text": "Para mudar de direcção à esquerda posso pisar as raias obliquas que se encontram assinaladas no pavimento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/f48666459d630844.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "1e6b3e8f4517",
+  "text": "Posso mudar de direcção à esquerda na próxima bifurcação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/f48666459d630844.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "6e1cf3799954",
+  "text": "A manobra de mudança de direcção à direita deve ser realizada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "No trajecto mais longo."
+   },
+   {
+    "key": "b",
+    "text": "Pelo eixo da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "No trajecto mais curto."
+   }
+  ],
+  "image": "data/theory/images/f632774a4a311a59.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "74dac04ed6c1",
+  "text": "Nesta situação, posso mudar para a fila de trânsito da direita?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se transitar mais rápido."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se estiver com alguma pressa."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se pretender mudar de direcção para a direita."
+   }
+  ],
+  "image": "data/theory/images/f69c6bb47f802cf9.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "2828d0707c69",
+  "text": "Um sistema de direcção em óptimo estado de conservação e funcionamento, deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Exigir o mínimo esforço possível, ser automaticamente reversível, rápida, precisa e estável nas trajectórias;"
+   },
+   {
+    "key": "b",
+    "text": "Exigir o máximo esforço possível, ser automaticamente reversível, rápida, precisa e estável nas trajectórias;"
+   },
+   {
+    "key": "c",
+    "text": "Exigir o mínimo esforço possível, ser automaticamente reversível, rápida, precisa e instável nas trajectórias;"
+   }
+  ],
+  "image": "data/theory/images/f6ca7a7e62e5158e.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "dc14ba3e04ae",
+  "text": "Uma direcção convenientemente alinhada, evita:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ruídos incómodos;"
+   },
+   {
+    "key": "b",
+    "text": "Danos sérios e irreparáveis nos pneus;"
+   },
+   {
+    "key": "c",
+    "text": "Sérios danos nos amortecedores."
+   }
+  ],
+  "image": "data/theory/images/f6ca7a7e62e5158e.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "ce7115c94516",
+  "text": "Sempre que um veículo a motor transite na via pública, o seu condutor deve ser portador:",
+  "options": [
+   {
+    "key": "a",
+    "text": "De documento legal de identificação pessoal, título de condução e certificado de seguro."
+   },
+   {
+    "key": "b",
+    "text": "Sempre de ficha de Inspecção periódica do veículo."
+   },
+   {
+    "key": "c",
+    "text": "Unicamente do documento de identificação pessoal."
+   }
+  ],
+  "image": "data/theory/images/f9bef5e11faa4b4a.png",
+  "topics": [
+   "vehicle_mechanics",
+   "law_fines"
+  ]
+ },
+ {
+  "id": "32f190ee9373",
+  "text": "Para seguir em direcção à A1, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Passar de imediato para a via de trânsito mais à direita."
+   },
+   {
+    "key": "b",
+    "text": "Passar progressivamente para via de trânsito mais à direita."
+   },
+   {
+    "key": "c",
+    "text": "Seguir em frente, até à supressão das vias."
+   }
+  ],
+  "image": "data/theory/images/f9bf4bc4adfd0ba8.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "76ed8e4e5817",
+  "text": "Sempre que o motor aquece excessivamente, a causa pode ser:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Carburador sujo;"
+   },
+   {
+    "key": "b",
+    "text": "Alternador avariado;"
+   },
+   {
+    "key": "c",
+    "text": "Correia de ventoinha pouco esticada."
+   }
+  ],
+  "image": "data/theory/images/fb1ddb89653b9f65.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "519c3c25c608",
+  "text": "Sangrar o circuito de alimentação dum motor diesel, significa:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Encher de gasóleo o filtro geral;"
+   },
+   {
+    "key": "b",
+    "text": "Retirar o ar do circuito de alimentação;"
+   },
+   {
+    "key": "c",
+    "text": "Fazer rodar a bomba injectora."
+   }
+  ],
+  "image": "data/theory/images/fb1ddb89653b9f65.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "d2b9ae81e20f",
+  "text": "Num automóvel com as rodas da frente desequilibradas, pode verificar- se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Um desgaste anormal das molas;"
+   },
+   {
+    "key": "b",
+    "text": "Uma vibração anormal da direcção;"
+   },
+   {
+    "key": "c",
+    "text": "Um aumento significativo do consumo de combustível."
+   }
+  ],
+  "image": "data/theory/images/fb1ddb89653b9f65.jpeg",
+  "topics": [
+   "vehicle_mechanics",
+   "eco_driving"
+  ]
+ },
+ {
+  "id": "a5d5174bdfb8",
+  "text": "Quando um veículo descreve uma curva e a luz de aviso da lubrificação do motor acende, a causa pode ser:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Nível do óleo do motor muito alto;"
+   },
+   {
+    "key": "b",
+    "text": "Nível do óleo do motor muito baixo;"
+   },
+   {
+    "key": "c",
+    "text": "Avaria na bomba de água."
+   }
+  ],
+  "image": "data/theory/images/fb6eebb4d3d3be53.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "2fab6b0060b0",
+  "text": "O tipo de combustível a utilizar no veículo, deve ser o referido pelo seu construtor?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, quem decide qual o combustível a utilizar é o condutor."
+   },
+   {
+    "key": "b",
+    "text": "Sim, é ele quem indica qual o combustível a utilizar."
+   },
+   {
+    "key": "c",
+    "text": "Não, quem decide qual o combustível a utilizar é sempre o proprietário."
+   }
+  ],
+  "image": "data/theory/images/fd8c018963d66706.png",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "781f9145293c",
+  "text": "A mudança de direcção à direita:",
+  "options": [
+   {
+    "key": "a",
+    "text": "É proibida neste local."
+   },
+   {
+    "key": "b",
+    "text": "Deve ser executada o mais à direita possível."
+   },
+   {
+    "key": "c",
+    "text": "Não deve ser executada pelo veículo que circula à minha frente."
+   }
+  ],
+  "image": "data/theory/images/fdb226f9943b4368.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "4addf97b3f8e",
+  "text": "Nesta faixa de rodagem, posso ocupar a via de trânsito mais à direita?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se pretender mudar de direcção."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se transitar em missão urgente de socorro."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se a intensidade de trânsito o justificar."
+   }
+  ],
+  "image": "data/theory/images/ff0ee441379f2b4b.png",
+  "topics": [
+   "vehicle_mechanics",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "fb9cd1182415",
+  "text": "A visão em túnel manifesta-se de que modo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Perda total de visão lateral."
+   },
+   {
+    "key": "b",
+    "text": "Perda total da capacidade de visão cromática."
+   }
+  ],
+  "image": "data/theory/images/06d6810c1e82a7dc.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "c80369bebad0",
+  "text": "A alteração do campo visual de um condutor devido à ingestão de bebidas alcoólicas, manifesta-se por:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Redução da visão lateral."
+   },
+   {
+    "key": "b",
+    "text": "Aumento da visão lateral."
+   }
+  ],
+  "image": "data/theory/images/06d6810c1e82a7dc.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "6a5788f6b906",
+  "text": "Qual dos seguintes factores pode afectar mais o campo visual do condutor?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O estado emocional."
+   },
+   {
+    "key": "b",
+    "text": "A ingestão de bebidas alcoólicas."
+   },
+   {
+    "key": "c",
+    "text": "A largura da via."
+   }
+  ],
+  "image": "data/theory/images/06d6810c1e82a7dc.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "be94928a295c",
+  "text": "A ingestão de bebidas alcoólicas:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminui o campo visual."
+   },
+   {
+    "key": "b",
+    "text": "Alarga o campo visual."
+   },
+   {
+    "key": "c",
+    "text": "Não afecta o campo visual."
+   }
+  ],
+  "image": "data/theory/images/06d6810c1e82a7dc.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "30d6db27de09",
+  "text": "Nesta situação, o condutor fica diminuído na sua:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Capacidade de reacção e atenção."
+   },
+   {
+    "key": "b",
+    "text": "Visão e atenção."
+   },
+   {
+    "key": "c",
+    "text": "Visão e capacidade de reacção."
+   }
+  ],
+  "image": "data/theory/images/0e7b6883543533ee.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "ca9d3e0d0350",
+  "text": "Em que consiste o fenómeno de encandeamento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "No aumento do tempo de fixação dos olhos nos objectos."
+   },
+   {
+    "key": "b",
+    "text": "Na perda momentânea da capacidade de visão."
+   },
+   {
+    "key": "c",
+    "text": "Na diminuição do tempo de fixação dos olhos nos objectos."
+   }
+  ],
+  "image": "data/theory/images/18d957cb61c80676.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "118c08eef0f2",
+  "text": "A previsão que faço de cada situação deve depender apenas da minha experiência enquanto condutor.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/1ae5e8e6526fe1c8.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "ffa6b156d49b",
+  "text": "Na recolha e no tratamento da informação, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Julgar apenas os meus direitos."
+   },
+   {
+    "key": "b",
+    "text": "Aplicar técnicas de condução defensiva, por exemplo, na previsão que faço dos acontecimentos."
+   },
+   {
+    "key": "c",
+    "text": "Ignorar o comportamento dos outros utentes e concentrar-me unicamente na minha condução."
+   }
+  ],
+  "image": "data/theory/images/1ae5e8e6526fe1c8.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "bff21a7bc049",
+  "text": "Qual a principal consequência da visão em túnel, resultante da ingestão de bebidas alcoólicas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminuição da capacidade de distinguir as cores."
+   },
+   {
+    "key": "b",
+    "text": "Redução da capacidade de ver ao longe."
+   },
+   {
+    "key": "c",
+    "text": "Diminuição da capacidade de ver lateralmente."
+   }
+  ],
+  "image": "data/theory/images/1c87a34456186b07.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "1f9fa0fec9a4",
+  "text": "A recolha de informação pode ser feita através da audição?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque toda a informação é recebida através da visão."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas na condução nocturna."
+   }
+  ],
+  "image": "data/theory/images/2561646554066f50.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "669500ee3d94",
+  "text": "O que é o campo visual?",
+  "options": [
+   {
+    "key": "a",
+    "text": "É a capacidade do indivíduo para distinguir os objectos ao longe."
+   },
+   {
+    "key": "b",
+    "text": "É a área total que o indivíduo vê olhando em frente, sem mover a cabeça."
+   },
+   {
+    "key": "c",
+    "text": "É a capacidade do indivíduo para ver os objectos a três dimensões."
+   }
+  ],
+  "image": "data/theory/images/453360f67d1e8f5c.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "d2dc860c979c",
+  "text": "A pouca luminosidade existente diminui o campo de visão dos condutores.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/49c6713e0013c027.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "1de83ac4759c",
+  "text": "A visão estereoscópica permite ao condutor:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avaliar distâncias."
+   },
+   {
+    "key": "b",
+    "text": "Resistir ao encandeamento."
+   },
+   {
+    "key": "c",
+    "text": "Distinguir cores."
+   }
+  ],
+  "image": "data/theory/images/71dcea1118874367.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "da65ced58068",
+  "text": "Quando um condutor fixa o seu olhar em determinado pormenor distante:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A visão é mais nítida nas zonas laterais do que no pormenor."
+   },
+   {
+    "key": "b",
+    "text": "A visão é tão nítida no centro como nas zonas laterais."
+   },
+   {
+    "key": "c",
+    "text": "A visão é mais nítida no centro desse pormenor mas mais difusa nas zonas laterais."
+   }
+  ],
+  "image": "data/theory/images/84ad7a43691eaa65.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "5a28cbaf87c7",
+  "text": "Nesta situação, devo optar por circular junto ao eixo da faixa de rodagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, dado não haver outros veículos em circulação."
+   },
+   {
+    "key": "b",
+    "text": "Sim, de forma a tornar mais amplo o meu campo visual."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/962576c853c6f923.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "f5dde537660d",
+  "text": "O que é a visão cromática?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Capacidade de ver durante a noite."
+   },
+   {
+    "key": "b",
+    "text": "Capacidade de distinguir as cores."
+   },
+   {
+    "key": "c",
+    "text": "Capacidade de ver lateralmente."
+   }
+  ],
+  "image": "data/theory/images/9914795a1af19e86.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "f1ce1b5ba8f8",
+  "text": "Devido à ingestão de bebidas alcoólicas, a capacidade de previsão do condutor:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumenta."
+   },
+   {
+    "key": "b",
+    "text": "Diminui."
+   },
+   {
+    "key": "c",
+    "text": "Não se altera."
+   }
+  ],
+  "image": "data/theory/images/c5f12206f4550abb.jpeg",
+  "topics": [
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "9e0f31e7d7b3",
+  "text": "O condutor deve ter uma atenção especial ao comportamento do peão idoso?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Sim."
+   }
+  ],
+  "image": "data/theory/images/0084f776b54a25b5.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "299ca078a513",
+  "text": "As situações de trânsito que envolvem peões idosos devem ser consideradas de forma especial.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/0084f776b54a25b5.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "fc029da14538",
+  "text": "O peão idoso requer da minha parte enquanto condutor defensivo, uma atenção especial?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque ser um condutor defensivo, nada tem a ver com o meu comportamento perante os peões."
+   },
+   {
+    "key": "b",
+    "text": "Sim."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se eu não estiver com muita pressa."
+   }
+  ],
+  "image": "data/theory/images/0084f776b54a25b5.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "cf4a7c016dee",
+  "text": "Os velocípedes podem circular nas bermas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que não ponham em perigo ou perturbem os peões que nelas circulem."
+   },
+   {
+    "key": "b",
+    "text": "Não, os velocípedes nunca podem circular nas bermas."
+   },
+   {
+    "key": "c",
+    "text": "Sim, os velocípedes podem circular nas bermas sem qualquer problema."
+   }
+  ],
+  "image": "data/theory/images/02df760596e591b1.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "71cdffa4a922",
+  "text": "Os veículos bloqueados:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Podem não ser rebocados."
+   },
+   {
+    "key": "b",
+    "text": "São sempre rebocados."
+   },
+   {
+    "key": "c",
+    "text": "São sempre apreendidos."
+   }
+  ],
+  "image": "data/theory/images/06b9da45e4a7fc5d.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "76cda7fd880e",
+  "text": "Neste local:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Existem duas vias de trânsito, uma em cada sentido."
+   },
+   {
+    "key": "b",
+    "text": "Existe um sentido em cada faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Existem dois sentidos em cada via de trânsito."
+   }
+  ],
+  "image": "data/theory/images/08fded8a991fd005.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "17e792b6efff",
+  "text": "Os sistemas de retenção para o transporte de crianças são obrigatórios?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas para a condução em auto-estrada."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas em crianças até 6 anos de idade."
+   }
+  ],
+  "image": "data/theory/images/09e03fb22c9e5b27.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "motorway",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "0dc2fc700d8c",
+  "text": "Quando as crianças são transportadas em cadeiras próprias, é obrigatória a colocação do cinto de segurança?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas quando são transportadas no banco da frente."
+   },
+   {
+    "key": "c",
+    "text": "Sim, o cinto de segurança é sempre obrigatório."
+   }
+  ],
+  "image": "data/theory/images/09e03fb22c9e5b27.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "9be905c597c3",
+  "text": "Quem são os utilizadores vulneráveis da via pública?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Todos os utilizadores da via pública."
+   },
+   {
+    "key": "b",
+    "text": "Somente os peões e condutores de velocípedes."
+   },
+   {
+    "key": "c",
+    "text": "Condutores de velocípedes e peões, principalmente crianças, idosos, grávidas, pessoas com mobilidade reduzida ou pessoas com deficiência."
+   }
+  ],
+  "image": "data/theory/images/0faa0d2ec980aebd.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "b4406026f520",
+  "text": "Os tranquilizantes e os estimulantes podem afectar as capacidades do indivíduo para o exercício da condução?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, podem afectar as suas capacidades."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas ingeridos com bebidas alcoólicas."
+   },
+   {
+    "key": "c",
+    "text": "Não, desde que sejam receitados pelo médico."
+   }
+  ],
+  "image": "data/theory/images/10670c3d4e234d5c.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "11d768aa03b6",
+  "text": "A participação dum acidente às entidades com competência para prestarem socorro, deve incluir a informação seguinte:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Número de feridos, tipo de combustível dos veículos envolvidos, posição dos mesmos na via e número de testemunhas;"
+   },
+   {
+    "key": "b",
+    "text": "Local exacto do acidente, número de viaturas envolvidas, sua posição na via e respectivas cilindradas;"
+   },
+   {
+    "key": "c",
+    "text": "Local exacto do acidente, número de vítimas e seu estado, número de viaturas envolvidas e todas as demais circunstâncias com relevância."
+   }
+  ],
+  "image": "data/theory/images/132a3a13a3d40321.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "vehicle_mechanics",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "38e1e2037e51",
+  "text": "Os factores integrantes da circulação rodoviária são:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O Homem como condutor e peão."
+   },
+   {
+    "key": "b",
+    "text": "O Homem, o veículo e a via."
+   },
+   {
+    "key": "c",
+    "text": "O veículo e o condutor."
+   }
+  ],
+  "image": "data/theory/images/13ae8316c9609fee.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "655c429f3daa",
+  "text": "Os sistemas de retenção devem ser adequados ao tamanho e à idade da criança.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/16f93e05ca8729c5.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "8df6ce3ee02d",
+  "text": "Os condutores de veículos de duas rodas são considerados utentes vulneráveis?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas quando circulam dentro das localidades."
+   },
+   {
+    "key": "c",
+    "text": "Não, em circunstância alguma."
+   }
+  ],
+  "image": "data/theory/images/1b9d39ef066a24b6.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "58b3a1f858f9",
+  "text": "As crianças com menos de 12 anos de idade podem viajar no banco da frente dos automóveis?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que o banco na retaguarda esteja ocupado com a carga."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se os bancos da retaguarda forem longitudinais"
+   },
+   {
+    "key": "c",
+    "text": "Sim, se o automóvel não dispuser de cintos de segurança no banco da retaguarda."
+   }
+  ],
+  "image": "data/theory/images/1c83d3346843d180.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "a7e5161116fd",
+  "text": "Na condução com condições atmosféricas adversas, como é o caso, devo ter especial atenção ao comportamento inesperado dos peões.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/1ea63c8138d5a3cc.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "e3c76b88f3a5",
+  "text": "Nesta situação, devo dar especial atenção:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ao veículo, que já iniciou a marcha."
+   },
+   {
+    "key": "b",
+    "text": "Ao comportamento do peão."
+   },
+   {
+    "key": "c",
+    "text": "Ao veículo que circula atrás do meu veículo."
+   }
+  ],
+  "image": "data/theory/images/1ea63c8138d5a3cc.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "c0acf7b985c5",
+  "text": "A via pública é um espaço destinado ao trânsito de peões?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, na via pública só podem transitar veículos."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas só de dia."
+   },
+   {
+    "key": "c",
+    "text": "Sim, de peões, veículos e animais."
+   }
+  ],
+  "image": "data/theory/images/1f4863f2d798baf9.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "3ca461dce7f2",
+  "text": "Circulo numa via com:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Um sentido de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Dois sentidos de trânsito."
+   }
+  ],
+  "image": "data/theory/images/22b9f30312bb26fe.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "04aa0b370796",
+  "text": "Cada via de trânsito é destinada à circulação:",
+  "options": [
+   {
+    "key": "a",
+    "text": "De uma fila de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "De várias filas de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "De duas filas de trânsito, se a faixa de rodagem admitir dois sentidos."
+   }
+  ],
+  "image": "data/theory/images/2b644798911bcefa.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "8262fd645d01",
+  "text": "Porque a ambulância não assinala a marcha de urgência posso avançar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Em primeiro lugar."
+   },
+   {
+    "key": "b",
+    "text": "Em último lugar."
+   },
+   {
+    "key": "c",
+    "text": "Antes da ambulância e depois do velocípede."
+   }
+  ],
+  "image": "data/theory/images/316dd6bfe5dc625f.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "267448f68eba",
+  "text": "A que distância posso encontrar repetida esta demarcação miriamétrica da via?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Em cada 100 metros percorridos."
+   },
+   {
+    "key": "b",
+    "text": "Em cada quilómetro percorrido."
+   },
+   {
+    "key": "c",
+    "text": "Em cada 10 quilómetros percorridos."
+   }
+  ],
+  "image": "data/theory/images/35b0f680b96b6177.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "0c874c3e1e78",
+  "text": "Qual o principal efeito do sono na condução automóvel?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumenta a capacidade de análise das situações."
+   },
+   {
+    "key": "b",
+    "text": "Diminui o tempo de reacção."
+   },
+   {
+    "key": "c",
+    "text": "Aumenta a capacidade receptiva dos órgãos dos sentidos."
+   },
+   {
+    "key": "d",
+    "text": "Diminui a capacidade de reacção, a exactidão e rapidez dos movimentos."
+   }
+  ],
+  "image": "data/theory/images/35d0fea8a9246f1f.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "83987f85f270",
+  "text": "Nesta situação, o velocípede e o automóvel preto devem ceder passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/374d3978a9482bbc.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "66f30b38d8e3",
+  "text": "Uma das características das crianças, enquanto peões, é a sua imprevisibilidade.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/39704bcc508b3150.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "9311bb89e468",
+  "text": "No local em que me encontro em que a visibilidade é reduzida, posso realizar a manobra de inversão do sentido de marcha?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque a via tem dois sentidos e largura suficiente."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque a visibilidade é insuficiente."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque nas curvas a manobra é sempre proibida."
+   }
+  ],
+  "image": "data/theory/images/3ac28f10cb7cba77.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "a458b41a1aa3",
+  "text": "As 'bandas sonoras' servem apenas para assinalar a presença de uma escola ou local frequentado por crianças.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/3e23ab75587465af.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "b8ea1b33fdde",
+  "text": "Os velocípedes podem circular nos passeios?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não. Os velocípedes nunca podem circular nos passeios."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se forem conduzidos por crianças até aos 10 anos, desde que não ponham em perigo ou perturbem os peões."
+   }
+  ],
+  "image": "data/theory/images/3ea75fd20379c48e.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "26e0030db2f3",
+  "text": "Nos passeios ou pistas destinadas a peões, por regra, estes devem transitar pelo seu lado:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Direito."
+   },
+   {
+    "key": "b",
+    "text": "Esquerdo."
+   },
+   {
+    "key": "c",
+    "text": "É indiferente."
+   }
+  ],
+  "image": "data/theory/images/4157005503cdfb26.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "b39d7913798b",
+  "text": "O Código da Estrada sanciona os peões que não ocupem a posição correcta na via pública?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não, o Código da Estrada apenas se aplica aos condutores."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/4157005503cdfb26.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "95e6f9718ffc",
+  "text": "Os peões e os condutores de velocípedes são considerados utilizadores vulneráveis da via pública?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/44462cc06dfc8d19.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "ddb41f25ac43",
+  "text": "Nas zonas de coexistência, os utilizadores vulneráveis devem abster-se de impedir ou embaraçar desnecessariamente o trânsito?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, pelo que podem incorrer em infração."
+   },
+   {
+    "key": "b",
+    "text": "Sim, embora não incorram em infração."
+   },
+   {
+    "key": "c",
+    "text": "Não, apenas os condutores não devem comprometer a segurança ou a comodidade dos demais utentes da via."
+   }
+  ],
+  "image": "data/theory/images/44462cc06dfc8d19.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "36ed05bbe50f",
+  "text": "Este veículo reúne todas as condições de segurança para iniciar a marcha?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que os passageiros da frente coloquem o cinto de segurança."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque a criança vai no banco de trás."
+   }
+  ],
+  "image": "data/theory/images/4973a87df5f4acc1.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "24bdc5b2c635",
+  "text": "Relativamente a um velocípede que transite na mesma faixa de rodagem, devo manter uma distância lateral de, pelo menos, 1,5 metros.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/4baab5a6046bcc23.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "867790bafd2b",
+  "text": "Devo manter entre o meu veículo e um velocípede que transite na mesma faixa de rodagem, uma determinada distância lateral?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, de pelo menos 1,5 metros."
+   },
+   {
+    "key": "b",
+    "text": "Sim, de pelo menos 2 metros."
+   },
+   {
+    "key": "c",
+    "text": "Não, devo apenas manter uma certa distância de segurança."
+   }
+  ],
+  "image": "data/theory/images/4baab5a6046bcc23.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "f6e3fe61b44b",
+  "text": "Evitar situações de trânsito arriscadas e prever o comportamento dos outros utentes da via, são regras que devem fazer parte:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Da conduta, exclusiva, dos condutores de veículos automóveis em relação aos veículos de duas rodas e peões."
+   },
+   {
+    "key": "b",
+    "text": "Da atitude defensiva que deve estar sempre presente na condução."
+   }
+  ],
+  "image": "data/theory/images/4ea5de982fa8d0c0.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "d669bc2c39c6",
+  "text": "Nesta situação, devo estar especialmente atento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "À presença do peão na faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Ao tipo de pavimento em que circulo."
+   },
+   {
+    "key": "c",
+    "text": "À existência de veículos imobilizados na faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/52b9ece0d1219caf.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "7e4543c3176d",
+  "text": "O consumo excessivo de óleo de um motor em funcionamento, pode ter como causa:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A utilização de óleo muito viscoso;"
+   },
+   {
+    "key": "b",
+    "text": "Segmentos partidos;"
+   },
+   {
+    "key": "c",
+    "text": "Filtro do óleo entupido."
+   }
+  ],
+  "image": "data/theory/images/53c08b5830fa35ab.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "vehicle_mechanics",
+   "eco_driving"
+  ]
+ },
+ {
+  "id": "f915b08e536d",
+  "text": "As crianças são peões que, pelas suas características, requerem uma atenção especial.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado"
+   }
+  ],
+  "image": "data/theory/images/5e758d2f8643d9ad.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "5561ac1581e6",
+  "text": "Os condutores devem ter especial atenção às crianças enquanto peões devido:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A sua estatura e o facto de não serem ainda condutores."
+   },
+   {
+    "key": "b",
+    "text": "A sua estatura e comportamento imprevisíveis."
+   }
+  ],
+  "image": "data/theory/images/5e758d2f8643d9ad.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "ce80768a3e4f",
+  "text": "O peão circula correctamente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque deveria circular em sentido contrário."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque está a caminhar no passeio."
+   },
+   {
+    "key": "c",
+    "text": "Não, nesta situação deveria circular na faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/60de007d89101e45.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "01d0413feeb1",
+  "text": "Nesta situação, quem deve avançar em primeiro lugar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O condutor do velocípede."
+   },
+   {
+    "key": "b",
+    "text": "Aquele que chegou primeiro à intersecção."
+   },
+   {
+    "key": "c",
+    "text": "Eu."
+   }
+  ],
+  "image": "data/theory/images/611f5d0dfa0e859e.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "0f55ec989062",
+  "text": "O peão idoso requer da parte do condutor uma atenção especial?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mesmo que não esteja no local indicado para a travessia da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que se encontre nos locais assinalados, para a travessia da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque é um peão igual a todos os outros."
+   }
+  ],
+  "image": "data/theory/images/62e4ce84660f8926.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "a4a6e15325af",
+  "text": "Nesta situação devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Contornar os peões, protestando pelo facto de se encontrarem na faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Estar especialmente atento ao comportamento dos peões."
+   },
+   {
+    "key": "c",
+    "text": "Imobilizar o veículo e lembrar aos peões que enquanto condutor, tenho o direito de avançar."
+   }
+  ],
+  "image": "data/theory/images/675ce976466d0f5e.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "8b99f57db74c",
+  "text": "Na condução com chuva, a possibilidade de comportamentos desatentos dos peões é, sempre, um aspecto a considerar.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/6c0bf061e3c7f0a0.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "592e241b1f10",
+  "text": "Sob pena de comprometer o funcionamento do catalisador, o consumo de óleo do motor dum veículo equipado com este sistema, não deve ser superior a:",
+  "options": [
+   {
+    "key": "a",
+    "text": "2 litros por cada 1000 Km percorridos;"
+   },
+   {
+    "key": "b",
+    "text": "1,5 litros por cada 1000 Km percorridos;"
+   },
+   {
+    "key": "c",
+    "text": "1 litro por cada 1000 Km percorridos."
+   }
+  ],
+  "image": "data/theory/images/6ec024c82326b0a3.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "vehicle_mechanics",
+   "eco_driving"
+  ]
+ }
+]

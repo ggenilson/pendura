@@ -1,0 +1,66 @@
+# Código: daily lesson with instant correction, a mock exam corrected at the end, achievements.
+appId: pt.pendura.app
+---
+- launchApp
+- extendedWaitUntil:
+    visible: { id: "tab-theory" }
+    timeout: 15000
+- tapOn: { id: "tab-theory" }
+- extendedWaitUntil:
+    visible: { id: "theory-daily" }
+    timeout: 10000
+- takeScreenshot: 60-theory
+# Daily lesson: answer every question with option A and read the correction.
+- tapOn: { id: "theory-start-daily" }
+- extendedWaitUntil:
+    visible: { id: "quiz-question" }
+    timeout: 10000
+- takeScreenshot: 61-quiz
+- tapOn: { id: "quiz-option-a" }
+- takeScreenshot: 62-quiz-feedback
+- tapOn: { id: "quiz-next" }
+- repeat:
+    times: 9
+    commands:
+      - tapOn: { id: "quiz-option-a" }
+      - tapOn: { id: "quiz-next" }
+- extendedWaitUntil:
+    visible: { id: "theory-result" }
+    timeout: 10000
+- waitForAnimationToEnd
+- takeScreenshot: 63-result
+- tapOn: { id: "theory-result-close" }
+- extendedWaitUntil:
+    visible: { id: "theory-daily" }
+    timeout: 10000
+- scrollUntilVisible:
+    element: { id: "theory-exam" }
+    direction: DOWN
+- takeScreenshot: 64-theory-progress
+# Mock exam: 30 questions, corrected only at the end.
+- tapOn: { id: "theory-exam" }
+- extendedWaitUntil:
+    visible: { id: "quiz-question" }
+    timeout: 10000
+- assertVisible: "1/30"
+- takeScreenshot: 64b-exam-counter
+- tapOn: { id: "quiz-option-b" }
+- tapOn: { id: "quiz-next" }
+- assertVisible: "2/30"
+- repeat:
+    while:
+      notVisible: { id: "theory-result" }
+    commands:
+      - tapOn: { id: "quiz-option-b" }
+      - tapOn: { id: "quiz-next" }
+- extendedWaitUntil:
+    visible: { id: "theory-result" }
+    timeout: 10000
+- assertVisible: { id: "theory-result-title" }
+- waitForAnimationToEnd
+- takeScreenshot: 65-exam-result
+- tapOn: { id: "theory-result-close" }
+- scrollUntilVisible:
+    element: "Conquistas.*"
+    direction: DOWN
+- takeScreenshot: 66-theory-achievements

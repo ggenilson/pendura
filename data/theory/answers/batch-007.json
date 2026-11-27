@@ -1,0 +1,602 @@
+{
+ "1176d32f4688": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O sinal indica o início de uma autoestrada, onde é proibido inverter o sentido de marcha.",
+  "legal_reference": "CE art. 72.º"
+ },
+ "ea3245e4f450": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Em certos casos (fugas de óleo, corrosão ou fixações partidas) o dano no amortecedor é visível por simples observação.",
+  "legal_reference": null
+ },
+ "3c98009d3813": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Um veículo em bom estado de funcionamento é condição essencial para uma condução segura.",
+  "legal_reference": null
+ },
+ "dbd389e75834": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O estado e funcionamento do veículo influenciam diretamente o desempenho da tarefa de condução.",
+  "legal_reference": null
+ },
+ "d1c9906014a5": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A água acumulada no pavimento pode fazer os pneus perder o contacto com a estrada (hidroplanagem).",
+  "legal_reference": null
+ },
+ "492e6d6a1ddb": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Os carris são escorregadios e podem prender a roda do motociclo; deve evitar-se circular sobre eles.",
+  "legal_reference": null
+ },
+ "fb975805307f": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "A via tem boa visibilidade e linha descontínua; a inversão é permitida desde que não cause perigo ou embaraço.",
+  "legal_reference": "CE art. 35.º e 45.º"
+ },
+ "d110ed91cb7a": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A marcha atrás só é permitida como manobra auxiliar ou de recurso, lentamente e no menor trajeto possível.",
+  "legal_reference": "CE art. 46.º"
+ },
+ "3d63b2d49796": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A passageira entra pelo lado da faixa de rodagem, expondo-se ao trânsito; deve entrar pelo lado do passeio.",
+  "legal_reference": null
+ },
+ "7446e41cfa4e": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Por segurança, os passageiros devem entrar pelo lado do passeio; só o condutor entra pelo lado esquerdo.",
+  "legal_reference": null
+ },
+ "053713123468": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A manga de vento estende-se para a direita, o que indica que o vento sopra da esquerda para a direita.",
+  "legal_reference": null
+ },
+ "527fd1e0c62f": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Ansiedade, raiva ou tristeza afetam a atenção e a tomada de decisão, prejudicando a condução.",
+  "legal_reference": null
+ },
+ "7db145815589": {
+  "answer": "a",
+  "confidence": 0.35,
+  "explanation": "[verificar] Pelo critério antigo das inspeções, a acumulação de várias deficiências de tipo 1 podia levar a reprovação; número a confirmar.",
+  "legal_reference": null
+ },
+ "4f07268806e8": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O sinal C7 proíbe o trânsito a veículos com comprimento superior ao indicado (10 m).",
+  "legal_reference": "RST, sinal C7"
+ },
+ "7a8c3936c6b5": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Transportes especiais são os que, pela natureza ou dimensões da carga, exigem condições técnicas ou medidas de segurança especiais.",
+  "legal_reference": null
+ },
+ "ded0dd9497c9": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sinal de obrigação com seta para baixo à direita obriga a contornar a placa pela direita.",
+  "legal_reference": "RST, sinais D"
+ },
+ "5ecf1e6e087c": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "O painel 'Trave com motor' é informativo (modelo 14): aconselha uma atuação face à descida, não impõe uma obrigação.",
+  "legal_reference": "RST, painéis adicionais modelo 14"
+ },
+ "e50935c80596": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Trata-se de uma via sem saída (sinal H4) dentro da localidade; a inversão de marcha não é proibida e é necessária para sair.",
+  "legal_reference": "RST, sinal H4; CE art. 45.º"
+ },
+ "9e26f20bc9ed": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A marcha atrás deve efetuar-se lentamente e no menor trajeto possível.",
+  "legal_reference": "CE art. 46.º"
+ },
+ "9c25ac5bc1c9": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A marcha atrás deve efetuar-se lentamente e no menor trajeto possível; não há distâncias fixas.",
+  "legal_reference": "CE art. 46.º"
+ },
+ "7cf686eec84c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Em marcha atrás só se deve percorrer o trajeto mínimo indispensável.",
+  "legal_reference": "CE art. 46.º"
+ },
+ "5feddb38ed28": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O tempo de reação depende sobretudo do condutor; o álcool aumenta-o e, com ele, a distância de reação.",
+  "legal_reference": null
+ },
+ "2670ef31f5c0": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O álcool reduz a capacidade de reação, a atenção e a avaliação das distâncias.",
+  "legal_reference": null
+ },
+ "644f30ac768d": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "As guias (M19) servem para delimitar mais visivelmente a faixa de rodagem.",
+  "legal_reference": "RST, marca M19"
+ },
+ "2a98aed4b2d8": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Poste laranja com SOS e telefone: é um telefone de emergência.",
+  "legal_reference": "RST, sinal H15"
+ },
+ "424379daac98": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Os postos SOS destinam-se apenas a chamadas de emergência.",
+  "legal_reference": null
+ },
+ "e1eb08c1bd65": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "As chamadas nos telefones de emergência são gratuitas.",
+  "legal_reference": null
+ },
+ "e63874f5702b": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Uma viagem longa deve começar descansado e após uma refeição ligeira, para evitar sonolência.",
+  "legal_reference": null
+ },
+ "24c5751f418d": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A TAS depende de vários fatores individuais (metabolismo, alimentação, cansaço), por isso pode variar.",
+  "legal_reference": null
+ },
+ "50c0fb4d43d5": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Com ambas as filas preenchidas, mudar de via não traz vantagem e aumenta o risco; deve manter-se a via.",
+  "legal_reference": null
+ },
+ "a425e0758c1a": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "A saída para V. Franca é à direita; na autoestrada deve circular-se pela via mais à direita.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "2bc583212cab": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Neve e piso escorregadio exigem velocidade reduzida e especial cuidado.",
+  "legal_reference": null
+ },
+ "f0684079cbeb": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Trata-se de uma via de sentido único; inverter o sentido de marcha obrigaria a circular em sentido contrário ao estabelecido.",
+  "legal_reference": "RST, sinais H"
+ },
+ "e66ee5d37346": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O mapa deve ser consultado antes da viagem, marcando o percurso, e nunca pelo condutor em andamento.",
+  "legal_reference": null
+ },
+ "4b686d22375e": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As luzes de presença (mínimos) servem apenas para assinalar a presença do veículo.",
+  "legal_reference": null
+ },
+ "0516b7b6cd65": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O título de condução é apreendido preventivamente quando tiver expirado o seu prazo de validade.",
+  "legal_reference": "CE art. 159.º"
+ },
+ "dfff6c855edc": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Para motociclistas, a cinta lombar é um equipamento de proteção de uso livre, não dependendo de recomendação médica.",
+  "legal_reference": null
+ },
+ "ae4b920ca157": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "Sem sinalização, cede-se à direita; o meu veículo e o cinzento podem avançar e o da minha esquerda passa no fim.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "b25ca18a8476": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Vestuário retrorrefletor torna o motociclista mais visível à noite.",
+  "legal_reference": null
+ },
+ "e70a10284200": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A linha amarela contínua junto ao passeio (M12a) proíbe parar, mesmo só para a entrada de passageiros.",
+  "legal_reference": "RST, marca M12a; CE art. 48.º"
+ },
+ "f6997ca58448": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Na linha mista, a linha mais próxima é descontínua, por isso pode ser pisada ou transposta para efetuar manobras.",
+  "legal_reference": "RST, marca M3"
+ },
+ "8bccd318a213": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O título de condução é apreendido preventivamente quando tiver expirado o seu prazo de validade.",
+  "legal_reference": "CE art. 159.º"
+ },
+ "80181a3454d6": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Uma bola na via e crianças junto à estrada indicam perigo: deve circular-se com especial precaução.",
+  "legal_reference": null
+ },
+ "bc6bf64c8da5": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Na estrutura monobloco, o habitáculo é a zona indeformável que protege os ocupantes.",
+  "legal_reference": null
+ },
+ "a845fbf7e761": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Durante a marcha só é permitido usar sistemas de alta voz que não impliquem manuseamento continuado.",
+  "legal_reference": "CE art. 84.º"
+ },
+ "54ff6fb7f52d": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Na disposição da carga não pode ser excedida a altura de 4 m a contar do solo.",
+  "legal_reference": "CE art. 56.º"
+ },
+ "e46d8f461f8b": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A carga deve ser disposta de forma a assegurar o equilíbrio do veículo, parado ou em marcha.",
+  "legal_reference": "CE art. 56.º"
+ },
+ "33f5c642f85e": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Na condução urbana há grande variedade de utentes (peões, ciclistas, transportes públicos) no mesmo espaço.",
+  "legal_reference": null
+ },
+ "f386c52f0d00": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Ligeiros são os automóveis com peso bruto até 3500 kg e lotação até nove lugares, incluindo o condutor.",
+  "legal_reference": "CE art. 106.º"
+ },
+ "550cea043bbf": {
+  "answer": "d",
+  "confidence": 0.9,
+  "explanation": "Com mais de nove lugares o automóvel é pesado de passageiros e exige a categoria D.",
+  "legal_reference": "CE art. 106.º; RHLC"
+ },
+ "0dce21161cbc": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Todos os utentes devem evitar comportamentos que possam causar perigo ou embaraço ao trânsito.",
+  "legal_reference": "CE art. 3.º"
+ },
+ "1e603c35e32b": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "O álcool perturba a avaliação das distâncias, levando a julgar os obstáculos mais longe do que estão.",
+  "legal_reference": null
+ },
+ "f015e437a880": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Assinalar marcha de urgência sem motivo é uma infração, qualquer que seja o veículo.",
+  "legal_reference": null
+ },
+ "c2bf2064cfee": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Há locais onde a inversão é proibida mas a marcha atrás, como manobra de recurso, é possível.",
+  "legal_reference": "CE art. 46.º e 47.º"
+ },
+ "72ac3e357b90": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "As infrações classificam-se em contraordenações (leves, graves e muito graves) e crimes.",
+  "legal_reference": "CE art. 136.º"
+ },
+ "32260601b7fc": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "A cruz com a indicação 350 m mostra que a via em que se circula termina a 350 m do pórtico.",
+  "legal_reference": null
+ },
+ "a94e57a041c8": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Consultar um mapa com o veículo em movimento distrai o condutor e compromete a segurança.",
+  "legal_reference": null
+ },
+ "92a55517330a": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A escala relaciona o comprimento no mapa com a distância real em quilómetros.",
+  "legal_reference": null
+ },
+ "84513ed7c09e": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O sinal anuncia um entroncamento numa zona de lomba com visibilidade reduzida, onde é proibido inverter a marcha.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "28343dcefbc5": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Num circuito pressurizado, abrir a tampa a quente pode provocar queimaduras; verifica-se o nível no vaso de expansão.",
+  "legal_reference": null
+ },
+ "bd0e16932763": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Os pesados de mercadorias usam quadro de longarinas e travessas, mais resistente a cargas elevadas.",
+  "legal_reference": null
+ },
+ "e9e300e46a25": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "As setas de desvio indicam que a via da esquerda vai terminar; deve transitar-se na via da direita.",
+  "legal_reference": "RST, marca M16"
+ },
+ "0f2613d04984": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "As raias oblíquas delimitadas por linha contínua proíbem a entrada na área; quem entra comete contraordenação.",
+  "legal_reference": "RST, marca M17"
+ },
+ "851d477731f0": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "A linha mais próxima da linha mista é contínua, pelo que não pode ser transposta para inverter a marcha.",
+  "legal_reference": "RST, marca M3"
+ },
+ "8033fdd082a7": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Uma boa manutenção do veículo contribui muito para a segurança rodoviária.",
+  "legal_reference": null
+ },
+ "858c9f92fd34": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "É proibido transportar carga de forma que cause perigo ou embaraço aos utentes ou danifique o pavimento.",
+  "legal_reference": "CE art. 56.º"
+ },
+ "7e05e7bced7c": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Só os veículos a motor e os seus reboques estão sujeitos a matrícula.",
+  "legal_reference": "CE art. 117.º"
+ },
+ "4142ad355c87": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A via da direita é reservada a transportes públicos (BUS); não se deve passar para ela.",
+  "legal_reference": null
+ },
+ "c9888fb1b82d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A primeira carta de condução fica em regime probatório durante os três primeiros anos.",
+  "legal_reference": "CE art. 122.º"
+ },
+ "cc8f3f0df7bb": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Durante o regime probatório, crimes, contraordenações muito graves ou duas graves têm consequências mais pesadas.",
+  "legal_reference": "CE art. 122.º"
+ },
+ "f5dad307c0c8": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A marcha atrás é proibida em curvas; a infração é grave e sancionada com inibição de conduzir.",
+  "legal_reference": "CE art. 47.º e 145.º"
+ },
+ "93743944c50a": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O veículo deve ser apreendido quando não tenha seguro de responsabilidade civil.",
+  "legal_reference": "CE art. 162.º"
+ },
+ "2b3d110b6f01": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O título que habilita a conduzir automóveis é a carta de condução.",
+  "legal_reference": "CE art. 123.º"
+ },
+ "da7a5832ae09": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Os triciclos de cilindrada superior a 50 cm3 são conduzidos com carta de condução da categoria adequada.",
+  "legal_reference": "RHLC"
+ },
+ "546daa6ab9fe": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "A categoria B habilita a conduzir máquinas industriais ligeiras e veículos agrícolas da categoria I, que incluem tratocarros.",
+  "legal_reference": "RHLC art. 3.º"
+ },
+ "e8b118dd9419": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Nos túneis é proibido inverter a marcha; a infração é grave, com coima e inibição de conduzir.",
+  "legal_reference": "CE art. 45.º, 145.º e 147.º"
+ },
+ "88646220135d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A inibição por contraordenação grave tem duração mínima de um mês e máxima de um ano.",
+  "legal_reference": "CE art. 147.º"
+ },
+ "5d2025f60445": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A inibição por contraordenação muito grave tem duração mínima de dois meses e máxima de dois anos.",
+  "legal_reference": "CE art. 147.º"
+ },
+ "89f704ecd80e": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Para a inspeção apresenta-se o documento do veículo, o registo de propriedade e a ficha da última inspeção, se existir.",
+  "legal_reference": null
+ },
+ "1237d5c9b664": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Sem o documento de identificação do veículo não é possível identificá-lo, pelo que a inspeção é recusada.",
+  "legal_reference": null
+ },
+ "de58706affc5": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Para contraordenações graves a inibição de conduzir vai de 1 mês a 1 ano.",
+  "legal_reference": "CE art. 147.º"
+ },
+ "8847e9ce44ec": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Se o infrator não tiver título de condução, a inibição é substituída por apreensão do veículo.",
+  "legal_reference": "CE art. 147.º"
+ },
+ "f407451ba3b0": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "É proibido inverter a marcha em curvas de visibilidade reduzida; é contraordenação grave, com inibição de conduzir.",
+  "legal_reference": "CE art. 45.º e 145.º"
+ },
+ "cc4308322e82": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A quem foi cassado o título não é concedido novo título antes de decorridos dois anos.",
+  "legal_reference": "CE art. 148.º"
+ },
+ "4c930c2d2ac3": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A marcha atrás deve ser feita lentamente e no menor trajeto possível.",
+  "legal_reference": "CE art. 46.º"
+ },
+ "716b58a480f3": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A curva com linha contínua não oferece visibilidade suficiente; é proibido inverter a marcha.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "6be161ad6553": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "[verificar] Pela regra clássica, apresenta-se o documento em falta no prazo de 8 dias e paga-se coima; a lei atual fala em 5 dias.",
+  "legal_reference": "CE art. 85.º"
+ },
+ "e0a14c1b1c65": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O documento de identificação fiscal só é exigido se o número não constar do documento de identificação e o condutor residir em Portugal.",
+  "legal_reference": "CE art. 85.º"
+ },
+ "76bd6ea514fd": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A atenuação especial exige que não tenha havido contraordenação grave ou muito grave nos últimos cinco anos.",
+  "legal_reference": "CE art. 140.º"
+ },
+ "4335f426422d": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As contraordenações graves e muito graves são sancionadas com coima e com inibição de conduzir.",
+  "legal_reference": "CE art. 138.º e 147.º"
+ },
+ "5e7a6e2cc512": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O desrespeito das regras de inversão de marcha e marcha atrás é contraordenação grave, sancionada com inibição de conduzir.",
+  "legal_reference": "CE art. 145.º e 147.º"
+ },
+ "01382efcea2e": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O pagamento voluntário pelo mínimo faz-se no prazo de 15 dias úteis a contar da notificação.",
+  "legal_reference": "CE art. 172.º"
+ },
+ "1a1e171ae599": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A inibição por contraordenação muito grave tem duração mínima de dois meses.",
+  "legal_reference": "CE art. 147.º"
+ },
+ "e0f07c007d6a": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Também as contraordenações graves são sancionadas com inibição de conduzir (1 mês a 1 ano).",
+  "legal_reference": "CE art. 147.º"
+ },
+ "981e63efe221": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Antes de mais, deve imobilizar-se o veículo num local seguro, fora da faixa de rodagem se possível.",
+  "legal_reference": null
+ },
+ "37a5c8d2938a": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A obrigação de fazer o seguro cabe ao proprietário do veículo.",
+  "legal_reference": null
+ },
+ "d1bcd45b780f": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Nas pontes é proibido fazer marcha atrás; é contraordenação grave, com coima e inibição de conduzir.",
+  "legal_reference": "CE art. 47.º e 145.º"
+ },
+ "a621735864bb": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Com mais de nove lugares o automóvel é pesado e não pode ser conduzido com carta de ligeiros.",
+  "legal_reference": "CE art. 106.º"
+ },
+ "59b2c4790f06": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A categoria B habilita a conduzir máquinas industriais ligeiras.",
+  "legal_reference": "RHLC art. 3.º"
+ },
+ "14c74d60623c": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "As indicações por voz permitem manter os olhos na estrada, sendo mais seguras do que olhar para mapas.",
+  "legal_reference": null
+ }
+}

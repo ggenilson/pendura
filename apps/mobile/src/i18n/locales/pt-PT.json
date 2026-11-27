@@ -1,0 +1,657 @@
+{
+  "common": {
+    "continue": "Continuar",
+    "back": "Voltar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "done": "Concluído",
+    "close": "Fechar",
+    "retry": "Tentar de novo",
+    "skip": "Saltar",
+    "notSure": "Ainda não sei",
+    "edit": "Editar",
+    "yes": "Sim",
+    "no": "Não",
+    "soon": "Em breve",
+    "km": "km",
+    "kmh": "km/h",
+    "min": "min",
+    "h": "h",
+    "loadErrorTitle": "Não foi possível carregar",
+    "loadErrorBody": "Tenta outra vez dentro de momentos.",
+    "estimate": "Isto é uma estimativa, não uma garantia.",
+    "placeholderData": "Dados de exemplo, por validar",
+    "draft": "Rascunho",
+    "disclaimer": "O Pendura não substitui a escola de condução nem o tutor.",
+    "openSettings": "Abrir Definições"
+  },
+  "tabs": {
+    "home": "Início",
+    "plan": "Plano",
+    "map": "Mapa",
+    "exam": "Exame",
+    "profile": "Perfil",
+    "theory": "Código"
+  },
+  "welcome": {
+    "eyebrow": "Condução com tutor",
+    "title": "O instrutor no bolso de quem vai ao lado.",
+    "body": "Um plano por etapas, os pontos difíceis da zona do exame e simulados com método.",
+    "start": "Começar",
+    "haveAccount": "Já tenho conta"
+  },
+  "signIn": {
+    "title": "Entrar",
+    "body": "Enviamos-te um link para entrares sem palavra-passe.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "o-teu@email.pt",
+    "send": "Enviar link",
+    "apple": "Continuar com Apple",
+    "google": "Continuar com Google",
+    "or": "ou",
+    "sentTitle": "Verifica o teu email",
+    "sentBody": "Enviámos um link para {{email}}. Abre-o neste telemóvel.",
+    "localOnlyTitle": "Conta em breve",
+    "localOnlyBody": "Para já, os teus dados ficam guardados só neste telemóvel. Quando a conta estiver disponível, sincronizamos tudo.",
+    "continueLocal": "Continuar sem conta"
+  },
+  "onboarding": {
+    "step": "Passo {{current}} de {{total}}",
+    "name": {
+      "title": "Como te chamas?",
+      "body": "É assim que te vamos tratar.",
+      "placeholder": "O teu nome",
+      "adult": "Confirmo que tenho 18 anos ou mais"
+    },
+    "tutor": {
+      "title": "Já tens tutor?",
+      "body": "O tutor é quem vai ao teu lado durante a prática.",
+      "yes": "Sim",
+      "yesBody": "Um familiar ou amigo vai praticar comigo.",
+      "no": "Ainda não",
+      "noBody": "Quero saber quem pode ser tutor.",
+      "namePlaceholder": "Nome do tutor (opcional)",
+      "requirementsTitle": "Quem pode ser tutor",
+      "requirements": [
+        "Carta de categoria B há pelo menos 10 anos.",
+        "Sem infrações graves ou muito graves nem crimes rodoviários nos últimos 5 anos.",
+        "Não pode ser instrutor nem examinador.",
+        "Não pode ser pago.",
+        "No máximo 5 alunos em cada 10 anos."
+      ],
+      "schoolNotice": "A tua escola de condução comunica o tutor ao IMT antes de começarem."
+    },
+    "imt": {
+      "title": "Quando é que a escola comunicou o tutor ao IMT?",
+      "body": "Podes pedir o exame prático 90 dias depois desta data.",
+      "pick": "Escolher data",
+      "result": "Podes pedir o exame a partir de {{date}}.",
+      "resultNow": "Já podes pedir o exame."
+    },
+    "school": {
+      "title": "Qual é a tua escola de condução?",
+      "body": "A inscrição na escola mantém-se durante a prática com tutor.",
+      "placeholder": "Nome da escola"
+    },
+    "center": {
+      "title": "Onde vais fazer o exame?",
+      "body": "Para já cobrimos o distrito do Porto."
+    },
+    "gearbox": {
+      "title": "O carro é manual ou automático?",
+      "manual": "Manual",
+      "manualBody": "Com embraiagem e mudanças.",
+      "automatic": "Automático",
+      "automaticBody": "Sem pedal de embraiagem."
+    },
+    "confidence": {
+      "title": "Como te sentes ao volante?",
+      "body": "Assim sabemos por onde começar.",
+      "never": "Nunca conduzi",
+      "neverBody": "Começamos do início, num sítio calmo.",
+      "little": "Já conduzi um pouco",
+      "littleBody": "Saltamos o mais básico.",
+      "confident": "Sinto-me à vontade",
+      "confidentBody": "Vamos direto às ruas calmas."
+    }
+  },
+  "safety": {
+    "eyebrow": "Segurança",
+    "title": "Antes de arrancar",
+    "body": "Com o carro em andamento, o Pendura esconde quase tudo. Só fica o essencial.",
+    "items": [
+      "Não uso o telemóvel enquanto conduzo.",
+      "O tutor só usa a app com o carro parado ou o telemóvel num suporte.",
+      "Sem autoestradas, sem passageiros, e evitamos as horas de ponta."
+    ],
+    "check": "Compreendo e comprometo-me a cumprir",
+    "cta": "Vamos começar"
+  },
+  "invite": {
+    "title": "Convida o teu tutor",
+    "body": "Partilha o código. O tutor fica ligado a ti e vê o mesmo plano.",
+    "codeLabel": "Código de convite",
+    "share": "Partilhar convite",
+    "copy": "Copiar código",
+    "copied": "Código copiado",
+    "shareMessage": "Vou praticar condução com o Pendura e quero que sejas o meu tutor. Código: {{code}}",
+    "later": "Fazer isto mais tarde",
+    "tutorWebSoon": "A versão para o tutor abrir no browser chega em breve."
+  },
+  "home": {
+    "morning": "Bom dia, {{name}}",
+    "afternoon": "Boa tarde, {{name}}",
+    "evening": "Boa noite, {{name}}",
+    "withTutor": "A praticar com {{tutor}}",
+    "noTutor": "Ainda sem tutor",
+    "stage": "Etapa",
+    "stageOf": "de {{total}}",
+    "sessions": "Sessões",
+    "km": "Quilómetros",
+    "hours": "Horas",
+    "examDays_one": "dia até poderes pedir o exame",
+    "examDays_other": "dias até poderes pedir o exame",
+    "examNow": "Já podes pedir o exame",
+    "examNowBody": "Fala com a tua escola para marcar.",
+    "examUnknown": "Quando podes fazer o exame?",
+    "examUnknownBody": "Indica a data em que a escola comunicou o tutor ao IMT.",
+    "setDate": "Indicar data",
+    "examOn": "A partir de {{date}}",
+    "readiness": "Prontidão",
+    "readinessBands": {
+      "not_yet": "Ainda não",
+      "almost": "Quase lá",
+      "ready": "Hora do teste de aferição"
+    },
+    "readinessSentences": {
+      "not_yet": "Continua a praticar. Cada sessão conta.",
+      "almost": "Falta pouco. Os simulados ajudam a afinar.",
+      "ready": "Bom trabalho. Fala com a escola sobre o teste de aferição."
+    },
+    "today": "Sessão de hoje",
+    "todayStage": "Etapa {{stage}} · {{title}}",
+    "todayDuration": "30 a 40 min",
+    "start": "Começar sessão",
+    "mistakes": "Erros mais frequentes",
+    "noMistakes": "Ainda sem erros registados. Os erros marcados nas sessões aparecem aqui.",
+    "recent": "Últimas sessões",
+    "seeAll": "Ver tudo"
+  },
+  "plan": {
+    "title": "Plano",
+    "subtitle": "8 etapas, do parque vazio ao exame.",
+    "current": "Atual",
+    "done": "Concluída",
+    "locked": "Bloqueada",
+    "sessionsDone": "{{done}} de {{total}} sessões",
+    "draftNotice": "Conteúdo em rascunho, a validar por um instrutor certificado.",
+    "premium": "Pendura Completo",
+    "free": "Grátis"
+  },
+  "stage": {
+    "eyebrow": "Etapa {{n}} de 8",
+    "goal": "Objetivo",
+    "watch": "O que o tutor deve observar",
+    "mistakes": "Erros comuns",
+    "exercises": "Exercícios",
+    "advance": "Avança quando",
+    "tutorTips": "Dicas para o tutor",
+    "recommended_one": "Recomendado: {{count}} sessão",
+    "recommended_other": "Recomendado: {{count}} sessões",
+    "practise": "Praticar esta etapa",
+    "complete": "Marcar como concluída",
+    "completeTitle": "O critério foi cumprido?",
+    "completeBody": "{{criterion}}. O teu tutor concorda?",
+    "completeConfirm": "Sim, concluir",
+    "completedOn": "Concluída a {{date}}",
+    "completedToast": "Etapa concluída",
+    "unlock": "Desbloquear etapa",
+    "unlockTitle": "Desbloquear antes do tempo?",
+    "unlockBody": "O teu tutor concorda que já podes avançar para esta etapa?",
+    "unlockConfirm": "Sim, desbloquear",
+    "premiumBody": "Esta etapa faz parte do Pendura Completo."
+  },
+  "session": {
+    "prepareTitle": "Preparar sessão",
+    "mockTitle": "Preparar simulado",
+    "stage": "Etapa",
+    "checklist": "Antes de arrancar",
+    "checklistItems": {
+      "phone": "Telemóvel no suporte",
+      "mirrors": "Espelhos ajustados",
+      "seatbelt": "Cintos apertados"
+    },
+    "start": "Arrancar",
+    "peak": "Hora de ponta. Se puderes, escolhe outra hora ou ruas mais calmas.",
+    "battery": "Bateria a {{level}}%. Liga o telemóvel ao carregador.",
+    "permissionTitle": "Localização",
+    "permissionBody": "Para registar o percurso, o Pendura precisa da localização durante a sessão, também com o ecrã bloqueado.",
+    "mockIntro": "Conduz 25 a 40 minutos como se fosse o exame. O tutor não ajuda: só marca os erros.",
+    "elapsed": "Tempo",
+    "distance": "Distância",
+    "speed": "Velocidade",
+    "logMistake": "Marcar erro",
+    "end": "Terminar",
+    "moving": "Em andamento",
+    "stopped": "Parado",
+    "lockedHint": "Em andamento só podes marcar erros e terminar.",
+    "gpsWaiting": "À procura de GPS",
+    "endTitle": "Terminar sessão?",
+    "endBody": "O percurso e os erros ficam guardados.",
+    "endConfirm": "Sim, terminar",
+    "discard": "Descartar sessão",
+    "discardTitle": "Descartar esta sessão?",
+    "discardBody": "Não vai ficar nada guardado.",
+    "errorsLogged_one": "{{count}} erro",
+    "errorsLogged_other": "{{count}} erros",
+    "logTitle": "Que erro foi?",
+    "minor": "Leve",
+    "serious": "Grave",
+    "passengerConfirm": "Sou o tutor e vou no lugar do passageiro",
+    "passengerHint": "Com o carro em andamento, só quem vai ao lado pode marcar erros.",
+    "logged": "Erro registado: {{category}}",
+    "undo": "Desfazer",
+    "summaryTitle": "Sessão concluída",
+    "summaryMockTitle": "Simulado concluído",
+    "duration": "Duração",
+    "avgSpeed": "Média",
+    "errors": "Erros",
+    "noPath": "Sem percurso GPS nesta sessão.",
+    "rateTitle": "Como correu?",
+    "rateBody": "Para o tutor responder em 10 segundos.",
+    "rate": {
+      "calm": "Calma",
+      "control": "Controlo do carro",
+      "attention": "Atenção à estrada"
+    },
+    "rateScale": "{{value}} de 5",
+    "notes": "Nota do tutor",
+    "notesPlaceholder": "O que correu bem? O que treinar a seguir?",
+    "saveReview": "Guardar avaliação",
+    "reviewSaved": "Avaliação guardada",
+    "backHome": "Voltar ao início",
+    "seeResult": "Ver resultado",
+    "minorCount_one": "{{count}} leve",
+    "minorCount_other": "{{count}} leves",
+    "seriousCount_one": "{{count}} grave",
+    "seriousCount_other": "{{count}} graves"
+  },
+  "exam": {
+    "title": "Exame",
+    "subtitle": "Simulados e o caminho até ao exame.",
+    "mockTitle": "Simulado",
+    "mockBody": "25 a 40 minutos como no exame. O tutor marca erros leves e graves por categoria.",
+    "start": "Começar simulado",
+    "last": "Último simulado",
+    "history": "Histórico",
+    "none": "Ainda sem simulados",
+    "noneBody": "Faz o primeiro quando chegares à etapa 8, ou antes, para veres onde estás.",
+    "assessmentTitle": "Teste de aferição",
+    "assessmentBody": "Recomendamos o teste de aferição na escola antes do exame. Quem vai ao exame sem ele e reprova tem de esperar 4 meses para voltar a tentar por esta via.",
+    "outcome": {
+      "likely_pass": "Provável aprovação",
+      "at_risk": "Em risco",
+      "likely_fail": "Provável reprovação"
+    },
+    "outcomeBody": {
+      "likely_pass": "Sem erros graves. Continua assim e repete para confirmar.",
+      "at_risk": "Sem erros graves, mas com muitos erros leves. Treina as categorias assinaladas.",
+      "likely_fail": "Houve pelo menos um erro grave. Acontece a todos: vamos treinar isto."
+    },
+    "score": "Pontuação",
+    "byCategory": "Por categoria",
+    "recommendations": "Para treinar a seguir",
+    "practiseCategory": "Treina: {{category}}",
+    "noErrors": "Sem erros registados neste simulado.",
+    "runHint": "Toca em Leve ou Grave quando o erro acontecer.",
+    "progress": "Evolução",
+    "resultTitle": "Resultado"
+  },
+  "categories": {
+    "mirrors": "Espelhos e ângulo morto",
+    "signalling": "Sinalização (piscas)",
+    "priority": "Prioridade e cedência de passagem",
+    "speed": "Velocidade",
+    "lanePosition": "Posição na via",
+    "manoeuvres": "Manobras",
+    "signsLights": "Sinais e semáforos",
+    "pedestrians": "Peões e passadeiras"
+  },
+  "map": {
+    "title": "Zona do exame",
+    "points": "Pontos difíceis",
+    "routes": "Percursos de treino",
+    "attribution": "© OpenStreetMap",
+    "tip": "Dica",
+    "relatedStage": "Etapa {{n}}",
+    "routeMeta": "{{km}} km · {{min}} min · {{points}} pontos",
+    "noCenter": "Escolhe o centro de exame",
+    "noCenterBody": "No teu perfil, indica onde vais fazer o exame para veres os pontos difíceis.",
+    "chooseCenter": "Escolher centro",
+    "types": {
+      "multi_lane_roundabout": "Rotunda com várias vias",
+      "mini_roundabout": "Mini-rotunda",
+      "uncontrolled_junction": "Cruzamento sem sinalização",
+      "uphill_stop": "STOP em subida",
+      "dangerous_crossing": "Passadeira perigosa",
+      "hidden_sign": "Sinal escondido",
+      "road_narrowing": "Estreitamento",
+      "school_zone": "Zona escolar"
+    },
+    "practiseRoute": "Treinar este percurso",
+    "noMotorways": "Os percursos nunca usam autoestradas."
+  },
+  "profile": {
+    "title": "Perfil",
+    "learner": "Aluno",
+    "name": "Nome",
+    "tutor": "Tutor",
+    "noTutor": "Sem tutor",
+    "inviteTutor": "Convidar tutor",
+    "school": "Escola de condução",
+    "examCenter": "Centro de exame",
+    "gearbox": "Caixa",
+    "imtDate": "Comunicação ao IMT",
+    "minExamDate": "Exame a partir de",
+    "notSet": "Por indicar",
+    "practice": "Prática",
+    "app": "App",
+    "theme": "Tema",
+    "themes": {
+      "dark": "Escuro",
+      "light": "Claro",
+      "system": "Automático"
+    },
+    "export": "Exportar registo em PDF",
+    "notifications": "Notificações",
+    "catalogue": "Catálogo de componentes",
+    "deleteAccount": "Apagar conta e dados",
+    "deleteTitle": "Apagar tudo?",
+    "deleteBody": "Sessões, erros, simulados e progresso são apagados deste telemóvel. Não dá para desfazer.",
+    "deleteConfirm": "Apagar",
+    "version": "Versão {{version}}",
+    "editName": "O teu nome",
+    "editTutor": "Nome do tutor",
+    "editSchool": "Escola de condução",
+    "language": "Idioma",
+    "languages": {
+      "system": "Automático",
+      "pt-PT": "Português",
+      "en": "English"
+    },
+    "account": "Conta",
+    "syncOn": "Sincronizado",
+    "signOut": "Terminar sessão",
+    "signIn": "Iniciar sessão",
+    "signInHint": "Guarda o progresso na cloud"
+  },
+  "tutor": {
+    "modeTitle": "Modo tutor",
+    "modeBody": "Letra grande, poucos botões. Para usar com o carro parado.",
+    "open": "Abrir modo tutor",
+    "exit": "Sair do modo tutor",
+    "todayFor": "Hoje com {{name}}",
+    "watch": "Repara nisto",
+    "startSession": "Começar sessão",
+    "startMock": "Começar simulado"
+  },
+  "catalogue": {
+    "title": "Catálogo",
+    "subtitle": "Os componentes do Pendura, no tema atual.",
+    "typography": "Tipografia",
+    "colors": "Cores",
+    "buttons": "Botões",
+    "chips": "Chips",
+    "cards": "Cartões",
+    "progress": "Progresso",
+    "states": "Estados",
+    "rows": "Linhas",
+    "options": "Opções"
+  },
+  "errors": {
+    "backendDisabled": "A conta ainda não está disponível. Os teus dados ficam guardados neste telemóvel.",
+    "invalidEmail": "Esse email não parece válido.",
+    "emailRateLimit": "Pediste vários links seguidos. Espera um minuto e tenta outra vez.",
+    "locationDenied": "Sem acesso à localização. Ativa-o nas Definições para registar o percurso.",
+    "backgroundLocationDenied": "Sem localização em segundo plano, o percurso para quando bloqueias o ecrã.",
+    "timeout": "A ligação está lenta. Tenta outra vez.",
+    "notFound": "Não encontrámos o que procuras.",
+    "unknown": "Algo correu mal. Tenta outra vez."
+  },
+  "format": {
+    "today": "Hoje",
+    "yesterday": "Ontem"
+  },
+  "location": {
+    "notificationTitle": "Sessão de prática a decorrer",
+    "notificationBody": "O Pendura está a registar o percurso."
+  },
+  "theory": {
+    "title": "Código",
+    "subtitle": "Prepara o exame teórico com as perguntas oficiais.",
+    "level": "Nível {{level}}",
+    "tiers": {
+      "pedestrian": "Peão",
+      "learner": "Aprendiz",
+      "copilot": "Copiloto",
+      "driver": "Condutor",
+      "roadMaster": "Mestre da estrada"
+    },
+    "xpToNext": "{{xp}} XP para o nível {{next}}",
+    "xp": "{{xp}} XP",
+    "streak_one": "{{count}} dia seguido",
+    "streak_other": "{{count}} dias seguidos",
+    "streakZero": "Começa hoje a tua sequência",
+    "dailyGoal": "Objetivo diário",
+    "goalProgress": "{{xp}} / {{goal}} XP",
+    "goalDone": "Objetivo cumprido",
+    "start": "Começar",
+    "due_one": "{{count}} para rever",
+    "due_other": "{{count}} para rever",
+    "modes": {
+      "daily": {
+        "title": "Lição do dia",
+        "body": "10 perguntas: revisões primeiro, depois novas."
+      },
+      "exam": {
+        "title": "Exame simulado",
+        "body": "30 perguntas, 30 minutos. Passa com 3 erros no máximo."
+      },
+      "topic": {
+        "title": "Por tema",
+        "body": "Treina um tema de cada vez."
+      },
+      "fixed": {
+        "title": "Testes fixos",
+        "body": "Testes de 30 perguntas que podes repetir."
+      },
+      "missed": {
+        "title": "Erradas",
+        "body": "As perguntas que falhaste."
+      },
+      "unanswered": {
+        "title": "Por responder",
+        "body": "Perguntas que ainda não viste."
+      },
+      "favorites": {
+        "title": "Favoritas",
+        "body": "As que guardaste."
+      },
+      "blitz": {
+        "title": "Relâmpago",
+        "body": "60 segundos. Quantas acertas?"
+      }
+    },
+    "practice": "Treinar",
+    "count_one": "{{count}} pergunta",
+    "count_other": "{{count}} perguntas",
+    "readiness": "Preparação para o código",
+    "readyYes": "Pronto para o exame de código",
+    "readyNo": "Passa 3 simulados seguidos para ficares pronto.",
+    "answered": "{{answered}} de {{total}} vistas",
+    "topicsTitle": "Temas",
+    "mastered": "{{mastered}} de {{total}} dominadas",
+    "testsTitle": "Testes fixos",
+    "testN": "Teste {{n}}",
+    "bestScore": "Melhor: {{best}}/{{total}}",
+    "notTaken": "Por fazer",
+    "achievementsTitle": "Conquistas",
+    "achievementsCount": "{{unlocked}} de {{total}}",
+    "locked": "Por desbloquear",
+    "achievements": {
+      "first_answer": {
+        "name": "Primeira resposta",
+        "body": "Respondeste à tua primeira pergunta."
+      },
+      "correct_50": {
+        "name": "50 certas",
+        "body": "50 respostas certas."
+      },
+      "correct_250": {
+        "name": "250 certas",
+        "body": "250 respostas certas."
+      },
+      "correct_1000": {
+        "name": "Mil certas",
+        "body": "1000 respostas certas."
+      },
+      "streak_3": {
+        "name": "Três dias seguidos",
+        "body": "Objetivo diário cumprido 3 dias seguidos."
+      },
+      "streak_7": {
+        "name": "Uma semana seguida",
+        "body": "Objetivo diário cumprido 7 dias seguidos."
+      },
+      "streak_30": {
+        "name": "Um mês seguido",
+        "body": "Objetivo diário cumprido 30 dias seguidos."
+      },
+      "exam_first_pass": {
+        "name": "Primeiro aprovado",
+        "body": "Passaste o teu primeiro exame simulado."
+      },
+      "exam_three_in_row": {
+        "name": "Pronto para o código",
+        "body": "3 exames simulados aprovados seguidos."
+      },
+      "exam_perfect": {
+        "name": "Zero erros",
+        "body": "Um exame simulado sem nenhum erro."
+      },
+      "blitz_10": {
+        "name": "Relâmpago",
+        "body": "10 certas num desafio relâmpago."
+      },
+      "mastered_100": {
+        "name": "Cem dominadas",
+        "body": "100 perguntas dominadas."
+      },
+      "level_5": {
+        "name": "Copiloto",
+        "body": "Chegaste ao nível 5."
+      }
+    },
+    "league": {
+      "title": "Liga semanal",
+      "body": "Compete com outros alunos quando tiveres conta.",
+      "weekXp": "{{xp}} XP esta semana"
+    },
+    "emptyTitle": "Ainda não há perguntas validadas",
+    "emptyBody": "As respostas estão a ser revistas por um instrutor.",
+    "emptyMode": "Não há perguntas para este treino. Experimenta outro.",
+    "devBanner": "Build de teste: respostas por validar",
+    "source": "Perguntas do banco oficial do IMT",
+    "officialNote": "As perguntas oficiais estão em português, como no exame.",
+    "quiz": {
+      "questionOf": "{{current}}/{{total}}",
+      "next": "Seguinte",
+      "finish": "Ver resultado",
+      "correct": "Certo",
+      "wrong": "Errado",
+      "correctAnswer": "Resposta certa: {{key}})",
+      "favorite": "Guardar nos favoritos",
+      "unfavorite": "Remover dos favoritos",
+      "quitTitle": "Sair do teste?",
+      "quitBody": "As respostas dadas ficam guardadas.",
+      "quit": "Sair",
+      "timeLeft": "Tempo restante",
+      "explanation": "Explicação",
+      "noExplanation": "Explicação em breve.",
+      "answeredLater": "Correção no fim"
+    },
+    "feedback": {
+      "title": "Correção",
+      "instant": "A cada resposta",
+      "end": "No fim"
+    },
+    "result": {
+      "passed": "Aprovado",
+      "failed": "Reprovado",
+      "done": "Treino concluído",
+      "score": "{{correct}} de {{total}} certas",
+      "wrong_one": "{{count}} errada",
+      "wrong_other": "{{count}} erradas",
+      "xpEarned": "+{{xp}} XP",
+      "levelUp": "Subiste para o nível {{level}}",
+      "streakUp": "Objetivo cumprido · {{count}} dias seguidos",
+      "newAchievement": "Nova conquista",
+      "review": "Rever respostas",
+      "again": "Repetir",
+      "close": "Concluir",
+      "blitzScore": "{{count}} certas em 60 segundos",
+      "yourAnswer": "A tua resposta: {{key}})",
+      "examNote": "Estimativa: o exame real pode variar."
+    },
+    "topics": {
+      "signs": "Sinalização",
+      "priority": "Prioridade e cedência",
+      "roundabouts_junctions": "Rotundas e cruzamentos",
+      "speed": "Velocidade",
+      "overtaking": "Ultrapassagem",
+      "parking_stopping": "Paragem e estacionamento",
+      "lights": "Luzes",
+      "vulnerable_users": "Peões e utilizadores vulneráveis",
+      "defensive_driving": "Condução defensiva",
+      "motorway": "Autoestrada",
+      "alcohol_drugs": "Álcool, drogas e fadiga",
+      "vision_perception": "Visão e perceção",
+      "vehicle_mechanics": "O veículo",
+      "safety_equipment": "Equipamento de segurança",
+      "accidents_first_aid": "Acidentes e socorro",
+      "law_fines": "Lei, coimas e documentos",
+      "eco_driving": "Condução ecológica",
+      "general": "Geral"
+    },
+    "goal": {
+      "title": "Objetivo diário",
+      "levels": {
+        "20": "Descontraído",
+        "50": "Normal",
+        "100": "Sério",
+        "150": "Intenso"
+      },
+      "perDay": "{{xp}} XP por dia"
+    },
+    "review": {
+      "title": "Revisão do tutor",
+      "counter": "{{current}}/{{total}}",
+      "prev": "Anterior",
+      "next": "Seguinte",
+      "export": "Exportar revisões",
+      "confidence": "Confiança {{value}}%",
+      "aiAnswer": "Resposta sugerida: {{key}})",
+      "confirm": "Confirmar resposta",
+      "correct": "Corrigir para {{key}})",
+      "reject": "Pergunta com erro",
+      "verdict": {
+        "confirmed": "Confirmada",
+        "corrected": "Corrigida",
+        "rejected": "Com erro"
+      },
+      "emptyTitle": "Nada para rever",
+      "emptyBody": "Todas as respostas já estão validadas."
+    }
+  }
+}

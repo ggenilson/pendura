@@ -1,0 +1,602 @@
+{
+ "b4e02d731bd0": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Nenhum condutor pode ser titular, em simultâneo, de mais de um título de condução de modelo comunitário.",
+  "legal_reference": "CE art. 121.º"
+ },
+ "9a02c094f89e": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Conduzir veículo de categoria para a qual a carta não habilita é contraordenação muito grave, punida com coima e inibição de conduzir de 2 meses a 2 anos.",
+  "legal_reference": "CE art. 146.º, al. p); art. 147.º"
+ },
+ "528dbd88355b": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O condutor de veículo de tração animal deve evitar impedimento ou perigo para o trânsito; se não o fizer, é sancionado com coima.",
+  "legal_reference": "CE art. 97.º"
+ },
+ "fe305dc9e32a": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O pagamento voluntário da coima pelo mínimo deve ser feito no prazo de 15 dias úteis a contar da notificação.",
+  "legal_reference": "CE art. 172.º"
+ },
+ "129364a45217": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O documento de identificação do veículo é apreendido quando o seu estado de conservação torne ininteligível qualquer indicação ou averbamento.",
+  "legal_reference": "CE art. 161.º, n.º 1, al. c)"
+ },
+ "dc9a5d452d00": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "É proibido usar os máximos quando possam provocar encandeamento, por exemplo no cruzamento com outros veículos ou a menos de 100 m do veículo da frente.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "7c92c1fd0603": {
+  "answer": "d",
+  "confidence": 0.9,
+  "explanation": "Os dispositivos de iluminação que iluminam a via para a frente são a luz de estrada (máximos) e a luz de cruzamento (médios).",
+  "legal_reference": "CE art. 60.º"
+ },
+ "916b4380d9f3": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "À retaguarda só são permitidas luzes brancas na marcha-atrás e na iluminação da chapa de matrícula.",
+  "legal_reference": "CE art. 59.º, n.º 2"
+ },
+ "e87edd6bdd63": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A (vermelho, lâmpada de óleo) indica a pressão do óleo do motor, B (azul) os máximos e C (verde) o ponto morto.",
+  "legal_reference": null
+ },
+ "e4bff2b2d014": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Depois de lavar o veículo, os travões podem estar molhados e menos eficazes, por isso devem ser testados.",
+  "legal_reference": null
+ },
+ "53b914e6fcee": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "O veículo está imobilizado ocupando parte da faixa de rodagem, quando devia ficar fora dela ou devidamente estacionado.",
+  "legal_reference": null
+ },
+ "2c6812d44521": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "De noite, os máximos devem ser substituídos pelos médios no cruzamento com outros veículos, pessoas ou animais.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. b)"
+ },
+ "948639843dc4": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A condução defensiva implica adaptar a condução às características do local, como esta curva de visibilidade reduzida.",
+  "legal_reference": null
+ },
+ "1dc77020e230": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Com nevoeiro intenso, o veículo da frente deve ter acesas as luzes de presença e a luz de nevoeiro da retaguarda para ser visto.",
+  "legal_reference": "CE art. 60.º, n.º 2; art. 61.º"
+ },
+ "2d319aaef8ce": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Com nevoeiro a visibilidade é insuficiente, pelo que a inversão do sentido de marcha não pode ser feita em segurança.",
+  "legal_reference": "CE art. 35.º"
+ },
+ "8d48db084a62": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Enquanto aguarda a abertura da passagem de nível, de noite, o condutor deve usar as luzes de presença (mínimos).",
+  "legal_reference": "CE art. 61.º, n.º 1, al. a)"
+ },
+ "e7637e05576a": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Faróis sujos reduzem a intensidade e o alcance da luz, diminuindo a eficácia da iluminação.",
+  "legal_reference": null
+ },
+ "24972553f237": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Com o veículo em marcha de noite não basta usar as luzes de presença; neste local iluminado e com um veículo em sentido contrário devem usar-se os médios.",
+  "legal_reference": "CE art. 61.º, n.º 1"
+ },
+ "5c6106723bdb": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Num local com iluminação e com cruzamento de um veículo em sentido contrário, devem usar-se os médios.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. b)"
+ },
+ "9d833c8969de": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Os máximos só podem ser usados quando não haja perigo de encandeamento, ou seja, sem cruzamento nem veículo a menos de 100 m à frente.",
+  "legal_reference": "CE art. 61.º, n.º 1"
+ },
+ "01105d4b31f2": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Quando o veículo transita a menos de 100 m daquele que o precede, deve usar os médios.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. b)"
+ },
+ "50462aeb0bb8": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A menos de 100 m do veículo da frente é obrigatório usar os médios, pois os máximos encandeiam o condutor através dos espelhos.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. b) e n.º 6"
+ },
+ "4a0c462c9c99": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A utilização dos máximos de modo a provocar encandeamento é contraordenação muito grave.",
+  "legal_reference": "CE art. 146.º, al. d)"
+ },
+ "00f5adfc85fe": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Em caso de avaria, o veículo deve ser estacionado ou retirado da faixa de rodagem, sobretudo junto a uma curva perigosa como esta.",
+  "legal_reference": "CE art. 87.º, n.º 1"
+ },
+ "30c0c4b443fc": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "A marcha atrás é proibida nos túneis.",
+  "legal_reference": "CE art. 47.º, n.º 1, al. c)"
+ },
+ "074d6e0d781b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Sem avisadores especiais, a marcha urgente pode ser assinalada usando alternadamente os máximos com os médios (ou, de dia, sinais sonoros repetidos).",
+  "legal_reference": "CE art. 64.º, n.º 4"
+ },
+ "1b868142d6a6": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Com os indicadores de mudança de direção avariados, a manobra deve ser assinalada com o braço.",
+  "legal_reference": "CE art. 21.º"
+ },
+ "008f59435ae8": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "É proibido o uso das luzes de nevoeiro quando as condições meteorológicas ou ambientais não o justifiquem.",
+  "legal_reference": "CE art. 61.º, n.º 2"
+ },
+ "81c8d1dc108e": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "De noite, numa via sem iluminação, o condutor em marcha tem de usar médios ou máximos; as luzes de presença não chegam.",
+  "legal_reference": "CE art. 61.º, n.º 1"
+ },
+ "ebd5c4ff03be": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A carga e descarga deve fazer-se o mais rapidamente possível e sem causar perigo ou embaraço para os outros utentes.",
+  "legal_reference": "CE art. 53.º, n.º 2"
+ },
+ "b958f69eddf7": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A obrigação vale do anoitecer ao amanhecer e também de dia sempre que a visibilidade seja insuficiente: ao aguardar a passagem de nível usam-se as luzes de presença.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. a)"
+ },
+ "4fd2bf55e488": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Num local iluminado, com trânsito à frente a menos de 100 m e veículos em sentido contrário, os máximos não podem ser usados.",
+  "legal_reference": "CE art. 61.º, n.º 1"
+ },
+ "2dbb2eb23a20": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O veículo que segue atrás está a menos de 100 m e num local iluminado, por isso deve usar os médios.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. b)"
+ },
+ "fa61a2f03b95": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "As luzes de presença da retaguarda são vermelhas, porque luz branca para trás é proibida salvo exceções.",
+  "legal_reference": "CE art. 59.º, n.º 2"
+ },
+ "96dd15853307": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O camião em sentido contrário usa os máximos e encandeia; usar os máximos de modo a provocar encandeamento é contraordenação muito grave.",
+  "legal_reference": "CE art. 146.º, al. d)"
+ },
+ "259bd5a7e9a2": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Os médios destinam-se a iluminar a via para a frente numa distância até 30 m.",
+  "legal_reference": "CE art. 60.º, n.º 1, al. b)"
+ },
+ "ecbd2462d11a": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Os máximos destinam-se a iluminar a via numa distância não inferior a 100 m.",
+  "legal_reference": "CE art. 60.º, n.º 1, al. a)"
+ },
+ "8feb02155958": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Antes de contornar o veículo imobilizado, é preciso confirmar que a manobra pode ser feita sem perigo ou embaraço para o trânsito.",
+  "legal_reference": "CE art. 35.º"
+ },
+ "e78ad1313a2a": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Com chuva e visibilidade reduzida, mesmo de dia, devem usar-se os médios para assinalar a presença do veículo.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. b)"
+ },
+ "92051244f83d": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As luzes e instrumentos do painel devem ser observados de forma sistemática para detetar avarias a tempo.",
+  "legal_reference": null
+ },
+ "84756d907128": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Ao entrar num túnel sinalizado como tal é obrigatório o uso dos médios, mesmo de dia.",
+  "legal_reference": "CE art. 61.º, n.º 4"
+ },
+ "0ca9589bb608": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os médios devem iluminar eficazmente o solo até 30 m.",
+  "legal_reference": "CE art. 60.º, n.º 1, al. b)"
+ },
+ "06a4994a14f3": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Para iluminar a via, os automóveis devem ter médios e máximos; os mínimos são luzes de sinalização, não de iluminação.",
+  "legal_reference": "CE art. 60.º"
+ },
+ "45d1fb560ecc": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "A lei atual obriga ao sinal de pré-sinalização sempre que o veículo fique imobilizado na faixa ou berma e exige que seja visível a 100 m; das opções, a mais próxima é a c).",
+  "legal_reference": "CE art. 88.º, n.os 2 e 3"
+ },
+ "b788aefc5105": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sistema de iluminação exterior inclui máximos, médios, mínimos, travagem, mudança de direção, marcha atrás, chapa de matrícula e nevoeiro; luzes do painel e interiores não são exteriores.",
+  "legal_reference": "CE art. 60.º"
+ },
+ "5aa75fba27b4": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "As luzes de presença assinalam a presença e largura do veículo, de frente e da retaguarda, pelo que são duas à frente e duas atrás.",
+  "legal_reference": "CE art. 60.º, n.º 2, al. a)"
+ },
+ "8953553e4d3d": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os máximos devem iluminar a via numa distância não inferior a 100 m.",
+  "legal_reference": "CE art. 60.º, n.º 1, al. a)"
+ },
+ "2282c91d5007": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os médios iluminam a via numa distância até 30 m.",
+  "legal_reference": "CE art. 60.º, n.º 1, al. b)"
+ },
+ "3364368fabba": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "As luzes de nevoeiro devem ser usadas sempre que as condições meteorológicas ou ambientais o imponham.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. d)"
+ },
+ "5479ca8ebb15": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Com nevoeiro e visibilidade muito reduzida, devem ligar-se as luzes de nevoeiro (com os médios).",
+  "legal_reference": "CE art. 61.º, n.º 1, al. d)"
+ },
+ "86daa777cbc0": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Numa via com trânsito nos dois sentidos e veículos a aproximar-se, a inversão do sentido de marcha não pode ser feita sem perigo.",
+  "legal_reference": "CE art. 35.º"
+ },
+ "cc9b67b5a59a": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O sinal D10 e o túnel obrigam ao uso dos médios, mesmo durante o dia.",
+  "legal_reference": "CE art. 61.º, n.º 4; RST, sinal D10"
+ },
+ "94c39e2583b1": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "As luzes de nevoeiro só podem ser usadas quando as condições meteorológicas ou ambientais o justifiquem; fora disso é proibido.",
+  "legal_reference": "CE art. 61.º, n.º 2"
+ },
+ "75a512b656b6": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Os máximos não podem ser usados quando se cruzam veículos ou pessoas, mesmo em locais com pouca iluminação; nesta situação há veículos e o local é urbano.",
+  "legal_reference": "CE art. 61.º, n.º 1"
+ },
+ "320bc6ff13a2": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O sinal A13 avisa da proximidade de um troço onde a visibilidade pode ser insuficiente (nevoeiro, chuva, fumo).",
+  "legal_reference": "RST, sinal A13"
+ },
+ "de25add9dc00": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Na aproximação de passagem de nível fechada é obrigatório usar os médios.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. b)"
+ },
+ "0843729b5695": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Usar os máximos de modo a provocar encandeamento é contraordenação muito grave, com inibição de conduzir de 2 meses a 2 anos.",
+  "legal_reference": "CE art. 146.º, al. d); art. 147.º"
+ },
+ "688556f767e2": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "É proibido o uso das luzes de nevoeiro sempre que as condições meteorológicas ou ambientais não o justifiquem.",
+  "legal_reference": "CE art. 61.º, n.º 2"
+ },
+ "c1eef60186b4": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "As luzes avisadoras de perigo usam-se quando o veículo represente um perigo especial para os outros utentes.",
+  "legal_reference": "CE art. 63.º, n.º 1"
+ },
+ "c26be5b173f1": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Em autoestrada é proibido parar, mas a detenção na faixa de rodagem por motivo da própria circulação (por exemplo, trânsito parado) é permitida.",
+  "legal_reference": "CE art. 72.º, n.º 2, al. b)"
+ },
+ "2443eebf4c46": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Com o piso molhado a aderência diminui, por isso todas as manobras exigem atenção especial e suavidade.",
+  "legal_reference": null
+ },
+ "f29e9f60cbc1": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Em caso de acidente é sempre obrigatório sinalizar o local para que os outros se apercebam do perigo.",
+  "legal_reference": "CE art. 87.º, n.º 3; art. 88.º"
+ },
+ "bf2bba508416": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O documento de identificação do veículo é apreendido quando este circula sem oferecer condições de segurança.",
+  "legal_reference": "CE art. 161.º, n.º 1, al. f)"
+ },
+ "67c51fb7ba2f": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Com nevoeiro intenso deve aumentar-se a distância ao veículo da frente para ter mais tempo e espaço de reação.",
+  "legal_reference": null
+ },
+ "13074767a9fb": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Com trânsito intenso é fundamental manter uma distância de segurança suficiente em relação ao veículo da frente.",
+  "legal_reference": null
+ },
+ "192acd07d0c4": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "As luzes avisadoras de perigo usam-se quando o veículo represente um perigo especial para os outros utentes.",
+  "legal_reference": "CE art. 63.º, n.º 1"
+ },
+ "8284c4b68a85": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "Há veículos à frente e em sentido contrário; os máximos podem encandear, pelo que devem usar-se os médios.",
+  "legal_reference": "CE art. 61.º, n.º 1"
+ },
+ "e63a0e13b7a6": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Usar os máximos de modo a provocar encandeamento é contraordenação muito grave.",
+  "legal_reference": "CE art. 146.º, al. d)"
+ },
+ "1636cd32db18": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Com nevoeiro, para ver e ser visto devem ligar-se os médios e as luzes de nevoeiro.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. b) e d)"
+ },
+ "c6c1716d0e31": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Com avaria nas luzes, pode circular-se se, à retaguarda, funcionar o indicador de presença do lado esquerdo e uma das luzes de travagem.",
+  "legal_reference": "CE art. 62.º, n.º 2, al. a)"
+ },
+ "84766006b06c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "É permitido circular com o médio do lado esquerdo e dois mínimos e, à retaguarda, o indicador de presença esquerdo e uma luz de travagem.",
+  "legal_reference": "CE art. 62.º, n.º 2, al. a)"
+ },
+ "a44183d8943a": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Há um peão à frente na via; os máximos encandeiam pessoas, por isso devem usar-se os médios.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. b)"
+ },
+ "33440c5d04e9": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Vê-se uma luz branca acesa à retaguarda do veículo, que é a luz de marcha atrás.",
+  "legal_reference": "CE art. 60.º, n.º 1, al. d)"
+ },
+ "aa0c9d020505": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Antes de iniciar qualquer manobra, o condutor deve certificar-se de que a pode fazer sem perigo ou embaraço para o trânsito.",
+  "legal_reference": "CE art. 35.º"
+ },
+ "42597068723e": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Quando a visibilidade é insuficiente por condições meteorológicas ou ambientais, as luzes são obrigatórias mesmo de dia.",
+  "legal_reference": "CE art. 61.º, n.º 1"
+ },
+ "6c6a24c0a327": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "De noite é obrigatório circular com as luzes acesas, mesmo em locais iluminados.",
+  "legal_reference": "CE art. 61.º, n.º 1"
+ },
+ "c93db0741e74": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Na aproximação de passagem de nível fechada é obrigatório usar os médios; ligar os máximos é infração.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. b) e n.º 6"
+ },
+ "1d0bb13fe9e3": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Circular de mota no passeio é perigoso para o condutor e para os peões que usam esse espaço.",
+  "legal_reference": null
+ },
+ "4f07c578d648": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "As luzes de nevoeiro só podem ser usadas quando as condições atmosféricas o justifiquem.",
+  "legal_reference": "CE art. 61.º, n.º 1, al. d) e n.º 2"
+ },
+ "3ff6189803c6": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O condutor defensivo respeita os outros utentes da via e antecipa os seus erros.",
+  "legal_reference": null
+ },
+ "e6ff18060cf5": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os máximos devem iluminar a via numa distância não inferior a 100 m.",
+  "legal_reference": "CE art. 60.º, n.º 1, al. a)"
+ },
+ "33adf028a492": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Nas autoestradas a berma deve ficar livre para os veículos prioritários; não se deve encostar à berma.",
+  "legal_reference": "CE art. 65.º, n.º 3, al. b)"
+ },
+ "15af315f4a3a": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Nas autoestradas congestionadas os condutores devem deixar a berma livre para a passagem dos veículos prioritários.",
+  "legal_reference": "CE art. 65.º, n.º 3, al. b)"
+ },
+ "bc9c685b7875": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Nas autoestradas só é proibido o trânsito de triciclos de cilindrada não superior a 50 cm3; a carta B habilita a conduzir certos triciclos.",
+  "legal_reference": "CE art. 72.º, n.º 1; RHLC (categoria B)"
+ },
+ "c829c67ea4ea": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Numa via equiparada a autoestrada aplicam-se as mesmas proibições, incluindo a de fazer marcha atrás; além disso há uma lomba.",
+  "legal_reference": "CE art. 72.º, n.º 2, al. d); art. 47.º"
+ },
+ "29a1a0ad801b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A realização de obras nas vias públicas só é permitida se autorizada pelas entidades competentes.",
+  "legal_reference": "CE art. 8.º, n.º 1"
+ },
+ "dd2b1956935e": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Qualquer manobra pode tornar-se perigosa se feita de forma imprudente, sem as devidas precauções.",
+  "legal_reference": "CE art. 35.º"
+ },
+ "23c74a4356e7": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A autoestrada, cumprindo as regras de segurança, permite uma condução cómoda e rápida.",
+  "legal_reference": null
+ },
+ "3f829d5e4320": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Nas autoestradas e acessos é proibido fazer marcha atrás, em qualquer circunstância.",
+  "legal_reference": "CE art. 72.º, n.º 2, al. d)"
+ },
+ "8ee468846d9e": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A marcha atrás em autoestrada é contraordenação muito grave, punível com inibição de conduzir de 2 meses a 2 anos.",
+  "legal_reference": "CE art. 145.º, al. f); art. 146.º, al. h); art. 147.º"
+ },
+ "5023dd678903": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Para sair da autoestrada deve ocupar-se a via mais à direita e entrar na via de abrandamento logo que possível.",
+  "legal_reference": "CE art. 73.º, n.º 3"
+ },
+ "6a6c4d51ce1c": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Para sair da autoestrada deve usar-se a via de abrandamento.",
+  "legal_reference": "CE art. 73.º, n.º 3"
+ },
+ "1cb37a5c6600": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Nas autoestradas é proibido transpor os separadores de trânsito ou as aberturas neles existentes.",
+  "legal_reference": "CE art. 72.º, n.º 2, al. e)"
+ },
+ "54fd3f886555": {
+  "answer": "c",
+  "confidence": 0.55,
+  "explanation": "Na autoestrada as velocidades são mais elevadas, pelo que a distância de segurança deve ser maior.",
+  "legal_reference": null
+ },
+ "2f51db311662": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Havendo duas ou mais vias no mesmo sentido, o trânsito deve fazer-se pela via mais à direita, usando as outras para ultrapassar.",
+  "legal_reference": "CE art. 13.º, n.º 3"
+ },
+ "3beed96a6a7d": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A via que permite ganhar velocidade para entrar na corrente de trânsito da autoestrada é a via de aceleração.",
+  "legal_reference": "CE art. 1.º, al. s); art. 73.º, n.º 2"
+ },
+ "c2c3864065b0": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "O sinal indica vias com sentidos de trânsito opostos na mesma faixa, o que não acontece numa autoestrada.",
+  "legal_reference": null
+ },
+ "5c37a5e45aaa": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Os veículos de duas rodas são menos visíveis e mais vulneráveis, por isso requerem especial atenção; podem circular dentro das localidades.",
+  "legal_reference": null
+ },
+ "7ff480df89db": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Nas autoestradas é proibido inverter o sentido de marcha.",
+  "legal_reference": "CE art. 72.º, n.º 2, al. c)"
+ },
+ "06e8a9d22e04": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "Quem entra pela via de aceleração deve fazê-lo sem perigo para quem circula na autoestrada; só há dever de ceder a passagem ao veículo prioritário que assinale a sua marcha.",
+  "legal_reference": "CE art. 64.º; art. 65.º; art. 73.º, n.º 2"
+ }
+}

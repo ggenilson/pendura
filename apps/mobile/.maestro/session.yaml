@@ -1,0 +1,49 @@
+# A practice session: checklist, Drive Mode, a mistake, end, tutor review.
+# The simulator's location moves along a short route while driving.
+appId: pt.pendura.app
+---
+- launchApp:
+    permissions:
+      location: always
+- extendedWaitUntil:
+    visible: { id: "today-card" }
+    timeout: 15000
+- scrollUntilVisible:
+    element: { id: "start-session" }
+    direction: DOWN
+- tapOn: { id: "start-session" }
+# The start button is disabled until the 3 checks are done.
+- tapOn: { id: "check-phone" }
+- tapOn: { id: "check-mirrors" }
+- tapOn: { id: "check-seatbelt" }
+- takeScreenshot: 20-prepare
+- tapOn: { id: "prepare-start" }
+- extendedWaitUntil:
+    visible: { id: "drive-log" }
+    timeout: 15000
+- takeScreenshot: 21-drive
+# Stopped: logging opens straight to the categories.
+- tapOn: { id: "drive-log" }
+- tapOn: { id: "log-priority-minor" }
+- assertVisible: "Erro registado: Prioridade e cedência de passagem"
+- takeScreenshot: 22-drive-logged
+- tapOn: { id: "drive-end" }
+- tapOn: "Sim, terminar"
+- extendedWaitUntil:
+    visible: "Sessão concluída"
+    timeout: 15000
+- takeScreenshot: 23-summary
+- scrollUntilVisible:
+    element: { id: "rate-calm-4" }
+    direction: DOWN
+- tapOn: { id: "rate-calm-4" }
+- tapOn: { id: "rate-control-3" }
+- tapOn: { id: "rate-attention-5" }
+- scrollUntilVisible:
+    element: { id: "summary-save" }
+    direction: DOWN
+- takeScreenshot: 24-summary-rated
+- tapOn: { id: "summary-save" }
+- extendedWaitUntil:
+    visible: { id: "today-card" }
+    timeout: 10000

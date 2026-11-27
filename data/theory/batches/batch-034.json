@@ -1,0 +1,2253 @@
+[
+ {
+  "id": "7b0aa4d15224",
+  "text": "Conduzo um automóvel ligeiro de passageiros dentro duma localidade. Qual a velocidade máxima legalmente permitida?",
+  "options": [
+   {
+    "key": "a",
+    "text": "60 Km/h."
+   },
+   {
+    "key": "b",
+    "text": "50 km/h."
+   },
+   {
+    "key": "c",
+    "text": "40 Km/h."
+   }
+  ],
+  "image": "data/theory/images/bacc0ebf5b9d5f1d.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "bbaeba00e4bf",
+  "text": "Regra geral em condições óptimas de circulação posso circular a 40 km/ h?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, em qualquer circunstância."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que possa imobilizar o meu veículo em segurança."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se o condutor da frente for a velocidade inferior."
+   }
+  ],
+  "image": "data/theory/images/bacc0ebf5b9d5f1d.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "9ce7084aa33a",
+  "text": "Qual a velocidade máxima permitida para a via de trânsito em que vou entrar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "100 Km/h."
+   },
+   {
+    "key": "b",
+    "text": "110 Km/h."
+   },
+   {
+    "key": "c",
+    "text": "120 Km/h."
+   }
+  ],
+  "image": "data/theory/images/bb5770b694694e55.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "0466a068948b",
+  "text": "A correcta regulação do banco do condutor, deve permitir:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O manuseamento do volante, inclusivamente no seu topo, sem que o condutor seja obrigado a afastar-se do encosto do referido banco;"
+   },
+   {
+    "key": "b",
+    "text": "Que o condutor se sinta confortável e, pelo menos, o manuseamento do volante na sua parte inferior;"
+   },
+   {
+    "key": "c",
+    "text": "Pelo menos, o manuseamento do volante com uma mão, sem prejuízo de tornar possível a acção do condutor sobre a caixa de velocidades;"
+   }
+  ],
+  "image": "data/theory/images/bb587b922f8d7d0b.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "45b6e7e218e0",
+  "text": "O automóvel da direita sai de um caminho particular. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Reduzir a velocidade e ceder-lhe passagem."
+   },
+   {
+    "key": "b",
+    "text": "Prosseguir a marcha, devendo observar o comportamento daquele condutor."
+   },
+   {
+    "key": "c",
+    "text": "Prosseguir a marcha, buzinando continuadamente."
+   }
+  ],
+  "image": "data/theory/images/bb80f26421923607.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "1d7551041649",
+  "text": "Nesta situação, em qual dos casos se pode considerar que circulo a velocidade excessiva?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Quando atingir uma velocidade próxima dos 90 km/h."
+   },
+   {
+    "key": "b",
+    "text": "Quando não conseguir parar o veículo no espaço livre e visível à minha frente."
+   },
+   {
+    "key": "c",
+    "text": "Quando não conseguir avistar a largura da faixa de rodagem ao longo de, pelo menos, 50 metros."
+   }
+  ],
+  "image": "data/theory/images/bc12ab118633e20d.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "d20584613676",
+  "text": "Nesta situação devo estar especialmente atento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "À velocidade máxima permitida."
+   },
+   {
+    "key": "b",
+    "text": "Aos veículos estacionados."
+   },
+   {
+    "key": "c",
+    "text": "Às características do local."
+   }
+  ],
+  "image": "data/theory/images/be12bd62272b05b8.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "b20534ab1a50",
+  "text": "Neste local a velocidade deve ser especialmente moderada?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, pelas características do local."
+   },
+   {
+    "key": "b",
+    "text": "Sim, apenas porque existem veículos estacionados."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque dentro das localidades a velocidade recomendada é de 30 km/h."
+   }
+  ],
+  "image": "data/theory/images/be12bd62272b05b8.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "b771efa39158",
+  "text": "Dentro das localidades os limites máximos de velocidade são os mesmos para:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Todos os automóveis."
+   },
+   {
+    "key": "b",
+    "text": "Todos os automóveis ligeiros."
+   },
+   {
+    "key": "c",
+    "text": "Todos os veículos de duas rodas."
+   }
+  ],
+  "image": "data/theory/images/be12bd62272b05b8.jpeg",
+  "topics": [
+   "speed",
+   "lights"
+  ]
+ },
+ {
+  "id": "a9b8cdbbbfab",
+  "text": "Quando a visibilidade é menor, a velocidade, deve ser:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Maior."
+   },
+   {
+    "key": "b",
+    "text": "Adaptada apenas às características do veículo."
+   },
+   {
+    "key": "c",
+    "text": "Menor e adaptada às características do meio envolvente."
+   }
+  ],
+  "image": "data/theory/images/be8444707dde06bc.jpeg",
+  "topics": [
+   "speed",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "461faa44cd36",
+  "text": "O local é de visibilidade insuficiente. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Moderar a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Moderar a velocidade até ao limite de 40 km/h, porque transito fora da localidade."
+   }
+  ],
+  "image": "data/theory/images/be8444707dde06bc.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "f37545b06670",
+  "text": "Assim que o condutor da frente termine a manobra de ultrapassagem deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumentar significativamente a velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Ligar os médios para iluminar a faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Retomar o lado direito da faixa de rodagem em segurança."
+   }
+  ],
+  "image": "data/theory/images/beb678b6706b6462.jpeg",
+  "topics": [
+   "speed",
+   "overtaking",
+   "lights"
+  ]
+ },
+ {
+  "id": "54496c634a06",
+  "text": "Circulo numa via não urbana. Qual a velocidade máxima a que pode circular o veículo à minha frente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "70 km/h."
+   },
+   {
+    "key": "b",
+    "text": "80 km/h."
+   },
+   {
+    "key": "c",
+    "text": "90 km/h."
+   },
+   {
+    "key": "d",
+    "text": "100 km/h."
+   }
+  ],
+  "image": "data/theory/images/becbe3bf3b0eff85.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "d2591d9aaeaa",
+  "text": "Nesta situação, como devo circular?",
+  "options": [
+   {
+    "key": "a",
+    "text": "A uma distância mínima de 3 metros do veículo da frente."
+   },
+   {
+    "key": "b",
+    "text": "Pelo meio da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Com velocidade especialmente moderada."
+   }
+  ],
+  "image": "data/theory/images/beef3cde5b325919.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "1001aebf1af1",
+  "text": "Que precauções devo adoptar no local em que me encontro?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Circular com velocidade moderada."
+   },
+   {
+    "key": "b",
+    "text": "Aumentar a distância de paragem."
+   },
+   {
+    "key": "c",
+    "text": "Travar o mais rapidamente possível."
+   }
+  ],
+  "image": "data/theory/images/beef3cde5b325919.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "268d1336d73b",
+  "text": "Nesta situação, a acção de vento lateral influencia principalmente:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A estabilidade e trajectória do veículo."
+   },
+   {
+    "key": "b",
+    "text": "O aumento de velocidade."
+   },
+   {
+    "key": "c",
+    "text": "O sistema de iluminação."
+   }
+  ],
+  "image": "data/theory/images/c0ddc598f7fbe47b.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "4336420dd932",
+  "text": "Adaptar a velocidade às situações de trânsito com que o condutor se depara, é uma forma de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Embaraçar o trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Abdicar dos seus direitos embaraçando o trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Aplicar técnicas de condução defensiva, evitando o acidente."
+   }
+  ],
+  "image": "data/theory/images/c127c48f55864c14.png",
+  "topics": [
+   "speed",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "839c1255aafd",
+  "text": "Regra geral, o aumento da sinistralidade rodoviária é motivado:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sempre pela velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Pela atitude e comportamento de alguns condutores."
+   },
+   {
+    "key": "c",
+    "text": "Sempre pelo comportamento dos peões."
+   }
+  ],
+  "image": "data/theory/images/c127c48f55864c14.png",
+  "topics": [
+   "speed",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "1a8da93a1733",
+  "text": "Nesta situação se pretender ultrapassar o veículo da frente devo ter especial atenção:",
+  "options": [
+   {
+    "key": "a",
+    "text": "À velocidade a que circula o veículo da frente."
+   },
+   {
+    "key": "b",
+    "text": "À largura da via."
+   },
+   {
+    "key": "c",
+    "text": "À presença de peões na berma esquerda e esperar por melhor local para efectuar a manobra."
+   }
+  ],
+  "image": "data/theory/images/c33b1701fefa354b.jpeg",
+  "topics": [
+   "speed",
+   "overtaking",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "bed2f4d89d32",
+  "text": "Quando o condutor carrega no pedal da embraiagem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O disco da embraiagem aproxima-se do volante do motor;"
+   },
+   {
+    "key": "b",
+    "text": "Estabelece-se a ligação entre o motor e a caixa de velocidades;"
+   },
+   {
+    "key": "c",
+    "text": "Interrompe-se a ligação entre o motor e a caixa de velocidades."
+   }
+  ],
+  "image": "data/theory/images/c34078046c755276.jpeg",
+  "topics": [
+   "speed",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "ed542254d232",
+  "text": "Para circular em segurança com vento lateral intenso, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumentar a velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Manter a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Reduzir a velocidade."
+   }
+  ],
+  "image": "data/theory/images/c406f8f31f00be75.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "f61dd199d748",
+  "text": "Os condutores estão obrigados a regular a velocidade atendendo às condições meteorológicas ou ambientais. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/c6ca92b313bfc28c.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "0e6173002c8d",
+  "text": "No local em que me encontro devo circular:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A 60 km/h."
+   },
+   {
+    "key": "b",
+    "text": "Com velocidade igual ou superior à do veículo que circula à minha frente."
+   },
+   {
+    "key": "c",
+    "text": "Com velocidade especialmente moderada."
+   }
+  ],
+  "image": "data/theory/images/c8f552b365ad7a84.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "004559b2a39d",
+  "text": "A velocidade que pratico é condicionada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pelas características dos veículos estacionados."
+   },
+   {
+    "key": "b",
+    "text": "Pela marca do meu veículo."
+   },
+   {
+    "key": "c",
+    "text": "Pelas condições da via."
+   }
+  ],
+  "image": "data/theory/images/ca48078f9d8fab01.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "1fb25b7a2ca5",
+  "text": "A presença do peão é uma condicionante da velocidade?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque os peões em nada influenciam a velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Sim."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas os idosos."
+   }
+  ],
+  "image": "data/theory/images/ca48078f9d8fab01.jpeg",
+  "topics": [
+   "speed",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "963d49968911",
+  "text": "Nesta situação torna-se necessário:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Transitar com precaução."
+   },
+   {
+    "key": "b",
+    "text": "Moderar a velocidade, porque há veículos estacionados."
+   },
+   {
+    "key": "c",
+    "text": "Transitar com muita atenção, devido ao facto de existirem veículos estacionados mais à frente."
+   }
+  ],
+  "image": "data/theory/images/ca48078f9d8fab01.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "b8f7a07d7629",
+  "text": "Quando existe maior dificuldade na recolha de informação, a velocidade:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Deve aumentar."
+   },
+   {
+    "key": "b",
+    "text": "Deve manter-se, desde que as luzes do veículo estejam ligadas."
+   },
+   {
+    "key": "c",
+    "text": "Deve diminuir."
+   }
+  ],
+  "image": "data/theory/images/ccb1683971974ba7.jpeg",
+  "topics": [
+   "speed",
+   "lights"
+  ]
+ },
+ {
+  "id": "5c84f99fd568",
+  "text": "A condução nocturna deve influenciar a velocidade?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque a utilização das luzes é obrigatória."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas dentro das localidades."
+   }
+  ],
+  "image": "data/theory/images/ccb1683971974ba7.jpeg",
+  "topics": [
+   "speed",
+   "lights"
+  ]
+ },
+ {
+  "id": "6b667f8b6861",
+  "text": "A distância que devo guardar do veículo que circula à minha frente depende:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Da largura da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Da velocidade a que esse veículo circula."
+   },
+   {
+    "key": "c",
+    "text": "Da potência do veículo que conduzo."
+   }
+  ],
+  "image": "data/theory/images/cceaf89a10b1a82f.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "bbb7dcd6b58c",
+  "text": "Nesta situação devo estar particularmente atento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ao veículo que circula em sentido contrário."
+   },
+   {
+    "key": "b",
+    "text": "À velocidade a que circula o veículo da frente."
+   },
+   {
+    "key": "c",
+    "text": "Ao acondicionamento da carga no veículo da frente."
+   }
+  ],
+  "image": "data/theory/images/cd022d659a1abbff.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "fe0e0ca9ce13",
+  "text": "O titular da carta de condução para automóveis ligeiros pode conduzir um automóvel cuja lotação seja de 12 lugares?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Pode."
+   },
+   {
+    "key": "c",
+    "text": "Só pode se a velocidade do veículo nunca for superior a 60 Km/h."
+   }
+  ],
+  "image": "data/theory/images/cdea016622129094.png",
+  "topics": [
+   "speed",
+   "law_fines"
+  ]
+ },
+ {
+  "id": "ebc9f3b000b6",
+  "text": "Amortecedores em mau estado de conservação originam:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Perda de aderência."
+   },
+   {
+    "key": "b",
+    "text": "Diminuição da distância de paragem."
+   },
+   {
+    "key": "c",
+    "text": "Aumento da velocidade."
+   }
+  ],
+  "image": "data/theory/images/ce325a01eaf5f9c5.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "5949f2abd6a2",
+  "text": "Um amortecedor a derramar óleo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Prejudica a segurança da circulação."
+   },
+   {
+    "key": "b",
+    "text": "Não prejudica a estabilidade do automóvel a velocidade moderada."
+   },
+   {
+    "key": "c",
+    "text": "Não prejudica a estabilidade do veículo desde que circule junto à berma."
+   }
+  ],
+  "image": "data/theory/images/ce325a01eaf5f9c5.jpeg",
+  "topics": [
+   "speed",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "89c3af3ec0fc",
+  "text": "Nesta situação devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Utilizar o motor como auxiliar do travão e moderar a velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Parar, porque as condições atmosféricas não são favoráveis a uma condução segura."
+   },
+   {
+    "key": "c",
+    "text": "Utilizar o travão de serviço e nunca o motor como auxiliar, porque a via não é inclinada."
+   }
+  ],
+  "image": "data/theory/images/ce4b3791e32d0926.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "b95f9777fe58",
+  "text": "Que procedimento devo adoptar ao conduzir sob estas condições atmosféricas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Circular à velocidade máxima de 50 km/h."
+   },
+   {
+    "key": "b",
+    "text": "Reduzir a velocidade e ligar as luzes de cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "Circular junto ao eixo da faixa de rodagem."
+   },
+   {
+    "key": "d",
+    "text": "Adaptar a velocidade às condições atmosféricas."
+   }
+  ],
+  "image": "data/theory/images/cf5902c44be61ca0.jpeg",
+  "topics": [
+   "speed",
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "79c7ac1a3e64",
+  "text": "A placa informativa da instalação do limitador de velocidade nos automóveis, é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "De fundo branco ou metalizado e com letras de cor preta;"
+   },
+   {
+    "key": "b",
+    "text": "De fundo negro ou metalizado e com letras de cor vermelha;"
+   },
+   {
+    "key": "c",
+    "text": "De fundo branco ou metalizado e com letras de cor azul."
+   }
+  ],
+  "image": "data/theory/images/cf6c2976080c9618.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "33c491f215f9",
+  "text": "Os veículos equipados com limitador de velocidade, devem possuir:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Na cabina, e em local visível, uma placa informativa da instalação de tal dispositivo;"
+   },
+   {
+    "key": "b",
+    "text": "Na caixa de carga, e em local visível, uma placa informativa da instalação de tal dispositivo;"
+   },
+   {
+    "key": "c",
+    "text": "No pára-choques da retaguarda, e em local visível, uma placa informativa da instalação de tal dispositivo."
+   }
+  ],
+  "image": "data/theory/images/cf6c2976080c9618.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "4e67ff102c54",
+  "text": "O GPS (Sistema de Posicionamento Global) permite que o condutor obtenha, entre outras, as seguintes informações:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Velocidade média, localização de áreas de serviço, de locais de interesse turístico e das patrulhas de polícia;"
+   },
+   {
+    "key": "b",
+    "text": "Velocidade média, localização de áreas de serviço e de locais de interesse turístico, bem como o valor da correspondente altitude;"
+   },
+   {
+    "key": "c",
+    "text": "Velocidade média, localização de áreas de serviço, de locais de interesse turístico e dos radares de registo de velocidade."
+   }
+  ],
+  "image": "data/theory/images/cf6c2976080c9618.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "12270dea829f",
+  "text": "Um dos cuidados a considerar, no cruzamento de veículos será:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A velocidade, tendo em conta as características do veículo."
+   },
+   {
+    "key": "b",
+    "text": "A altura do meu veículo."
+   },
+   {
+    "key": "c",
+    "text": "A altura de ambos."
+   }
+  ],
+  "image": "data/theory/images/d1f3d2199f35eced.jpeg",
+  "topics": [
+   "speed",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "be5c6ee72476",
+  "text": "Se eu aumentar a velocidade devo aumentar a distância de segurança.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Errado"
+   },
+   {
+    "key": "b",
+    "text": "Certo"
+   }
+  ],
+  "image": "data/theory/images/d466523ca465b2ff.jpeg",
+  "topics": [
+   "speed",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "abd023aa19d2",
+  "text": "Se for necessário aumentar a distância de segurança, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Reduzir a velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Aumentar a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Manter a velocidade desde que mude de via de trânsito."
+   }
+  ],
+  "image": "data/theory/images/d466523ca465b2ff.jpeg",
+  "topics": [
+   "speed",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "55171d8a5a18",
+  "text": "Nestas condições devo circular a velocidade:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Especialmente moderada."
+   },
+   {
+    "key": "b",
+    "text": "Instantânea de 50 Km/h."
+   },
+   {
+    "key": "c",
+    "text": "Instantânea de 90 Km/h."
+   }
+  ],
+  "image": "data/theory/images/d744410099987a43.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "e053501538a5",
+  "text": "Como devo proceder quando verifico que o condutor do veículo que circula à minha retaguarda me pretende ultrapassar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Reduzir a velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Desviar-me o mais possível para a esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Não aumentar a velocidade e desviar-me o mais possível para a direita."
+   }
+  ],
+  "image": "data/theory/images/d8928ae59f9f054b.jpeg",
+  "topics": [
+   "speed",
+   "overtaking"
+  ]
+ },
+ {
+  "id": "43b12a7adaba",
+  "text": "Ao circular nesta via fora das localidades, todos os automóveis ligeiros podem circular à velocidade máxima de 90 km/h.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/d8bef909d7e5b572.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "9abc49918b8c",
+  "text": "Estou obrigado a regular a velocidade do meu veículo de acordo com as características desta via pública?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "b",
+    "text": "Não, o Código da Estrada não estabelece obrigação."
+   },
+   {
+    "key": "c",
+    "text": "Não, embora deva reduzir a velocidade por uma questão de segurança rodoviária."
+   }
+  ],
+  "image": "data/theory/images/da26aa34b44d669f.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "8ffe852b6035",
+  "text": "Devo regular a velocidade do meu veículo de acordo com as características da via pública onde circulo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, ainda que exceda o limite máximo de velocidade autorizado para esta via pública."
+   },
+   {
+    "key": "b",
+    "text": "Sim, o Código da Estrada obriga-me a regular a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Não, excepto no caso de perigo iminente."
+   }
+  ],
+  "image": "data/theory/images/da26aa34b44d669f.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "acda21406a05",
+  "text": "Esta situação obriga-me a circular a:",
+  "options": [
+   {
+    "key": "a",
+    "text": "40 Km/h."
+   },
+   {
+    "key": "b",
+    "text": "45 Km/h."
+   },
+   {
+    "key": "c",
+    "text": "Velocidade especialmente moderada."
+   }
+  ],
+  "image": "data/theory/images/db90dd688b3f02b1.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "5754179aa540",
+  "text": "Numa localidade a velocidade máxima legalmente permitida é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "60 Km/h."
+   },
+   {
+    "key": "b",
+    "text": "50 Km/h."
+   },
+   {
+    "key": "c",
+    "text": "40 Km/h"
+   }
+  ],
+  "image": "data/theory/images/dc61c498ee5d7cd2.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "1cf1e988fe08",
+  "text": "Ao parar um automóvel um condutor deve ter em consideração os seguintes factores:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Unicamente o local escolhido para a paragem."
+   },
+   {
+    "key": "b",
+    "text": "A carga do veículo e a velocidade a que circula."
+   },
+   {
+    "key": "c",
+    "text": "Apenas a carga do veículo."
+   }
+  ],
+  "image": "data/theory/images/dc82e54c055f1b7f.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "fc8de4d4fafe",
+  "text": "Quando se conduz um veículo que transporta animais vivos de grande porte, convém:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Evitar as manobras bruscas e utilizar a embraiagem e a caixa de velocidades com suavidade;"
+   },
+   {
+    "key": "b",
+    "text": "Transitar utilizando apenas a primeira e a segunda velocidades;"
+   },
+   {
+    "key": "c",
+    "text": "Não exceder os 50 Km/h."
+   }
+  ],
+  "image": "data/theory/images/dc971d248a372f8a.jpeg",
+  "topics": [
+   "speed",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "38b855dd6d6a",
+  "text": "Neste local devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Inverter o sentido de marcha."
+   },
+   {
+    "key": "b",
+    "text": "Fazer marcha atrás."
+   },
+   {
+    "key": "c",
+    "text": "Moderar a velocidade."
+   }
+  ],
+  "image": "data/theory/images/dd186c73d5ac2ebf.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "060478818b0a",
+  "text": "Na próxima curva, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Moderar a velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Aproximar o veículo do lado esquerdo, diminuindo a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Aproximar o veículo da direita da faixa de rodagem sem alterar a velocidade."
+   }
+  ],
+  "image": "data/theory/images/ddbdaedd78b8b8f9.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "58475ccd6033",
+  "text": "Ao circular nesta via pública devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Desligar o motor para que os travões funcionem melhor."
+   },
+   {
+    "key": "b",
+    "text": "Travar ao curvar para aumentar a aderência."
+   },
+   {
+    "key": "c",
+    "text": "Moderar a velocidade."
+   }
+  ],
+  "image": "data/theory/images/de21e59409224ab2.jpeg",
+  "topics": [
+   "speed",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "e6b2ef4f852c",
+  "text": "Ao circular nesta via pública devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Moderar a velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Desligar o motor para reduzir o consumo de combustível."
+   },
+   {
+    "key": "c",
+    "text": "Reduzir a velocidade dentro da curva."
+   }
+  ],
+  "image": "data/theory/images/de21e59409224ab2.jpeg",
+  "topics": [
+   "speed",
+   "vehicle_mechanics",
+   "eco_driving"
+  ]
+ },
+ {
+  "id": "adfa263d9c56",
+  "text": "A velocidade deve ser especialmente moderada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Unicamente nas descidas de inclinação acentuada."
+   },
+   {
+    "key": "b",
+    "text": "Unicamente nas pontes, túneis e passagens de nível."
+   },
+   {
+    "key": "c",
+    "text": "Nas zonas de coexistência."
+   }
+  ],
+  "image": "data/theory/images/de6c7d78fb9cdafe.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "3ccd2d615624",
+  "text": "Se não moderar a velocidade numa descida de inclinação acentuada, pratico alguma infracção ao Código da Estrada?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/de872a68eee7fbb6.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "285539a2ce4b",
+  "text": "Para além dos peões que já transitam na via pública, devo estar atento às casas que marginam este local. Assim:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O mais seguro é inverter o sentido de marcha."
+   },
+   {
+    "key": "b",
+    "text": "Devo parar."
+   },
+   {
+    "key": "c",
+    "text": "Devo transitar com velocidade bastante moderada."
+   }
+  ],
+  "image": "data/theory/images/def150df7956e877.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping",
+   "vulnerable_users",
+   "law_fines"
+  ]
+ },
+ {
+  "id": "9237ac1a2fe6",
+  "text": "No transporte de mercadorias, nomeadamente em relação à disposição da carga, deve atender-se a que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Fique devidamente assegurado o equilíbrio do veículo, parado ou em marcha;"
+   },
+   {
+    "key": "b",
+    "text": "Unicamente fique assegurado o equilíbrio do veículo em marcha;"
+   },
+   {
+    "key": "c",
+    "text": "O veículo consiga atingir a velocidade de, pelo menos, 100 Km/h."
+   }
+  ],
+  "image": "data/theory/images/def4f2af0c6eddfb.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "dabe342d01d6",
+  "text": "Neste local é proibido:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Circular com os máximos."
+   },
+   {
+    "key": "b",
+    "text": "Circular a menos de 60 km/h."
+   },
+   {
+    "key": "c",
+    "text": "Fazer marcha atrás."
+   }
+  ],
+  "image": "data/theory/images/def70ea3130ab1b7.jpeg",
+  "topics": [
+   "speed",
+   "lights"
+  ]
+ },
+ {
+  "id": "503b955bfa4c",
+  "text": "A parte mecânica do veículo tem influência na condução?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque a forma como se conduz um veículo, nada tem a ver com seu funcionamento."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque um funcionamento incorrecto do veículo pode influenciar de forma negativa a minha condução."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas se eu pretender atingir «grandes velocidades»."
+   }
+  ],
+  "image": "data/theory/images/e055e460028c1fb9.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "ff4922e0db53",
+  "text": "A visibilidade condiciona a velocidade a que o veículo deve circular.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/e1dbbabbb46973cf.jpeg",
+  "topics": [
+   "speed",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "f0b6a5b49dde",
+  "text": "A velocidade deve ser tida em consideração na condução nocturna.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/e1dbbabbb46973cf.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "056d1acbd96f",
+  "text": "Posso seguir sempre nesta via de trânsito?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se for a velocidade elevada."
+   },
+   {
+    "key": "b",
+    "text": "Não, apenas pelo tempo necessário para ultrapassar."
+   }
+  ],
+  "image": "data/theory/images/e4d4abfa5f6cf18c.jpeg",
+  "topics": [
+   "speed",
+   "overtaking"
+  ]
+ },
+ {
+  "id": "5f44ef89b45f",
+  "text": "Neste local devo moderar a velocidade porque o pavimento tem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Uma lomba."
+   },
+   {
+    "key": "b",
+    "text": "Uma deformação côncava."
+   },
+   {
+    "key": "c",
+    "text": "Uma deformação côncava ou uma lomba."
+   }
+  ],
+  "image": "data/theory/images/e5000af4e7de375e.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "ed8ae98aaf19",
+  "text": "Devo buzinar, para advertir o peão da minha presença?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque o peão não circula correctamente."
+   },
+   {
+    "key": "b",
+    "text": "Não, devo reduzir a velocidade e aguardar a passagem do peão."
+   },
+   {
+    "key": "c",
+    "text": "Não, é sempre proibido buzinar dentro das localidades."
+   }
+  ],
+  "image": "data/theory/images/e55a521f88b59c4f.jpeg",
+  "topics": [
+   "speed",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "95784d003756",
+  "text": "Nesta situação, o que acontece se aumentar significativamente a velocidade?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Fico com mais tempo para tomar uma decisão e agir com segurança."
+   },
+   {
+    "key": "b",
+    "text": "Aumento significativamente o tempo de reacção."
+   },
+   {
+    "key": "c",
+    "text": "Necessito de menos espaço para parar em segurança."
+   },
+   {
+    "key": "d",
+    "text": "Disponho de menos tempo para recolher e tratar a informação."
+   }
+  ],
+  "image": "data/theory/images/e6a600c287d59fce.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "61948dee05a6",
+  "text": "A distância de segurança entre veículos em marcha depende:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas se circulam em auto-estrada."
+   },
+   {
+    "key": "b",
+    "text": "Sempre da velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Apenas da pressa do condutor."
+   }
+  ],
+  "image": "data/theory/images/e71b000ef21cda92.jpeg",
+  "topics": [
+   "speed",
+   "motorway",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "ac376d6825c4",
+  "text": "Se o condutor que transita à minha frente, diminuir a velocidade, a distância de segurança:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumenta."
+   },
+   {
+    "key": "b",
+    "text": "Não se altera."
+   },
+   {
+    "key": "c",
+    "text": "Diminui."
+   }
+  ],
+  "image": "data/theory/images/e71b000ef21cda92.jpeg",
+  "topics": [
+   "speed",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "24e00e65f946",
+  "text": "O condutor do veículo de duas rodas circula legalmente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque circula em cima do passeio."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que circule a uma velocidade lenta."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque o seu veículo tem dimensões reduzidas."
+   }
+  ],
+  "image": "data/theory/images/e93dc1aa8209a5bd.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "6b917a6f8df3",
+  "text": "Neste local:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sou obrigado a circular a 40 km/h."
+   },
+   {
+    "key": "b",
+    "text": "Posso transitar a 40 km/h."
+   },
+   {
+    "key": "c",
+    "text": "Não posso transitar a 40 km/h."
+   }
+  ],
+  "image": "data/theory/images/e94106254c7ca0c9.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "156cb0e70400",
+  "text": "A que velocidade devo fazer marcha atrás?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Lentamente e com precauções."
+   },
+   {
+    "key": "b",
+    "text": "Nunca a mais de 10 Km/h."
+   },
+   {
+    "key": "c",
+    "text": "O mais rápido possível."
+   }
+  ],
+  "image": "data/theory/images/e97a2d03c702cc42.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "2d4c90843531",
+  "text": "Quando o pavimento é irregular:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A velocidade deve ser maior."
+   },
+   {
+    "key": "b",
+    "text": "A velocidade não deve ser alterada."
+   },
+   {
+    "key": "c",
+    "text": "A velocidade deve ser menor."
+   }
+  ],
+  "image": "data/theory/images/ea2e5266b6750cd4.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "093fb0424873",
+  "text": "As características do pavimento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Condicionam a velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Não influenciam a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Apenas influenciam a velocidade, quando em auto-estrada."
+   }
+  ],
+  "image": "data/theory/images/ea2e5266b6750cd4.jpeg",
+  "topics": [
+   "speed",
+   "motorway"
+  ]
+ },
+ {
+  "id": "1395fb596b25",
+  "text": "Quando a aderência ao piso é menor, a velocidade:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Deve aumentar."
+   },
+   {
+    "key": "b",
+    "text": "Deve diminuir."
+   },
+   {
+    "key": "c",
+    "text": "Não deve sofrer qualquer alteração."
+   }
+  ],
+  "image": "data/theory/images/ea2e5266b6750cd4.jpeg",
+  "topics": [
+   "speed",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "306c152f0689",
+  "text": "Neste troço de via é obrigatório:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Circular com as luzes de presença acesas."
+   },
+   {
+    "key": "b",
+    "text": "Circular com a 3ª velocidade engatada."
+   },
+   {
+    "key": "c",
+    "text": "Circular a velocidade especialmente moderada."
+   }
+  ],
+  "image": "data/theory/images/ebfb2a9aa9b16ad9.jpeg",
+  "topics": [
+   "speed",
+   "lights"
+  ]
+ },
+ {
+  "id": "6e1d77abc762",
+  "text": "Ao transitar neste troço de via devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Circular junto ao eixo da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Circular pelas bermas."
+   },
+   {
+    "key": "c",
+    "text": "Circular a velocidade moderada."
+   }
+  ],
+  "image": "data/theory/images/ebfb2a9aa9b16ad9.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "5b31d148fa51",
+  "text": "Neste local devo circular a velocidade especialmente moderada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Porque me aproximo de uma curva de visibilidade reduzida."
+   },
+   {
+    "key": "b",
+    "text": "Porque a via se encontra em mau estado de conservação."
+   },
+   {
+    "key": "c",
+    "text": "Porque a via não está sinalizada."
+   }
+  ],
+  "image": "data/theory/images/ebfb2a9aa9b16ad9.jpeg",
+  "topics": [
+   "speed",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "f420dba7adb5",
+  "text": "O piso está molhado. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mudar para a via da esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Aumentar um pouco a velocidade para que a distância de paragem diminua."
+   },
+   {
+    "key": "c",
+    "text": "Adequar a velocidade à visibilidade e intensidade do tráfego."
+   }
+  ],
+  "image": "data/theory/images/ed8e40958749568f.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "d5d8b9d7cac6",
+  "text": "Quando a aderência ao piso é menor a distância de paragem aumenta. Logo devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminuir a velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Manter a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Aumentar a velocidade."
+   }
+  ],
+  "image": "data/theory/images/ed8e40958749568f.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "f2502e9edbe7",
+  "text": "Neste momento, o piso está escorregadio, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ligar as luzes de cruzamento."
+   },
+   {
+    "key": "b",
+    "text": "Aumentar a distância de segurança, adaptando a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Diminuir a distância de segurança, moderando a velocidade."
+   }
+  ],
+  "image": "data/theory/images/ed8e40958749568f.jpeg",
+  "topics": [
+   "speed",
+   "roundabouts_junctions",
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "03c6484ccd9a",
+  "text": "Neste local o vento é intenso. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Segurar firmemente o guiador."
+   },
+   {
+    "key": "b",
+    "text": "Aumentar a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Circular a velocidade moderada."
+   }
+  ],
+  "image": "data/theory/images/ef0497b71c6d2895.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "ea3ca8e6b63c",
+  "text": "Na via de trânsito em que circulo, a velocidade mínima permitida é de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "60 km/h."
+   },
+   {
+    "key": "b",
+    "text": "90 km/h."
+   },
+   {
+    "key": "c",
+    "text": "120 km/h."
+   }
+  ],
+  "image": "data/theory/images/ef09177ddbfea773.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "0fc3d47fab88",
+  "text": "Ao prever o comportamento do peão:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pratico uma condução defensiva."
+   },
+   {
+    "key": "b",
+    "text": "Sou um condutor precipitado."
+   },
+   {
+    "key": "c",
+    "text": "Embaraço o trânsito, porque posso ter a necessidade de reduzir a velocidade."
+   }
+  ],
+  "image": "data/theory/images/f182559308646f90.jpeg",
+  "topics": [
+   "speed",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "69cb5aa6e1f9",
+  "text": "Nesta situação, uma das precauções que devo tomar, é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Contornar o peão, aumentando um pouco a velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Adaptar a velocidade à presença do peão."
+   },
+   {
+    "key": "c",
+    "text": "Aumentar um pouco a velocidade, para que o peão se desvie."
+   }
+  ],
+  "image": "data/theory/images/f29a4ac92c12d863.jpeg",
+  "topics": [
+   "speed",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "9be57d5f6cf7",
+  "text": "Na presença de peões:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo transitar com velocidade reduzida."
+   },
+   {
+    "key": "b",
+    "text": "Devo evitar alterar a velocidade, para não assustar o peão."
+   },
+   {
+    "key": "c",
+    "text": "Devo aumentar sempre a velocidade, para que o peão não se coloque à minha frente."
+   }
+  ],
+  "image": "data/theory/images/f29a4ac92c12d863.jpeg",
+  "topics": [
+   "speed",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "37f24d94bd88",
+  "text": "Quando a aderência ao piso é menor devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Travar."
+   },
+   {
+    "key": "b",
+    "text": "Moderar a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Aumentar a velocidade."
+   }
+  ],
+  "image": "data/theory/images/f380946be586fb2d.jpeg",
+  "topics": [
+   "speed",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "c1667425697e",
+  "text": "Nesta situação em que o piso apresenta fraca aderência, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Moderar a velocidade, porque nestas condições a distância de travagem diminui."
+   },
+   {
+    "key": "b",
+    "text": "Moderar a velocidade, porque nestas condições a distância de travagem aumenta."
+   },
+   {
+    "key": "c",
+    "text": "Manter a velocidade, porque nestas condições a distância de paragem diminui."
+   }
+  ],
+  "image": "data/theory/images/f380946be586fb2d.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "eb7b6e3e25d9",
+  "text": "O condutor deve regular a velocidade:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Atendendo à presença de utilizadores vulneráveis"
+   },
+   {
+    "key": "b",
+    "text": "Atendendo somente à intensidade do trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Atendendo somente à carga transportada no veículo."
+   }
+  ],
+  "image": "data/theory/images/f49b12cef411bd62.jpeg",
+  "topics": [
+   "speed",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "790f4f12c641",
+  "text": "Fora das localidades, qual é a velocidade mínima permitida para um automóvel ligeiro de passageiros?",
+  "options": [
+   {
+    "key": "a",
+    "text": "50 km/h."
+   },
+   {
+    "key": "b",
+    "text": "Aquela que permita ao condutor agir em segurança, não provocando embaraço no trânsito."
+   },
+   {
+    "key": "c",
+    "text": "40 km/h, independentemente das condições da via."
+   }
+  ],
+  "image": "data/theory/images/f56018da24e1569b.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "2337b355cb4d",
+  "text": "Podem ser fixados limites de velocidade inferiores ou superiores aos estabelecidos no Código da Estrada?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre que a intensidade do trânsito ou as características da via aconselharem."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/f6182181a6b9fc58.jpeg",
+  "topics": [
+   "speed",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "0725618df8ab",
+  "text": "Nesta situação, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Manter a velocidade, buzinando constantemente."
+   },
+   {
+    "key": "b",
+    "text": "Reduzir a velocidade e estar especialmente atento."
+   },
+   {
+    "key": "c",
+    "text": "Contornar a bola pelo lado esquerdo."
+   }
+  ],
+  "image": "data/theory/images/f65fa68de19745be.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "630ab6b6644e",
+  "text": "Nesta situação, se o veículo que transita à minha frente diminuir a velocidade e eu não alterar a velocidade do meu veículo, a distância de segurança:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminui."
+   },
+   {
+    "key": "b",
+    "text": "Aumenta."
+   },
+   {
+    "key": "c",
+    "text": "Não se altera."
+   }
+  ],
+  "image": "data/theory/images/f69c6bb47f802cf9.jpeg",
+  "topics": [
+   "speed",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "3da5c7b36a8f",
+  "text": "Neste local é proibido:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Circular a mais de 90 km/h."
+   },
+   {
+    "key": "b",
+    "text": "Circular a menos de 60 km/h."
+   },
+   {
+    "key": "c",
+    "text": "Parar."
+   }
+  ],
+  "image": "data/theory/images/f76beb9b2c791462.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "7548a4de4cc7",
+  "text": "Neste local devo moderar a velocidade, porque me aproximo de uma área de serviço.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/f86ef0e6540f0e32.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "cd283bbb2970",
+  "text": "Nas auto-estradas, qual é o limite mínimo de velocidade?",
+  "options": [
+   {
+    "key": "a",
+    "text": "30 km/h."
+   },
+   {
+    "key": "b",
+    "text": "40 km/h"
+   },
+   {
+    "key": "c",
+    "text": "50 km/h"
+   }
+  ],
+  "image": "data/theory/images/f86ef0e6540f0e32.jpeg",
+  "topics": [
+   "speed",
+   "motorway"
+  ]
+ },
+ {
+  "id": "54c643a9fbf6",
+  "text": "A velocidade é condicionada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pelo tempo de reacção."
+   },
+   {
+    "key": "b",
+    "text": "Pelo tipo de via em que circulo."
+   },
+   {
+    "key": "c",
+    "text": "Pela aproximação, neste caso, da área de serviço."
+   }
+  ],
+  "image": "data/theory/images/f86ef0e6540f0e32.jpeg",
+  "topics": [
+   "speed",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "72500204501d",
+  "text": "Para contornar os veículos imobilizados devo estar especialmente atento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ao limite de velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Ao comportamento dos outros utentes."
+   },
+   {
+    "key": "c",
+    "text": "Apenas aos veículos que me ultrapassam."
+   }
+  ],
+  "image": "data/theory/images/f8c0bab0a0bd69a0.jpeg",
+  "topics": [
+   "speed",
+   "overtaking"
+  ]
+ },
+ {
+  "id": "f130207cb608",
+  "text": "A marcha atrás é uma manobra de recurso, que não deve ser executada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Nas vias de sentido único."
+   },
+   {
+    "key": "b",
+    "text": "A uma velocidade reduzida."
+   },
+   {
+    "key": "c",
+    "text": "Nos locais com muita intensidade de trânsito."
+   }
+  ],
+  "image": "data/theory/images/f95b64a98a5bc8b7.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "3e52c20bfe1e",
+  "text": "Nos locais de visibilidade reduzida, o condutor deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Moderar a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Inverter o sentido de marcha."
+   }
+  ],
+  "image": "data/theory/images/f992a145dca7f625.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "0ab1e047da66",
+  "text": "Neste local, conduzo com segurança se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Adaptar a velocidade e atender às marcas no pavimento."
+   },
+   {
+    "key": "b",
+    "text": "Parar."
+   },
+   {
+    "key": "c",
+    "text": "Inverter o sentido de marcha."
+   }
+  ],
+  "image": "data/theory/images/f992a145dca7f625.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping"
+  ]
+ }
+]

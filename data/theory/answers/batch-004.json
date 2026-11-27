@@ -1,0 +1,602 @@
+{
+ "0ccfec813890": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A marcha atrás é proibida nas pontes, passagens de nível e túneis, independentemente da largura ou do trânsito.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "2bed0473c257": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Com a aprovação na inspeção periódica é emitida a ficha de inspeção e a respetiva vinheta.",
+  "legal_reference": null
+ },
+ "00d091f9dbae": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "As inspeções periódicas obrigatórias são feitas em centros de inspeção próprios, por entidades licenciadas para esse fim, e não em oficinas.",
+  "legal_reference": null
+ },
+ "9dd7a98f6fca": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Os centros de inspeção prestam serviço ao público e, por isso, são obrigados a ter livro de reclamações.",
+  "legal_reference": null
+ },
+ "89f55f552cc9": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "As inspeções periódicas são realizadas em centros de inspeção privados, devidamente licenciados para o efeito.",
+  "legal_reference": null
+ },
+ "904b9408a0dd": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "A reprovação por deficiência do tipo 2 dá lugar à emissão de uma vinheta vermelha, que obriga a reinspeção dentro do prazo fixado.",
+  "legal_reference": null
+ },
+ "745b3af4586e": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Um veículo reprovado deve apresentar-se a reinspeção no prazo máximo de 30 dias.",
+  "legal_reference": null
+ },
+ "d4c722c25b1a": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "A reinspeção deve ser feita no mesmo centro onde se realizou a inspeção que reprovou o veículo.",
+  "legal_reference": null
+ },
+ "555d6d77f9fc": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Via com várias vias de trânsito, grande intensidade de trânsito e setas de seleção que só permitem seguir em frente ou virar à direita: a inversão do sentido de marcha não é permitida.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "b0fa90070b1b": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A seta marcada na via da direita indica que dela se pode seguir em frente ou virar à direita.",
+  "legal_reference": "RST art. 63.º, marca M15"
+ },
+ "c8ea87a12d82": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "É uma curva de visibilidade reduzida, com linha contínua; aqui é proibido inverter o sentido de marcha.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "f35544c27b89": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Se o exame das categorias AM, A1, A2 ou A for feito em veículo de três rodas ou triciclo, o respetivo código de restrição fica registado no título de condução.",
+  "legal_reference": "RHLC art. 6.º"
+ },
+ "fe235921d5c0": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O transporte de carga só é permitido se não puser em perigo ou embaraçar os outros utentes nem danificar pavimentos, instalações, obras de arte e imóveis marginais.",
+  "legal_reference": "CE art. 56.º"
+ },
+ "b2c2b03e19e4": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "É proibido o trânsito de veículos carregados de forma a poderem danificar o pavimento, mesmo que não causem perigo.",
+  "legal_reference": "CE art. 56.º"
+ },
+ "fffae7b75964": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A inversão do sentido de marcha é sempre proibida nas lombas, por falta de visibilidade.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "a3de5baaeaa4": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "A carga deve ser distribuída entre os eixos, da frente para a retaguarda, para manter o equilíbrio e não sobrecarregar o eixo traseiro.",
+  "legal_reference": null
+ },
+ "a40648a0418f": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Chuva, gelo ou nevoeiro reduzem a aderência e a visibilidade, o que aumenta a distância de travagem.",
+  "legal_reference": null
+ },
+ "9914d16d4901": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Havendo duas vias de trânsito no mesmo sentido, circula-se pela via mais à direita, salvo para ultrapassar ou mudar de direção.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "bb4589ca08ba": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "A regra geral mantém-se: circula-se pelo lado direito da faixa de rodagem, adaptando a velocidade ao mau estado do piso.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "edc690579ddc": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A carga não pode constituir perigo ou embaraço para os outros utentes da via.",
+  "legal_reference": "CE art. 56.º"
+ },
+ "84951076582f": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O sinal adverte para o perigo de projeção de gravilha.",
+  "legal_reference": "RST art. 19.º, sinal A6"
+ },
+ "ce58f0adc6ed": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Na cabina avançada o condutor fica sobre o eixo dianteiro, sobrando mais comprimento para a caixa de carga com a mesma distância entre eixos.",
+  "legal_reference": null
+ },
+ "b26ccaaedda4": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Todo o veículo ou animal que circule na via pública deve ter condutor, salvo as exceções previstas no Código.",
+  "legal_reference": "CE art. 11.º"
+ },
+ "12755ab28b44": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Com os braços estendidos na horizontal, o agente manda parar o trânsito que vem de frente e da retaguarda.",
+  "legal_reference": "RST art. 103.º"
+ },
+ "52ee402b1a15": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A inspeção periódica pode ser feita em qualquer centro de inspeção acreditado, não necessariamente na área de residência.",
+  "legal_reference": null
+ },
+ "82fcb1a31a42": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Um veículo reprovado deve apresentar-se a reinspeção no prazo máximo de 30 dias.",
+  "legal_reference": null
+ },
+ "db827649c566": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "São ligeiros apenas os veículos com peso bruto até 3500 kg; com 4500 kg é pesado.",
+  "legal_reference": "CE art. 106.º"
+ },
+ "c8b74b059874": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Os automóveis ligeiros modernos usam estrutura monobloco, em que a carroçaria faz também de quadro.",
+  "legal_reference": null
+ },
+ "de5c1deeee0d": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O estado emocional (stress, ansiedade, cansaço) afeta a atenção e as decisões ao volante.",
+  "legal_reference": null
+ },
+ "40c657da73e2": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "A imagem mostra uma autoestrada: via destinada a trânsito rápido, com faixas de rodagem fisicamente separadas e sinalizada como tal.",
+  "legal_reference": null
+ },
+ "a07a52675d13": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A forma de conduzir (acelerações, travagens bruscas, uso da embraiagem) influencia o desgaste e a manutenção do veículo.",
+  "legal_reference": null
+ },
+ "60a245319fd9": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Um veículo bem mantido consome menos e polui menos, protegendo o ambiente.",
+  "legal_reference": null
+ },
+ "736d9369735e": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As decisões do condutor dependem da informação que recolhe do ambiente rodoviário.",
+  "legal_reference": null
+ },
+ "a274063856a7": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A recolha de informação é uma das etapas mais importantes da condução, pois é a base das decisões.",
+  "legal_reference": null
+ },
+ "9dd35b97762d": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Curva de visibilidade reduzida com linha contínua: é proibido inverter o sentido de marcha.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "7c09f77b5d0a": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "O veículo que segue atrás circula demasiado próximo, sem guardar a distância de segurança.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "45c068502328": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "Não respeitar a distância de segurança em relação ao veículo da frente constitui contraordenação.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "28dee84c5a4b": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "É no silencioso que as ondas sonoras são absorvidas e o ruído reduzido para níveis legais.",
+  "legal_reference": null
+ },
+ "dc21f6e6a6a1": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Quem faculta o veículo a pessoa sob influência de álcool também é responsável pelas infrações cometidas.",
+  "legal_reference": "CE art. 135.º"
+ },
+ "3f65e96329de": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Quem inicia a marcha deve ceder a passagem a quem já circula; a regra da direita não se aplica aqui.",
+  "legal_reference": "CE art. 12.º"
+ },
+ "ffeacefa0c21": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Além de sinalizar, quem inicia a marcha deve tomar as precauções necessárias e só avançar quando não houver perigo para os outros.",
+  "legal_reference": "CE art. 12.º"
+ },
+ "19bac8563480": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O chassis deve ser lavado periodicamente para remover lama e incrustações corrosivas.",
+  "legal_reference": null
+ },
+ "9ca28105f375": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A recolha de informação é uma etapa fundamental para uma condução segura.",
+  "legal_reference": null
+ },
+ "129c36b6be2e": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O painel de instrumentos varia de veículo para veículo e o condutor deve conhecê-lo.",
+  "legal_reference": null
+ },
+ "d508a83442d3": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "[verificar] O condutor que vem de frente, se mudar de direção para a sua esquerda, corta a trajetória de quem segue em frente e deve ceder-lhe passagem.",
+  "legal_reference": "CE art. 35.º"
+ },
+ "1362558c3abf": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Além da intensidade de trânsito, também lombas, curvas, pontes, túneis, falta de visibilidade e largura da via impedem a manobra.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "ae4227b4ad9a": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Rua estreita e de visibilidade reduzida: a via é inapropriada à marcha atrás, que aqui é proibida.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "8d1f7a0e389b": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "A largura e a visibilidade do local tornam-no inapropriado à inversão do sentido de marcha.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "07f4324a2d78": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Os refletores à retaguarda são vermelhos; é proibido usar refletor branco virado para trás.",
+  "legal_reference": "CE art. 59.º"
+ },
+ "0c2ac861ebc8": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Os agentes de fiscalização podem verificar também o estado de conservação do veículo, não só os documentos.",
+  "legal_reference": null
+ },
+ "055c6fa4e7ba": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Há um obstáculo sinalizado na minha via; para mudar de via tenho de esperar que a passagem esteja livre ou que me cedam a passagem, sem causar perigo ou embaraço.",
+  "legal_reference": "CE art. 35.º"
+ },
+ "bef996d970bc": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "A ambulância assinala a marcha de urgência com os avisadores ligados, por isso tem prioridade e deve avançar; os outros condutores cedem-lhe a passagem.",
+  "legal_reference": null
+ },
+ "cc848573906d": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "O equipamento identificador da portagem eletrónica fica associado a um determinado veículo, seja quem for o condutor.",
+  "legal_reference": null
+ },
+ "bb95d5cf16be": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O efeito do álcool varia com o peso, a idade, o sexo, o estado de saúde e outros fatores.",
+  "legal_reference": null
+ },
+ "60623839b9d0": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Dentro das localidades usa-se a via mais conveniente ao destino; para seguir em frente mantém-se a via em que se circula, sem entrar na via reservada a autocarros.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "144edc941c69": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "O titular do documento do veículo responde pelas infrações relativas às condições de admissão do veículo ao trânsito, mesmo sem o conduzir.",
+  "legal_reference": "CE art. 135.º"
+ },
+ "4acb992c60bf": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Dentro das localidades deve usar-se a via de trânsito mais conveniente ao destino, não obrigatoriamente a da direita.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "1c72a463057f": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A linha contínua (M1) proíbe pisá-la ou transpô-la e obriga a circular à sua direita quando separa sentidos.",
+  "legal_reference": "RST art. 60.º, marca M1"
+ },
+ "ad45a56daded": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "A gravilha solta reduz a aderência, o que afeta a estabilidade, sobretudo de um veículo de duas rodas.",
+  "legal_reference": "RST art. 19.º, sinal A6"
+ },
+ "f5cd884af1e0": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Para a carga ficar bem distribuída, o seu centro de gravidade deve ficar no centro da caixa de carga.",
+  "legal_reference": null
+ },
+ "6adfd18481e5": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O camião está imobilizado atravessado na faixa de rodagem, a impedir o trânsito; não procede corretamente, seja qual for o tipo de veículo.",
+  "legal_reference": null
+ },
+ "c3cc229a5476": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Dentro das localidades só se podem usar sinais sonoros em caso de perigo iminente.",
+  "legal_reference": "CE art. 22.º"
+ },
+ "24d23dd6923b": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O veículo em missão urgente, com os avisadores luminosos ligados, tem prioridade de passagem.",
+  "legal_reference": null
+ },
+ "67e699d8e73b": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "[verificar] Embora o sinal B6 me dê prioridade no estreitamento, o outro veículo já está a atravessar a ponte; devo aguardar que saia para evitar o acidente.",
+  "legal_reference": "RST art. 21.º, sinal B6"
+ },
+ "2c148e9d2af8": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "[verificar] O condutor em sentido contrário entrou na ponte quando ela estava livre; não comete infração por já estar a terminar a passagem.",
+  "legal_reference": "RST art. 21.º, sinal B5"
+ },
+ "979f314c18be": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Um condutor previsível, que sinaliza e não surpreende os outros, contribui para a segurança.",
+  "legal_reference": null
+ },
+ "fcba72ffbf7f": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Na condução defensiva o condutor está disposto a abdicar dos seus direitos em benefício da segurança.",
+  "legal_reference": null
+ },
+ "10b2d27f999d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É uma autoestrada, onde é sempre proibido inverter o sentido de marcha.",
+  "legal_reference": "CE art. 72.º"
+ },
+ "81f7671c76f5": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O sinal STOP obriga a parar antes de entrar na intersecção e a ceder a passagem.",
+  "legal_reference": "RST art. 21.º, sinal B2"
+ },
+ "542d02b9f064": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O condutor deve contribuir para evitar a degradação do ambiente, com uma condução e manutenção adequadas.",
+  "legal_reference": null
+ },
+ "d94d966a6429": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É proibido o trânsito de veículos a motor que emitam fumos acima do fixado em regulamento; o veículo tem de ser reparado.",
+  "legal_reference": "CE art. 79.º"
+ },
+ "7a5b06bb11ec": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O gás (GPL ou gás natural) é o menos poluente das opções apresentadas.",
+  "legal_reference": null
+ },
+ "7c0aa8d719e9": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Repouso é o período ininterrupto em que o condutor pode dispor livremente do seu tempo.",
+  "legal_reference": null
+ },
+ "70fa31812499": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A pausa é o período usado exclusivamente para recuperação, sem condução nem outros trabalhos.",
+  "legal_reference": null
+ },
+ "16acb8434e51": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A pausa destina-se exclusivamente à recuperação do condutor.",
+  "legal_reference": null
+ },
+ "f98952a8c846": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Em vias urbanas com trânsito intenso o ambiente rodoviário muda depressa e exige atenção constante.",
+  "legal_reference": null
+ },
+ "2ff48996e7ed": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A marcha atrás só é permitida como manobra auxiliar ou de recurso, lentamente e no menor trajeto possível.",
+  "legal_reference": "CE art. 46.º"
+ },
+ "ccde90f13ad1": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A segurança deve ser um dos objetivos principais da circulação rodoviária.",
+  "legal_reference": null
+ },
+ "5a63f5e25a13": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A luz amarela fixa indica a transição do verde para o vermelho e proíbe entrar, salvo se já não for possível parar em segurança.",
+  "legal_reference": "RST art. 69.º"
+ },
+ "b458b48ff621": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O chassis deve ser lavado regularmente e protegido com produtos de base parafínica contra a corrosão.",
+  "legal_reference": null
+ },
+ "40ed9368e99c": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Os ligeiros têm lotação não superior a nove lugares, incluindo o do condutor.",
+  "legal_reference": "CE art. 106.º"
+ },
+ "e45c4c309228": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É proibido transportar pessoas em número superior à lotação do veículo.",
+  "legal_reference": "CE art. 54.º"
+ },
+ "17995345c77d": {
+  "answer": "c",
+  "confidence": 0.55,
+  "explanation": "Dentro das localidades pode mudar-se de via para ultrapassar, depois de sinalizar e tomar as devidas precauções.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "928901c5c1b8": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Os veículos de duas rodas são instáveis e podem desequilibrar-se ou desviar-se de repente, por isso exigem atenção especial.",
+  "legal_reference": null
+ },
+ "a5c318e1f335": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "[verificar] O Código prevê a proibição temporária da circulação de certos veículos em circunstâncias anormais de trânsito e o condicionamento temporário ou permanente; o artigo chama-se proibição temporária ou permanente.",
+  "legal_reference": "CE art. 10.º"
+ },
+ "3539e258f1c8": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A atitude dos condutores (respeito, prudência, risco) influencia diretamente a segurança rodoviária.",
+  "legal_reference": null
+ },
+ "836c08485987": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O fator humano é a principal causa dos acidentes rodoviários.",
+  "legal_reference": null
+ },
+ "1384c638e176": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Como regra geral, circula-se pelo lado direito da faixa de rodagem.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "0b4dd14b841b": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "[verificar] O sinal avisa de um cruzamento, mas a via é reta e com boa visibilidade e pouco trânsito; a inversão não está proibida, desde que feita sem perigo.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "4bf51d84657f": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Uma boa distribuição da mercadoria é essencial para o equilíbrio do veículo.",
+  "legal_reference": null
+ },
+ "7c6ef2be11ae": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A carga deve ser distribuída de forma a garantir o equilíbrio do veículo, parado e em marcha.",
+  "legal_reference": null
+ },
+ "3010d20d3d60": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O transporte de matérias perigosas (como as garrafas de gás) exige sempre cuidados especiais, seja qual for o veículo.",
+  "legal_reference": null
+ },
+ "7340d71a0fa7": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O sinal avisa da existência de lombas; nas lombas é proibido inverter o sentido de marcha.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "da9b33b28939": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os veículos só podem circular nas bermas quando o acesso a prédios o exija; o tamanho do veículo não o permite.",
+  "legal_reference": "CE art. 17.º"
+ },
+ "783a817eff5f": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "A pré-carga regula-se rodando o aro roscado que fixa a mola ao corpo do amortecedor.",
+  "legal_reference": null
+ },
+ "1d6e263dca22": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os animais conduzidos na via pública estão sujeitos às regras do Código da Estrada.",
+  "legal_reference": "CE art. 97.º"
+ },
+ "3a5422dca288": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "O ciclista apresenta-se pela minha direita e passa primeiro, depois avanço eu; o condutor de tração animal cede a passagem aos veículos a motor e avança em terceiro.",
+  "legal_reference": "CE art. 32.º"
+ },
+ "60ea93adc342": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Numa curva a aderência e a visibilidade são menores, por isso o veículo deve ser manobrado com mais cuidado e velocidade adequada.",
+  "legal_reference": null
+ },
+ "7ef741573344": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Havendo lugar na via da direita, o veículo da frente deve circular pela via mais à direita; só pode usar a da esquerda para ultrapassar.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "6e9b000b1bf5": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "É uma autoestrada, onde a marcha atrás é sempre proibida.",
+  "legal_reference": "CE art. 72.º"
+ }
+}

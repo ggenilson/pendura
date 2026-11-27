@@ -1,0 +1,2169 @@
+[
+ {
+  "id": "b0ddd032e91c",
+  "text": "Um dos efeitos da fadiga na condução é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O aumento do tempo de reacção."
+   },
+   {
+    "key": "b",
+    "text": "O aumento da capacidade de atenção."
+   },
+   {
+    "key": "c",
+    "text": "A redução do tempo de reacção."
+   }
+  ],
+  "image": "data/theory/images/a5dcada96e0bb434.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "d32b382f19f1",
+  "text": "Numa viagem longa, para evitar a fadiga, o melhor é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Fumar e ouvir música muito alto."
+   },
+   {
+    "key": "b",
+    "text": "Parar, sair do veículo e descansar."
+   },
+   {
+    "key": "c",
+    "text": "Aumentar a velocidade."
+   }
+  ],
+  "image": "data/theory/images/a5dcada96e0bb434.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "8a9ff97ff6ac",
+  "text": "Um dos efeitos da fadiga na condução traduz-se na diminuição:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Da rapidez dos reflexos."
+   },
+   {
+    "key": "b",
+    "text": "Do tempo de reacção."
+   },
+   {
+    "key": "c",
+    "text": "Da distância de paragem."
+   }
+  ],
+  "image": "data/theory/images/a5dcada96e0bb434.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "951d521ba6f2",
+  "text": "A fadiga na condução pode ter como consequência:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Maior rapidez dos reflexos."
+   },
+   {
+    "key": "b",
+    "text": "Diminuição do tempo de reacção."
+   },
+   {
+    "key": "c",
+    "text": "Diminuição da vigilância em relação ao meio envolvente."
+   }
+  ],
+  "image": "data/theory/images/a5dcada96e0bb434.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "528639556038",
+  "text": "Durante uma viagem longa, como pode um condutor evitar a fadiga?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ingerir uma pequena quantidade de uma substância excitante."
+   },
+   {
+    "key": "b",
+    "text": "Beber café."
+   },
+   {
+    "key": "c",
+    "text": "Fazer paragens para relaxar o corpo e desentorpecer as pernas."
+   }
+  ],
+  "image": "data/theory/images/a5dcada96e0bb434.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "7d85401b71a9",
+  "text": "Um dos efeitos do cansaço na condução, é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A diminuição do tempo de reacção."
+   },
+   {
+    "key": "b",
+    "text": "O aumento do tempo de reacção."
+   },
+   {
+    "key": "c",
+    "text": "O aumento da capacidade de reacção."
+   }
+  ],
+  "image": "data/theory/images/a5dcada96e0bb434.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "c74ac76fc43e",
+  "text": "A ingestão de alguns medicamentos pode ser tão perigosa para a condução como o álcool.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/a79747923cf62184.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "fceac3b88823",
+  "text": "Os condutores devem sempre informar-se acerca da possível influência de alguns medicamentos na condução.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/a79747923cf62184.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "f058d420f6c9",
+  "text": "A ingestão de certo tipo de medicamentos não é conciliável com o exercício da condução.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/a79747923cf62184.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "0920972bcbf8",
+  "text": "Considera-se sob a influência do álcool o condutor que apresente uma taxa de álcool, igual ou superior a:",
+  "options": [
+   {
+    "key": "a",
+    "text": "0,3 g/l."
+   },
+   {
+    "key": "b",
+    "text": "0,4 g/l."
+   },
+   {
+    "key": "c",
+    "text": "0,5 g/l."
+   }
+  ],
+  "image": "data/theory/images/abddc9621a67aba1.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "2b9eb9fad707",
+  "text": "Considera-se crime a condução com uma taxa de álcool, igual ou superior a:",
+  "options": [
+   {
+    "key": "a",
+    "text": "0,5 g/l."
+   },
+   {
+    "key": "b",
+    "text": "0,8 g/l."
+   },
+   {
+    "key": "c",
+    "text": "1,2 g/l."
+   }
+  ],
+  "image": "data/theory/images/abddc9621a67aba1.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "6688b876c0dc",
+  "text": "A condução com uma taxa de álcool, igual ou superior a 0,8 g/l, é considerada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Contra-ordenação grave."
+   },
+   {
+    "key": "b",
+    "text": "Contra-ordenação muito grave."
+   },
+   {
+    "key": "c",
+    "text": "Crime."
+   }
+  ],
+  "image": "data/theory/images/abddc9621a67aba1.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "54059f9bb2cc",
+  "text": "A condução sob influência do álcool é um factor negativo para o correcto desempenho da tarefa da condução.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/af882ede772e254c.png",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "ef953da11830",
+  "text": "Conduzir sob a influência do álcool:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminui a capacidade de recolher informação."
+   },
+   {
+    "key": "b",
+    "text": "Aumenta a visão lateral."
+   },
+   {
+    "key": "c",
+    "text": "Aumenta o tempo de reacção e a capacidade de previsão."
+   }
+  ],
+  "image": "data/theory/images/af882ede772e254c.png",
+  "topics": [
+   "alcohol_drugs",
+   "defensive_driving",
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "f068e28678e1",
+  "text": "Um dos efeitos do álcool na condução é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O aumento da capacidade de previsão."
+   },
+   {
+    "key": "b",
+    "text": "Uma menor recolha de informação."
+   },
+   {
+    "key": "c",
+    "text": "Uma capacidade de decisão mais eficaz."
+   }
+  ],
+  "image": "data/theory/images/af882ede772e254c.png",
+  "topics": [
+   "alcohol_drugs",
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "acda36315d2e",
+  "text": "Constitui crime a condução com uma taxa de álcool no sangue:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Igual ou superior a 0,8 g/l."
+   },
+   {
+    "key": "b",
+    "text": "Igual ou superior a 1,0 g/l."
+   },
+   {
+    "key": "c",
+    "text": "Igual ou superior a 1,2 g/l."
+   }
+  ],
+  "image": "data/theory/images/b0475c30e7f2cdc7.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "60ef0e7878f4",
+  "text": "Um condutor que circule com uma taxa de álcool no sangue superior a 0,8 g/l e inferior a 1,2 g/l comete uma contra-ordenação muito grave. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Sim, salvo se apresentar defesa."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/b0475c30e7f2cdc7.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "f922738e3623",
+  "text": "Em auto-estrada, a condução sob efeito de álcool e/ou drogas pode ser particularmente perigosa devido ao facto de provocarem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminuição do tempo de reacção e da distância de paragem."
+   },
+   {
+    "key": "b",
+    "text": "Diminuição do tempo de reacção e aumento da distância de paragem."
+   },
+   {
+    "key": "c",
+    "text": "Aumento do tempo de reacção e da distância de paragem."
+   }
+  ],
+  "image": "data/theory/images/b25664bebb53d7d0.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "parking_stopping",
+   "motorway",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "39effa25d94f",
+  "text": "É considerada uma contra-ordenação muito grave, a condução com uma taxa de álcool no sangue de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "0,6 g/l."
+   },
+   {
+    "key": "b",
+    "text": "0,9 g/l."
+   },
+   {
+    "key": "c",
+    "text": "0,7 g/l."
+   }
+  ],
+  "image": "data/theory/images/b49af5d6bf324970.png",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "99eea77f9c4c",
+  "text": "Se ao condutor fiscalizado for detectada presença de álcool no sangue, é considerado:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Contra-ordenação, independentemente da TAS."
+   },
+   {
+    "key": "b",
+    "text": "Contra-ordenação muito grave se a taxa de álcool no sangue for inferior a 0,8g/l."
+   },
+   {
+    "key": "c",
+    "text": "Crime, se a taxa de álcool no sangue for igual a 1,2g/l."
+   }
+  ],
+  "image": "data/theory/images/b49af5d6bf324970.png",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "9c9dcdfd1a13",
+  "text": "O condutor que ao ser fiscalizado, apresente uma taxa de álcool igual ou superior a 0,5 g/l e não for submetido a novos exames, fica impedido de conduzir:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Nas 24 horas seguintes."
+   },
+   {
+    "key": "b",
+    "text": "Nas 12 horas seguintes."
+   },
+   {
+    "key": "c",
+    "text": "Nas 18 horas seguintes."
+   }
+  ],
+  "image": "data/theory/images/b49af5d6bf324970.png",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "26d728598917",
+  "text": "Para a manutenção da eficácia de insonorização da carroçaria e da cabina, logo maior conforto e menor fadiga, o condutor deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Circular sempre com o motor em baixo regime e verificar, periodicamente, do estado do silencioso;"
+   },
+   {
+    "key": "b",
+    "text": "Verificar e repor, se necessário, os respectivos forros em feltro e lã acrílicos;"
+   },
+   {
+    "key": "c",
+    "text": "Unicamente e com devida regularidade, verificar do estado do silencioso."
+   }
+  ],
+  "image": "data/theory/images/b57f3405d8d7acc9.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "14dddb3248c8",
+  "text": "As bebidas alcoólicas, só têm efeitos negativos no condutor, a partir de uma taxa de álcool no sangue igual ou superior a 0,5 g/l.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "8fa1b96b8042",
+  "text": "A condução sob o efeito de álcool pode ser punida como prática de crime:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "227035eb94fb",
+  "text": "Um dos efeitos da ingestão de bebidas alcoólicas é a redução:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Do tempo de reacção."
+   },
+   {
+    "key": "b",
+    "text": "Da capacidade de avaliação das distâncias."
+   },
+   {
+    "key": "c",
+    "text": "Da fadiga."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "2983c78c38b8",
+  "text": "Após a ingestão de bebidas alcoólicas os efeitos do álcool começam a manifestar-se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Muito rapidamente."
+   },
+   {
+    "key": "b",
+    "text": "Durante a 2ª hora."
+   },
+   {
+    "key": "c",
+    "text": "Decorridas mais de 3 horas."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "0f8038bce57e",
+  "text": "Após a ingestão de bebidas alcoólicas os efeitos do álcool na condução começam a manifestar-se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Logo durante a 1ª hora."
+   },
+   {
+    "key": "b",
+    "text": "Só a partir da 2ª hora."
+   },
+   {
+    "key": "c",
+    "text": "Decorridas mais de 3 horas."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "4f98200e6199",
+  "text": "O álcool ingerido pelo condutor:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumenta a sua percepção visual."
+   },
+   {
+    "key": "b",
+    "text": "Diminui a percepção visual."
+   },
+   {
+    "key": "c",
+    "text": "Diminui o risco de acidente."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "b4346e5cc093",
+  "text": "Sendo difícil saber qual a taxa de alcoolémia que resulta da ingestão de bebidas alcoólicas, os condutores devem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Só iniciar a condução 30 minutos após a ingestão de bebidas alcoólicas."
+   },
+   {
+    "key": "b",
+    "text": "Evitar ingerir qualquer quantidade de álcool."
+   },
+   {
+    "key": "c",
+    "text": "Evitar ingerir mais de 33 cl, de qualquer bebida alcoólica."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "aae2b3687017",
+  "text": "Uma taxa de álcool de 0,8 g/l de sangue, significa que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Um litro de bebida alcoólica contém 0,8 gramas de álcool puro."
+   },
+   {
+    "key": "b",
+    "text": "Num litro de sangue existem 0,8 gramas de álcool puro."
+   },
+   {
+    "key": "c",
+    "text": "Existem 0,8 gramas de bebida alcoólica em cada litro de sangue."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "32892ce905ed",
+  "text": "Com uma taxa de álcool no sangue de 0,5g/l, um condutor:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Continua apto a conduzir com segurança."
+   },
+   {
+    "key": "b",
+    "text": "Fica eufórico, o que lhe dá maior consciência do perigo."
+   },
+   {
+    "key": "c",
+    "text": "Fica com as suas capacidades para a condução diminuídas."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "8eee0d27641a",
+  "text": "O condutor sob o efeito de álcool tem tendência para:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Conduzir com velocidade excessiva e instável."
+   },
+   {
+    "key": "b",
+    "text": "Reagir rapidamente por aumento de reflexos."
+   },
+   {
+    "key": "c",
+    "text": "Ser mais respeitador das regras de trânsito."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "speed"
+  ]
+ },
+ {
+  "id": "4de8dc578be3",
+  "text": "Um condutor, detectado a conduzir com uma taxa de alcoolémia igual ou superior a 0,9 g/l incorre numa contra-ordenação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Sim, grave."
+   },
+   {
+    "key": "c",
+    "text": "Sim, muito grave."
+   }
+  ],
+  "image": "data/theory/images/bba4a627f06657f7.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "a97fa73c0d3c",
+  "text": "A condução com uma taxa de álcool, superior a 1,3 g/l, é considerada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Contra-ordenação leve."
+   },
+   {
+    "key": "b",
+    "text": "Contra-ordenação grave."
+   },
+   {
+    "key": "c",
+    "text": "Crime."
+   }
+  ],
+  "image": "data/theory/images/bdbd360ad99137c8.png",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "028d497551f9",
+  "text": "Os peões devem ser submetidos a exame de pesquisa de álcool no ar expirado?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "b",
+    "text": "Sim, quando intervenham em acidente."
+   },
+   {
+    "key": "c",
+    "text": "Não, nunca."
+   }
+  ],
+  "image": "data/theory/images/bdbd360ad99137c8.png",
+  "topics": [
+   "alcohol_drugs",
+   "vulnerable_users",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "2f950199df55",
+  "text": "Com uma taxa de álcool no sangue de 0,5 g/l, o condutor será punido, pela prática de uma contra-ordenação:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Leve."
+   },
+   {
+    "key": "b",
+    "text": "Grave."
+   },
+   {
+    "key": "c",
+    "text": "Muito grave."
+   }
+  ],
+  "image": "data/theory/images/bf1f37790a700ce4.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "2954b69713a3",
+  "text": "A condução sob influência do álcool:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumenta o risco de acidente."
+   },
+   {
+    "key": "b",
+    "text": "Diminui o risco de acidente."
+   },
+   {
+    "key": "c",
+    "text": "Em nada interfere com a segurança rodoviária."
+   }
+  ],
+  "image": "data/theory/images/c5f12206f4550abb.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "fff985a91b79",
+  "text": "Quem apresentar um resultado positivo no exame de pesquisa do álcool, pode conduzir passadas 10 horas.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "de5e9160b57a",
+  "text": "Quem apresentar um resultado positivo no exame de pesquisa do álcool, pode conduzir passadas 14 horas.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "73620a9b69b6",
+  "text": "Se o resultado de pesquisa do álcool no sangue for positivo, o condutor pode pedir uma contra prova no ar expirado ou no sangue. A escolha do método a utilizar é feita:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pela entidade fiscalizadora."
+   },
+   {
+    "key": "b",
+    "text": "Pelo próprio condutor."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "945d33e69912",
+  "text": "Pratica uma contra-ordenação muito grave o condutor de um táxi ao conduzir com uma taxa de álcool por litro de sangue de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "0,7 g/l de sangue."
+   },
+   {
+    "key": "b",
+    "text": "0,4 g/l de sangue."
+   },
+   {
+    "key": "c",
+    "text": "0,2 g/l de sangue."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "851794e3550f",
+  "text": "O condutor de um automóvel ligeiro, com 20 anos de idade, considera-se sob influência do álcool, quando apresenta uma taxa de álcool por litro de sangue igual ou superior a:",
+  "options": [
+   {
+    "key": "a",
+    "text": "0,2 g/l de sangue."
+   },
+   {
+    "key": "b",
+    "text": "0,3 g/l de sangue."
+   },
+   {
+    "key": "c",
+    "text": "0,5 g/l de sangue."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "f36c06e698af",
+  "text": "Quem apresentar um resultado positivo no exame de pesquisa do álcool, fica impedido de conduzir pelo período de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "10 horas."
+   },
+   {
+    "key": "b",
+    "text": "12 horas."
+   },
+   {
+    "key": "c",
+    "text": "14 horas."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "a8a835bc3f9d",
+  "text": "Se o resultado da contra prova de pesquisa do álcool no sangue apresentar um resultado diferente do primeiro exame de pesquisa do álcool, qual prevalece?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O resultado da contra prova prevalece sobre o do exame inicial."
+   },
+   {
+    "key": "b",
+    "text": "O resultado do exame inicial prevalece sobre o da contra prova"
+   },
+   {
+    "key": "c",
+    "text": "Nenhum e o condutor deve ser submetido a novo exame de pesquisa para desempate."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "1defcdbeaaa9",
+  "text": "O condutor pode recusar-se a efetuar o teste de pesquisa do álcool:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, nunca pode."
+   },
+   {
+    "key": "b",
+    "text": "Pode, mas se o fizer pratica um crime."
+   },
+   {
+    "key": "c",
+    "text": "Pode, mas se o fizer pratica uma infração muito grave."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "6dae2c15cb5a",
+  "text": "Pode ser solicitado ao condutor que efectue um exame de pesquisa de álcool, mesmo sem estar implicado num acidente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não. Esse teste só é efetuado a condutores implicados em acidentes."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se for solicitado pelo agente de autoridade."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas só se o condutor tiver sintomas de ter ingerido bebidas alcoólicas."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "7b6eb0983d4d",
+  "text": "O condutor de um táxi que conduza com uma taxa de álcool no sangue de 1 g/l de sangue pratica:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Uma infração grave."
+   },
+   {
+    "key": "b",
+    "text": "Uma infração muito grave."
+   },
+   {
+    "key": "c",
+    "text": "Um crime"
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "c0bddc8fabad",
+  "text": "Legalmente, considera-se condução sob a influência do álcool, quando o condutor apresenta:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Uma taxa de álcool no sangue inferior a 0,5 g/l."
+   },
+   {
+    "key": "b",
+    "text": "Uma taxa de álcool no sangue de 0,3 g/l."
+   },
+   {
+    "key": "c",
+    "text": "Uma taxa de álcool no sangue igual ou superior a 0,5 g/l."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "fc84662f9e86",
+  "text": "No caso da contra prova confirmar um teor de álcool no sangue superior ao limite legal, quem paga as despesas deste exame?",
+  "options": [
+   {
+    "key": "a",
+    "text": "A entidade fiscalizadora que o efetuou:"
+   },
+   {
+    "key": "b",
+    "text": "O hospital, no caso de análise de sangue."
+   },
+   {
+    "key": "c",
+    "text": "O condutor que a requereu."
+   },
+   {
+    "key": "d",
+    "text": "O Instituto da Mobilidade e dos Transportes."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "fe8e9a8c4d2e",
+  "text": "Os condutores que se recusem a submeter-se às provas para deteção do estado de influenciado pelo álcool são punidos:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Por crime de desobediência, mas podem continuar a conduzir."
+   },
+   {
+    "key": "b",
+    "text": "Por infração muito grave, mas ficam impedidos de conduzir."
+   },
+   {
+    "key": "c",
+    "text": "Por crime de desobediência e ficam impedidos de conduzir."
+   },
+   {
+    "key": "d",
+    "text": "Por infração muito grave, mas podem continuar a conduzir."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "fff4655470bc",
+  "text": "Devem submeter-se às provas para a deteção do estado de influenciado pelo álcool:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Todos os condutores, peões e pessoas que se propuserem iniciar a condução."
+   },
+   {
+    "key": "b",
+    "text": "Apenas os condutores e os peões."
+   },
+   {
+    "key": "c",
+    "text": "Apenas os condutores e peões intervenientes em acidentes de trânsito."
+   },
+   {
+    "key": "d",
+    "text": "Todos os condutores, peões, intervenientes em acidentes de trânsito e pessoas que se propuserem iniciar a condução."
+   }
+  ],
+  "image": "data/theory/images/ce6b980e4de15d6c.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "vulnerable_users",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "82f092eb6326",
+  "text": "A condução de veículo na via pública com uma taxa de álcool no sangue igual a 1,2 g/l é sancionada com pena de prisão. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas para quem conduzir veículos a motor."
+   },
+   {
+    "key": "b",
+    "text": "Sim, o condutor pode ser punido com pena de prisão até um ano."
+   },
+   {
+    "key": "c",
+    "text": "Não, a condução com álcool não é crime."
+   }
+  ],
+  "image": "data/theory/images/cf9281865102e47d.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "baeedb415ead",
+  "text": "Pratica uma contra-ordenação grave o condutor profissional de ambulâncias ao conduzir o seu automóvel ligeiro com uma taxa de álcool por litro de sangue de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "0,3 g/l de sangue."
+   },
+   {
+    "key": "b",
+    "text": "0,4 g/l de sangue."
+   },
+   {
+    "key": "c",
+    "text": "0,7 g/l de sangue."
+   }
+  ],
+  "image": "data/theory/images/d221383b92f8eee8.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "7d7f4208f4b0",
+  "text": "Pratica uma contra-ordenação muito grave o condutor de uma ambulância ao conduzi-la com uma taxa de álcool por litro de sangue de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "0,2 g/l de sangue."
+   },
+   {
+    "key": "b",
+    "text": "0,4 g/l de sangue."
+   },
+   {
+    "key": "c",
+    "text": "0,7 g/l de sangue."
+   }
+  ],
+  "image": "data/theory/images/d4f22fd56a7c0b99.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "aae290bf1d5c",
+  "text": "A circulação sob condições atmosféricas adversas afecta:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A distância de travagem."
+   },
+   {
+    "key": "b",
+    "text": "A taxa de alcoolemia."
+   }
+  ],
+  "image": "data/theory/images/d744410099987a43.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "1af66ed24a3d",
+  "text": "Os tranquilizantes e os estimulantes são as únicas categorias de medicamentos que podem exercer efeitos negativos a nível do comportamento do indivíduo ao volante.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/d965e011927c17d3.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "8dd56ac4aeed",
+  "text": "Uma das consequências na condução automóvel motivada pela ingestão de medicamentos poderá ser a significativa redução:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Da distância de paragem."
+   },
+   {
+    "key": "b",
+    "text": "Da capacidade de vigilância."
+   },
+   {
+    "key": "c",
+    "text": "Do tempo de reacção."
+   }
+  ],
+  "image": "data/theory/images/d965e011927c17d3.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "e980c4176482",
+  "text": "Num acidente entre dois automóveis em que um dos condutores apresenta uma taxa de álcool no sangue de 0,9 g/l:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O condutor fica detido."
+   },
+   {
+    "key": "b",
+    "text": "O condutor deve saber que a seguradora pode não se responsabilizar pelos danos causados, mesmo que o seguro do veículo seja válido."
+   },
+   {
+    "key": "c",
+    "text": "O condutor incorre numa contra-ordenação leve."
+   }
+  ],
+  "image": "data/theory/images/da31006993e6dfc1.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "accidents_first_aid",
+   "law_fines"
+  ]
+ },
+ {
+  "id": "6f839dcd741a",
+  "text": "Ao ingerir álcool e medicamentos, em simultâneo, o condutor pode ver aumentado o efeito de ambas as substâncias na condução.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/de7aa41bc93a9e38.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "e927e25bd116",
+  "text": "A ingestão de certos tipos de medicamentos pode influenciar a visão e os reflexos do condutor?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, os medicamentos podem prejudicar a capacidade visual e motora do condutor."
+   },
+   {
+    "key": "b",
+    "text": "Não, os medicamentos apenas podem prejudicar a capacidade visual do condutor."
+   },
+   {
+    "key": "c",
+    "text": "Não, os medicamentos apenas podem prejudicar a capacidade motora do condutor."
+   }
+  ],
+  "image": "data/theory/images/dfb44ad5eef09dd0.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "vehicle_mechanics",
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "64a74579cde0",
+  "text": "Sob a influência do álcool, o condutor:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Reage mais lentamente ao meio envolvente."
+   },
+   {
+    "key": "b",
+    "text": "Reage mais rapidamente ao meio envolvente."
+   },
+   {
+    "key": "c",
+    "text": "Reage normalmente ao meio envolvente."
+   }
+  ],
+  "image": "data/theory/images/ea090f7dfda04157.png",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "58318b2aa80e",
+  "text": "Uma das consequências da condução sob influência de álcool é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O aumento do campo visual."
+   },
+   {
+    "key": "b",
+    "text": "O estreitamento do campo visual."
+   }
+  ],
+  "image": "data/theory/images/eb1cef55373785ee.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "6ec9638710a5",
+  "text": "Um dos primeiros efeitos após a ingestão de álcool traduz-se num estado:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Eufórico."
+   },
+   {
+    "key": "b",
+    "text": "Fatigado."
+   },
+   {
+    "key": "c",
+    "text": "Adaptado a todas as necessidades de condução."
+   }
+  ],
+  "image": "data/theory/images/eb1cef55373785ee.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "8307ae5cdc57",
+  "text": "Conduzir sob o efeito do álcool:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminui a capacidade de atenção."
+   },
+   {
+    "key": "b",
+    "text": "Aumenta a capacidade de atenção."
+   },
+   {
+    "key": "c",
+    "text": "Não altera a capacidade de atenção."
+   }
+  ],
+  "image": "data/theory/images/eb1cef55373785ee.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "d3e92165cdca",
+  "text": "A falta de descanso e a ingestão de bebidas alcoólicas influenciam negativamente a tarefa da condução?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim;"
+   },
+   {
+    "key": "b",
+    "text": "O álcool sim. O cansaço não;"
+   },
+   {
+    "key": "c",
+    "text": "Não, salvo nos casos em que o condutor ingere medicamentos com regularidade."
+   }
+  ],
+  "image": "data/theory/images/ed1ed48ae7c4c18d.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "8fdba9c40317",
+  "text": "O condutor de um automóvel ligeiro que transporte botijas de gás é considerado sob influência do álcool, desde que apresente uma taxa de álcool no sangue igual ou superior a:",
+  "options": [
+   {
+    "key": "a",
+    "text": "0,5 g/l de sangue."
+   },
+   {
+    "key": "b",
+    "text": "0,3 g/l de sangue."
+   },
+   {
+    "key": "c",
+    "text": "0,2 g/l de sangue."
+   }
+  ],
+  "image": "data/theory/images/f6ed104590702577.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "16c0b62784f5",
+  "text": "Que efeitos exerce o álcool no condutor?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumenta o tempo de recuperação da visão após encandeamento."
+   },
+   {
+    "key": "b",
+    "text": "Aumenta a concentração do condutor e o sentimento de bem-estar."
+   },
+   {
+    "key": "c",
+    "text": "Diminui o tempo e a distância de reacção."
+   }
+  ],
+  "image": "data/theory/images/f9078e506a354ca7.jpeg",
+  "topics": [
+   "alcohol_drugs",
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "e6203c91ba8f",
+  "text": "Existem medicamentos cuja ingestão pode influenciar a condução da mesma forma que o álcool.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/fde5d985ff0cc396.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "d3a41fadb743",
+  "text": "Os efeitos do álcool na condução podem ser aumentados pela ingestão simultânea de certos medicamentos?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, os efeitos do álcool podem ser aumentados pelos medicamentos e vice-versa."
+   },
+   {
+    "key": "b",
+    "text": "Sim, embora os efeitos dos medicamentos não possam ser aumentados pelo álcool."
+   },
+   {
+    "key": "c",
+    "text": "Não, os efeitos do álcool não interferem com os dos medicamentos."
+   }
+  ],
+  "image": "data/theory/images/fde5d985ff0cc396.jpeg",
+  "topics": [
+   "alcohol_drugs"
+  ]
+ },
+ {
+  "id": "e6dfb19a4b44",
+  "text": "A visibilidade é reduzida ou insuficiente sempre que o condutor não possa avistar a faixa de rodagem em toda a sua largura numa extensão de, pelo menos, 50 metros.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/02f232bac9bf3a50.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "37ed06ccf102",
+  "text": "Nestas circunstâncias para praticar uma condução defensiva é fundamental, considerar a recolha de informação, porque:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Estou mais cansado."
+   },
+   {
+    "key": "b",
+    "text": "Estou menos atento."
+   },
+   {
+    "key": "c",
+    "text": "A visibilidade é menor."
+   }
+  ],
+  "image": "data/theory/images/06a1312ff8019524.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "a9e8405cb3a9",
+  "text": "O campo visual de um condutor é prejudicado pela:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminuição dos reflexos."
+   },
+   {
+    "key": "b",
+    "text": "Ingestão de bebidas alcoólicas."
+   },
+   {
+    "key": "c",
+    "text": "Redução do tempo de reacção."
+   }
+  ],
+  "image": "data/theory/images/06d6810c1e82a7dc.jpeg",
+  "topics": [
+   "defensive_driving",
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "beb82561c9ec",
+  "text": "Em lombas de boa visibilidade é permitido realizar a manobra de inversão do sentido de marcha.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/0ce20d83f09fffb2.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "228e606700b8",
+  "text": "Posso inverter o sentido de marcha antes de uma curva?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que a via seja de sentido único."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que seja de boa visibilidade."
+   },
+   {
+    "key": "c",
+    "text": "Não, em circunstância alguma."
+   }
+  ],
+  "image": "data/theory/images/11b19eb391b020e3.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "b12413691598",
+  "text": "Considera-se que a visibilidade não é suficiente, se o condutor não avistar a faixa de rodagem, em toda a largura numa extensão de pelo menos:",
+  "options": [
+   {
+    "key": "a",
+    "text": "150 metros."
+   },
+   {
+    "key": "b",
+    "text": "75 metros."
+   },
+   {
+    "key": "c",
+    "text": "50 metros"
+   }
+  ],
+  "image": "data/theory/images/2dcbf89986fc789d.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "8ef48d4d6889",
+  "text": "Posso fazer marcha atrás neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, rapidamente."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que execute a manobra no maior trajecto possível."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque a visibilidade é insuficiente."
+   }
+  ],
+  "image": "data/theory/images/2dcbf89986fc789d.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "b3502645be29",
+  "text": "A carga mal acondicionada pode contribuir para :",
+  "options": [
+   {
+    "key": "a",
+    "text": "Reduzir o tempo de reacção."
+   },
+   {
+    "key": "b",
+    "text": "Reduzir a visibilidade do condutor."
+   },
+   {
+    "key": "c",
+    "text": "Aumentar o equilíbrio do veículo."
+   }
+  ],
+  "image": "data/theory/images/2fa14ba33a160d94.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "8259d7abfcd2",
+  "text": "Neste local posso inverter o sentido de marcha?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque a visibilidade é manifestamente reduzida."
+   },
+   {
+    "key": "b",
+    "text": "Sim, rapidamente e sem causar embaraço aos restantes utentes."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/34ace5e7a31c89ef.png",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "1040121510c5",
+  "text": "Enquanto condutor devo ter sempre em atenção:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A marca do meu veículo."
+   },
+   {
+    "key": "b",
+    "text": "A adaptação às condições do piso."
+   },
+   {
+    "key": "c",
+    "text": "A pressa que tenho em terminar cada viagem."
+   }
+  ],
+  "image": "data/theory/images/370548d3ea5e1a4b.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "6399ed430309",
+  "text": "A capacidade do condutor prever e antecipar, aumenta:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Com a experiência."
+   },
+   {
+    "key": "b",
+    "text": "Com a categoria do veículo."
+   },
+   {
+    "key": "c",
+    "text": "Com o número de ocupantes do veículo."
+   }
+  ],
+  "image": "data/theory/images/383e3351b17e39b2.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "10e7627a377b",
+  "text": "Regra geral, qual dos seguintes factores condiciona mais a condução nocturna?",
+  "options": [
+   {
+    "key": "a",
+    "text": "As condições de visibilidade."
+   },
+   {
+    "key": "b",
+    "text": "A ausência de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "A audição."
+   }
+  ],
+  "image": "data/theory/images/467eaaf78545c884.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "5a003b52c4a5",
+  "text": "Durante a condução nocturna:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumenta a distância de travagem."
+   },
+   {
+    "key": "b",
+    "text": "Diminui a visibilidade."
+   },
+   {
+    "key": "c",
+    "text": "Diminui o tempo de reacção."
+   }
+  ],
+  "image": "data/theory/images/47c7430da35c5e6e.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "ef0c334e324d",
+  "text": "O condutor de um veículo de duas rodas deve preferir:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Vestuário que privilegie a protecção do condutor em caso de queda."
+   },
+   {
+    "key": "b",
+    "text": "Vestuário que permita sobretudo uma maior ventilação."
+   },
+   {
+    "key": "c",
+    "text": "Vestuário que permita sobretudo proteger da chuva."
+   }
+  ],
+  "image": "data/theory/images/495aa1c2ecfddc9c.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "f728d2ad38ff",
+  "text": "Neste local, devo estar especialmente atento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Às marcas no pavimento."
+   },
+   {
+    "key": "b",
+    "text": "À visibilidade do local."
+   },
+   {
+    "key": "c",
+    "text": "Ao tipo de pavimento em que circulo."
+   }
+  ],
+  "image": "data/theory/images/5678f26ecc420cbb.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "5059c04378bd",
+  "text": "Posso inverter o sentido de marcha neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas na curva porque a via é mais larga e tenho maior visibilidade."
+   },
+   {
+    "key": "b",
+    "text": "Não, é proibido inverter o sentido de marcha numa curva de visibilidade reduzida."
+   }
+  ],
+  "image": "data/theory/images/5d0cc6f3f63c4b4b.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "330917e44a51",
+  "text": "Posso efectuar a manobra de marcha atrás neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque vou a descer."
+   },
+   {
+    "key": "b",
+    "text": "Não, a manobra é proibida em curvas de visibilidade reduzida."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desde que não cause perigo ou embaraço para o trânsito."
+   }
+  ],
+  "image": "data/theory/images/5d0cc6f3f63c4b4b.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "b2b84c44e528",
+  "text": "Nesta situação devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Estar especialmente atento às condições do piso."
+   },
+   {
+    "key": "b",
+    "text": "Utilizar a berma se na faixa de rodagem, existirem poças de água."
+   },
+   {
+    "key": "c",
+    "text": "Utilizar a berma ou a faixa de rodagem consoante o estado do piso."
+   }
+  ],
+  "image": "data/theory/images/5f05894e7bac059a.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "5f399a9f80b6",
+  "text": "Antes de realizar qualquer manobra, devo ter em atenção as condições de visibilidade.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/5ffff4a4395720ce.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "aaa35085f168",
+  "text": "Quando o piso está escorregadio:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A distância de travagem diminui."
+   },
+   {
+    "key": "b",
+    "text": "A distância de travagem não se altera."
+   },
+   {
+    "key": "c",
+    "text": "A distância de travagem aumenta."
+   }
+  ],
+  "image": "data/theory/images/6479a092c8237cf0.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "44a912c6d062",
+  "text": "É-me permitido realizar a manobra de marcha atrás, neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque não circulam veículos em sentido contrário."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque o local não é de visibilidade reduzida."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se percorrer só dois metros."
+   }
+  ],
+  "image": "data/theory/images/69156650b48505ab.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "4110f97f1569",
+  "text": "A visão cromática é a capacidade que permite ao condutor:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avaliar distâncias."
+   },
+   {
+    "key": "b",
+    "text": "Distinguir cores."
+   },
+   {
+    "key": "c",
+    "text": "Avaliar a distância de segurança."
+   }
+  ],
+  "image": "data/theory/images/71dcea1118874367.jpeg",
+  "topics": [
+   "defensive_driving",
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "d5c67678a7bf",
+  "text": "Na condução, um estado emocional mais agressivo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pode diminuir o tempo de reacção do condutor."
+   },
+   {
+    "key": "b",
+    "text": "Pode aumentar o tempo de reacção do condutor."
+   },
+   {
+    "key": "c",
+    "text": "Aumenta a atenção do condutor."
+   }
+  ],
+  "image": "data/theory/images/76860c0fc4109350.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "bbd1c26092f9",
+  "text": "O sistema de bloqueio manual do diferencial que equipa certos automóveis 6x4 e 4x4, geralmente, quando activado permite:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Em situações de condução rápida/desportiva, garantir um maior controlo do veículo em curva e com o piso enlameado;"
+   },
+   {
+    "key": "b",
+    "text": "Maior segurança na condução sempre que o piso se apresentar com muito pouca aderência, tanto em linha recta como em curva;"
+   },
+   {
+    "key": "c",
+    "text": "Que o veículo se desloque em linha recta, sempre que por falta de aderência as rodas 'patinem'."
+   }
+  ],
+  "image": "data/theory/images/7af2d2382d2a4f06.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "9727a1ee8402",
+  "text": "Um dos factores que pode impedir a execução da manobra de inversão do sentido de marcha, é a visibilidade do local.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/7e4a2f474ccd8b81.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "c3f49b6f45c0",
+  "text": "Este condutor pretende inverter o sentido de marcha no local onde se encontra. Procede correctamente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque não há muita intensidade de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque a visibilidade do local não é insuficiente para a execução da manobra."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque o local não é adequado à execução desta manobra."
+   }
+  ],
+  "image": "data/theory/images/842b559bdcf267c6.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "17c94c9cb620",
+  "text": "Nos túneis é proibido inverter o sentido de marcha?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, em todos os túneis."
+   },
+   {
+    "key": "b",
+    "text": "Sim, unicamente quando a visibilidade for reduzida."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas se o túnel for de um só sentido."
+   }
+  ],
+  "image": "data/theory/images/84d0c4f45f2fe4ac.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "1087100f9dcf",
+  "text": "Na condução com chuva deve ter-se o seguinte comportamento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumentar a distância de segurança."
+   },
+   {
+    "key": "b",
+    "text": "Diminuir a distância de segurança."
+   },
+   {
+    "key": "c",
+    "text": "Diminuir a recolha de informação."
+   }
+  ],
+  "image": "data/theory/images/86e332bd49fe3282.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "1edc09b589fa",
+  "text": "Um condutor deve utilizar botas de protecção unicamente no Inverno devido à chuva e ao frio. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/885a92234b6b04e0.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "fa8fe5c97a3d",
+  "text": "Nesta situação, a distância de segurança depende essencialmente:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Do tempo de reacção."
+   },
+   {
+    "key": "b",
+    "text": "Das condições do pavimento."
+   },
+   {
+    "key": "c",
+    "text": "Das condições atmosféricas."
+   }
+  ],
+  "image": "data/theory/images/8b510b5586671f37.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "7bbb035ae815",
+  "text": "A condução nestas condições afecta:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A distância de reacção."
+   },
+   {
+    "key": "b",
+    "text": "A distância de travagem."
+   },
+   {
+    "key": "c",
+    "text": "O tempo de reacção."
+   }
+  ],
+  "image": "data/theory/images/8b510b5586671f37.jpeg",
+  "topics": [
+   "defensive_driving"
+  ]
+ }
+]

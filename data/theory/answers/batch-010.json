@@ -1,0 +1,602 @@
+{
+ "1493afb9d31f": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Existem duas vias de trânsito no mesmo sentido, pelo que a ultrapassagem pode fazer-se pela via da esquerda sem invadir o sentido contrário.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "dba596ba979e": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Numa faixa com duas vias no mesmo sentido, o pisca esquerdo do veículo da frente indica que pretende passar para a via da esquerda.",
+  "legal_reference": "CE art. 35.º"
+ },
+ "94bc7fe91418": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A seta marcada no pavimento aponta para a esquerda: esta via destina-se a quem vai mudar de direção para a esquerda.",
+  "legal_reference": null
+ },
+ "f025cb75186a": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Ao ultrapassar veículos de duas rodas é essencial manter uma distância lateral suficiente para evitar acidentes.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "5b26fbcf87e8": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Concluída a ultrapassagem, deve retomar-se a direita logo que seja possível fazê-lo sem perigo.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "a7658d693f94": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A ultrapassagem faz-se pela esquerda; na autoestrada não há qualquer exceção que permita ultrapassar pela direita nesta situação.",
+  "legal_reference": "CE art. 36.º"
+ },
+ "d59fe070d3de": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Havendo várias vias no mesmo sentido, circula-se pela via mais à direita; as outras só podem ser usadas para ultrapassar ou mudar de direção.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "e19a25b9919b": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Com nevoeiro a visibilidade é insuficiente e a ultrapassagem é proibida em todos os locais de visibilidade insuficiente.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "e0999567ee6f": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Com nevoeiro, os médios servem sobretudo para tornar o veículo visível aos outros utentes.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "492f98ac8494": {
+  "answer": "d",
+  "confidence": 0.4,
+  "explanation": "O condutor segue na via da esquerda, posição adequada para mudar de direção para a esquerda (as marcas no pavimento não são totalmente legíveis).",
+  "legal_reference": "CE art. 44.º"
+ },
+ "5e788761c0da": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Aproxima-se uma curva sem visibilidade suficiente, onde a ultrapassagem é proibida.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "a265a13f4521": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A ultrapassagem é proibida nas curvas de visibilidade reduzida; essa proibição não se aplica se houver duas ou mais filas de trânsito no mesmo sentido.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "7b1f6a2d7fe4": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O peso total do veículo carregado nunca pode exceder o peso bruto autorizado.",
+  "legal_reference": null
+ },
+ "d139578008da": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Aproxima-se uma intersecção com passagem de peões, sem sinal de paragem obrigatória; deve prosseguir-se com precaução e não ultrapassar.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "bfb195fb86d4": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "O sinal de sentido obrigatório e o separador indicam que esta faixa é de sentido único, pelo que não se pode inverter o sentido de marcha; a ultrapassagem é possível.",
+  "legal_reference": null
+ },
+ "87dbf4910870": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "O automóvel preto segue na via de mudança de direção para a esquerda; seguindo em frente pela via da direita livre, é possível passá-lo pela direita.",
+  "legal_reference": "CE art. 37.º"
+ },
+ "a6e4ce134d1a": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O Código da Estrada proíbe nos túneis a paragem, o estacionamento, a inversão de marcha e a marcha atrás, mas não a ultrapassagem em geral.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "e6aca3cc6223": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "A ultrapassagem não é proibida em geral nos túneis; neste túnel as marcas permitem-na, desde que feita em segurança.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "584bd28ed902": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Havendo várias vias no mesmo sentido, deve usar-se a da direita; as outras vias só se usam para ultrapassar ou mudar de direção.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "9e099a5fc792": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O condutor da frente sinaliza mudança de direção para a esquerda; nesse caso a ultrapassagem faz-se pela direita, se deixou livre a parte direita da faixa.",
+  "legal_reference": "CE art. 37.º"
+ },
+ "dd9be92948b7": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Quando o veículo da frente assinala a mudança de direção para a esquerda, a ultrapassagem deve fazer-se pela direita, se houver espaço na faixa de rodagem.",
+  "legal_reference": "CE art. 37.º"
+ },
+ "0be6da88c3a3": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "A ultrapassagem faz-se pela esquerda; o veículo de mercadorias não assinala mudança de direção para a esquerda, por isso não pode ser ultrapassado pela direita.",
+  "legal_reference": "CE art. 36.º"
+ },
+ "4565c460b07f": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "A regra geral é ultrapassar pela esquerda e aqui não se verifica a exceção da mudança de direção para a esquerda.",
+  "legal_reference": "CE art. 36.º"
+ },
+ "95d664742681": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Os veículos só podem circular nas bermas quando o acesso aos prédios o exija.",
+  "legal_reference": "CE art. 17.º"
+ },
+ "e8fbe2f95659": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O condutor deve retomar a direita logo que conclua a manobra e o possa fazer sem perigo.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "48e373164084": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "A via da esquerda é uma via de mudança de direção para a esquerda, destinada a quem assinala essa intenção.",
+  "legal_reference": null
+ },
+ "03c987099b01": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Com duas ou mais vias no mesmo sentido, circula-se pela da direita; a outra só se usa para ultrapassar ou mudar de direção (ou se não houver lugar na da direita).",
+  "legal_reference": "CE art. 13.º"
+ },
+ "12031b9ad59b": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Há peões a circular na via e a largura e visibilidade não permitem ultrapassar com segurança.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "704592c89357": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Antes de ultrapassar, o condutor deve certificar-se de que não há perigo de colidir com veículos que transitem no mesmo sentido ou em sentido contrário.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "d5fd4aa04d5d": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O condutor deve verificar que não há perigo de colisão tanto com veículos no mesmo sentido como em sentido contrário.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "cb5f390f0fb4": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Aproxima-se uma curva de visibilidade reduzida numa via estreita, onde a ultrapassagem é proibida.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "f1b5296152d8": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "O veículo da frente tem o indicador de mudança de direção do lado direito ligado.",
+  "legal_reference": null
+ },
+ "49296ed4e57a": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Em trânsito em filas paralelas, o facto de uma fila andar mais depressa do que outra não é considerado ultrapassagem.",
+  "legal_reference": "CE art. 42.º"
+ },
+ "9c364176bcdf": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "A via da esquerda serve para seguir em frente e para ultrapassar; não se pode circular sempre por ela sem motivo.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "a8749d2ebff1": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "As bermas não se destinam ao trânsito de veículos e não podem ser usadas para ultrapassar.",
+  "legal_reference": "CE art. 17.º"
+ },
+ "ffe39f474f37": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O condutor da frente já iniciou a ultrapassagem; é proibido ultrapassar um veículo que esteja a ultrapassar um terceiro.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "4c70886a692b": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "É proibida a ultrapassagem de um veículo que esteja a ultrapassar um terceiro (salvo havendo duas ou mais filas no mesmo sentido).",
+  "legal_reference": "CE art. 41.º"
+ },
+ "7141b1adc55d": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "Na autoestrada a ultrapassagem faz-se pela esquerda e não há mudanças de direção à esquerda que justifiquem ultrapassar pela direita.",
+  "legal_reference": "CE art. 36.º"
+ },
+ "26118350cb82": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Nos túneis são proibidas a marcha atrás e a inversão do sentido de marcha; a ultrapassagem não é proibida em geral.",
+  "legal_reference": "CE art. 45.º e art. 47.º"
+ },
+ "3bd2311e8a50": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Com piso molhado, travagens e manobras bruscas podem causar perda de aderência; deve terminar-se a ultrapassagem de forma suave.",
+  "legal_reference": null
+ },
+ "44704ca99c6c": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "A via da esquerda pode ser usada para ultrapassar; concluída a manobra, deve voltar-se à direita.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "a5b433c3b782": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A ultrapassagem é proibida imediatamente antes e nas passagens de nível.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "5c546adf163b": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Aproxima-se uma passagem de nível, com linha contínua ao centro; a ultrapassagem é proibida.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "a05da589818e": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Em trânsito em filas paralelas, a mudança de fila só se justifica para mudar de direção; não se considera ultrapassagem uma fila andar mais depressa.",
+  "legal_reference": "CE art. 14.º e art. 15.º"
+ },
+ "5c4ca32e6e1a": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A faixa só tem uma via por sentido e aproximam-se veículos em sentido contrário; deve continuar-se na mesma via.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "723f4e6e3eca": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Condução defensiva é adaptar a condução às condições do trânsito, da via e do tempo, antecipando os perigos.",
+  "legal_reference": null
+ },
+ "a934d18652c5": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Na linha mista, a linha mais próxima do condutor é descontínua, pelo que pode transpô-la para ultrapassar em segurança.",
+  "legal_reference": "RST art. 60.º"
+ },
+ "dfc8f9272b97": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "O veículo da frente está a efetuar uma manobra; deve aguardar-se que a termine antes de passar.",
+  "legal_reference": "CE art. 35.º"
+ },
+ "bdee9b504ce4": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Quando o condutor da frente assinala que vai mudar de direção para a esquerda e deixa livre a parte direita, a ultrapassagem faz-se pela direita.",
+  "legal_reference": "CE art. 37.º"
+ },
+ "05964f26dcd5": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Na autoestrada não se pode parar, estacionar nem mudar de direção; pode mudar-se de via para ultrapassar ou sair.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "089ab137a367": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Não há regra que proíba ultrapassar a menos de 250 m de uma saída; quem pretende sair deve apenas ocupar a via da direita com antecedência.",
+  "legal_reference": "CE art. 73.º"
+ },
+ "48212894a6ce": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "Nesta via (autoestrada ou equiparada), parar e estacionar na faixa de rodagem é proibido; deve usar-se a área de estacionamento sinalizada.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "851029b78f2a": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "O condutor segue numa via aberta (as cruzes vermelhas indicam outras vias encerradas), havendo quatro vias neste sentido.",
+  "legal_reference": null
+ },
+ "b3bb3ec33a24": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A ultrapassagem é proibida imediatamente antes e nos cruzamentos e entroncamentos.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "20d7592a96e9": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "É proibido ultrapassar imediatamente antes e nas passagens assinaladas para peões; o sinal de zona refere-se ao estacionamento.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "80cbf92caf7c": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O automóvel é um veículo com motor; um veículo de tração animal não é automóvel, tenha as rodas que tiver.",
+  "legal_reference": null
+ },
+ "fa3b0d4300a5": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Aproxima-se uma passagem para peões, onde a ultrapassagem é proibida imediatamente antes e na própria passagem.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "3c2a1417adc4": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Mesmo com duas vias no mesmo sentido, é proibido ultrapassar imediatamente antes das passagens assinaladas para peões.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "76d5359e7ff1": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "A proibição junto das passagens para peões aplica-se mesmo com várias filas no mesmo sentido.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "d10f6d75333e": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Junto à passagem para peões, a ultrapassagem é proibida.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "f4cdd0acc869": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O Código da Estrada proíbe a ultrapassagem em todos os locais de visibilidade insuficiente.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "3bb69595e81c": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A curva limita a visibilidade e a ultrapassagem é proibida nos locais de visibilidade reduzida.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "c2112f5ffa9c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "É proibido parar ou estacionar nas passagens para peões e a menos de 5 m antes delas.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "f80706e18a3d": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "É proibido estacionar a menos de 10 m para um e outro lado das passagens de nível.",
+  "legal_reference": "CE art. 50.º"
+ },
+ "f946e3fd5a95": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "O agente levanta o braço esquerdo e move o antebraço, sinal para fazer avançar o trânsito que vem da sua esquerda (à direita do condutor).",
+  "legal_reference": "RST art. 103.º"
+ },
+ "3f4bf554e45d": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Fora das localidades é proibido parar ou estacionar a menos de 50 m das curvas de visibilidade reduzida.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "b9c27b8fd769": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Fora das localidades não se pode parar nem estacionar a menos de 50 m das curvas de visibilidade reduzida.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "5fc2bf77d533": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Deve ceder sempre a passagem o condutor que sai de um parque de estacionamento.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "1c7267ec8f28": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "As luzes de travagem indicam o acionamento do travão de serviço, não do travão de estacionamento.",
+  "legal_reference": "CE art. 60.º"
+ },
+ "f0082043c2fe": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "É proibido parar ou estacionar nos túneis.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "ce8697c79aac": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Nos túneis é proibido parar e estacionar; só é admitida a imobilização por circunstâncias próprias da circulação, que não é paragem nem estacionamento.",
+  "legal_reference": "CE art. 48.º e art. 49.º"
+ },
+ "986c29e1f087": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "É proibido parar ou estacionar nos túneis.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "9042a112a3c9": {
+  "answer": "c",
+  "confidence": 0.3,
+  "explanation": "[verificar] A lei considera abusivo o estacionamento durante 30 dias ininterruptos na via pública; nenhuma opção indica 30 dias e só 40 dias ultrapassa esse prazo.",
+  "legal_reference": "CE art. 163.º"
+ },
+ "b670400e8f37": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "O veículo está coberto, impedindo a leitura da matrícula, o que torna o estacionamento indevido ou abusivo.",
+  "legal_reference": "CE art. 163.º"
+ },
+ "71b975f4011a": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "Considera-se abusivo o estacionamento durante 30 dias ininterruptos na via pública, podendo o veículo ser removido.",
+  "legal_reference": "CE art. 163.º e art. 164.º"
+ },
+ "46e7737a0366": {
+  "answer": "c",
+  "confidence": 0.65,
+  "explanation": "Fora das localidades a paragem faz-se fora da faixa de rodagem; além disso, junto a linha contínua é proibido parar a menos de 3 m dela.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "a4150b7e9e08": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "É proibido parar ou estacionar em todos os lugares de visibilidade insuficiente.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "a6258ec37afc": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Os veículos estão estacionados num local de visibilidade insuficiente, junto a uma curva, o que é proibido.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "319147df9c53": {
+  "answer": "d",
+  "confidence": 0.9,
+  "explanation": "Quem sai de um parque de estacionamento deve ceder a passagem; ainda assim, deve avançar-se com cuidado observando o seu comportamento.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "c663cb765ccc": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "As pessoas entram e saem pelo lado em que o veículo está parado ou estacionado.",
+  "legal_reference": "CE art. 54.º"
+ },
+ "5b4917202cd2": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "O condutor pode sair pelo lado do volante quando este fica do lado oposto ao da paragem; com volante à esquerda e o carro parado à direita, sai pela esquerda.",
+  "legal_reference": "CE art. 54.º"
+ },
+ "7a49fc551120": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O gelo reduz a aderência e aumenta a distância de travagem, logo a distância de paragem; não altera o tempo de reação.",
+  "legal_reference": null
+ },
+ "5518f8e2f87b": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "É proibido parar ou estacionar em todos os lugares de visibilidade insuficiente.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "7ec9fd5036bb": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Dentro das localidades, o estacionamento faz-se nos locais destinados a esse efeito ou na faixa de rodagem junto ao limite direito.",
+  "legal_reference": "CE art. 48.º"
+ },
+ "6ed7b5d8568d": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A paragem exige que o condutor esteja pronto a retomar a marcha; se não estiver, a imobilização é estacionamento.",
+  "legal_reference": "CE art. 48.º"
+ },
+ "c2ffea2dbcb2": {
+  "answer": "d",
+  "confidence": 0.85,
+  "explanation": "A linha amarela contínua junto ao limite da faixa proíbe parar e estacionar, e é proibido parar ou estacionar a menos de 5 m do cruzamento.",
+  "legal_reference": "CE art. 49.º; RST art. 62.º, marca M12"
+ },
+ "610b28abd945": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A luz vermelha do sinal para peões obriga-os a parar e não atravessar.",
+  "legal_reference": null
+ },
+ "3a9d2d972809": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Amortecedores em bom estado mantêm as rodas em contacto com o piso, o que reduz a distância de travagem.",
+  "legal_reference": null
+ },
+ "86d0b7b834f6": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A linha amarela contínua junto ao limite da faixa proíbe parar e estacionar desse lado.",
+  "legal_reference": "RST art. 62.º, marca M12"
+ },
+ "c4b849643e72": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "A curva tem visibilidade reduzida e é proibido estacionar nos locais de visibilidade insuficiente; a proibição não abrange todas as curvas.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "beb9a040546c": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "A curva sinalizada tem visibilidade reduzida, onde é proibido parar ou estacionar.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "74c701b0f3bd": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Fora das localidades é proibido estacionar nas faixas de rodagem; dentro delas é permitido junto ao limite direito.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "873ee179f55d": {
+  "answer": "a",
+  "confidence": 0.45,
+  "explanation": "Pode imobilizar-se o veículo para uma descarga breve, porque isso é paragem; neste local a proibição abrange apenas o estacionamento.",
+  "legal_reference": "CE art. 48.º"
+ },
+ "ef5c7e1d125d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É proibido parar ou estacionar nos passeios e demais locais destinados aos peões.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "cfa40f9b24fb": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Quem presencia um acidente deve prestar o auxílio possível, por exemplo sinalizando o local ou chamando socorro.",
+  "legal_reference": null
+ },
+ "f0e80ee777e8": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A luz vermelha do semáforo obriga a parar todos os veículos, em qualquer das vias.",
+  "legal_reference": null
+ },
+ "2d40798f7f1e": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "É proibido parar ou estacionar a menos de 5 m para um e outro lado dos entroncamentos.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "81cd2814a655": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A menos de 5 m de um entroncamento é proibido parar ou estacionar.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "c93cbd04f547": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "É sempre proibido estacionar de forma a impedir o trânsito de veículos.",
+  "legal_reference": "CE art. 50.º"
+ },
+ "7d13e82a6d8a": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A luz vermelha do semáforo obriga a parar.",
+  "legal_reference": null
+ }
+}

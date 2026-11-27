@@ -1,0 +1,602 @@
+{
+ "ee195df6ea0a": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "Quem segue em frente tem prioridade sobre o condutor que, vindo em sentido contrário, muda de direção à esquerda; é este que deve ceder a passagem.",
+  "legal_reference": null
+ },
+ "3c69ddb21378": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "Seguindo em frente, não tenho de ceder a passagem ao automóvel que vem em sentido contrário; quem muda de direção à esquerda é que deve ceder.",
+  "legal_reference": null
+ },
+ "97a1a2ff1f68": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Para mudar de direção à direita deve ocupar-se, com a devida antecedência, a via de trânsito mais à direita, como indicam as setas no pavimento.",
+  "legal_reference": null
+ },
+ "e3012f8e77c7": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "[verificar] Pela configuração do local, parece que saio de uma via de acesso secundária, pelo que devo parar e ceder a passagem ao automóvel que circula na outra via.",
+  "legal_reference": null
+ },
+ "3c7bcab99517": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "[verificar] Nesta situação o automóvel ligeiro não tem de me ceder a passagem; a mudança de direção ou a velocidade moderada não me conferem prioridade.",
+  "legal_reference": null
+ },
+ "3bfdd0b9844b": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Nas zonas de coexistência é permitida a realização de jogos na via pública; quem sai da zona cede a passagem e o limite é inferior a 40 km/h.",
+  "legal_reference": "CE art. 78.º-A"
+ },
+ "3bef04478904": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Nas zonas de coexistência os utilizadores vulneráveis podem utilizar toda a largura da via pública.",
+  "legal_reference": "CE art. 78.º-A"
+ },
+ "2932cff3fd37": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A via de aceleração serve para os condutores regularem (ajustarem) a velocidade à do trânsito da via onde vão entrar, sem perderem o dever de ceder a passagem.",
+  "legal_reference": null
+ },
+ "d1bc2e27c846": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O sinal indica entroncamento com via sem prioridade: os condutores que nela transitem devem ceder-me a passagem.",
+  "legal_reference": "RST art. 21.º, sinal B9"
+ },
+ "7b138a606ac5": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "O veículo dos bombeiros assinala marcha de urgência, pelo que deve ser-lhe cedida a passagem, mesmo saindo de uma via com sinal de cedência.",
+  "legal_reference": "CE art. 64.º"
+ },
+ "47db9d2cc334": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "Os veículos dos bombeiros só gozam de prioridade quando assinalam a marcha de urgência; não são sempre prioritários.",
+  "legal_reference": "CE art. 64.º"
+ },
+ "0f11efbcbc20": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O sinal STOP obriga a parar antes de entrar no cruzamento e a ceder a passagem a todos os veículos que transitem na via em que se vai entrar.",
+  "legal_reference": "RST art. 21.º, sinal B2"
+ },
+ "3197b6c6df54": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Para sair para a área de serviço (à direita) deve aproximar-se, com antecedência, do limite direito da faixa de rodagem, ocupando a via mais à direita.",
+  "legal_reference": null
+ },
+ "92bf704f8dfd": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Sem sinalização, devo ceder a passagem ao veículo que se apresenta pela minha direita.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "849248b7b84c": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O veículo cinzento apresenta-se pela direita, pelo que tem prioridade e pode avançar.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "9976561450f2": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Sou eu que devo ceder a passagem, porque o outro veículo se apresenta pela minha direita.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "ffdf43bfc113": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os condutores devem ceder passagem aos velocípedes que atravessem a faixa de rodagem nas passagens assinaladas, dentro ou fora das localidades.",
+  "legal_reference": "CE art. 32.º"
+ },
+ "91ecffa4c672": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sinal de cedência de passagem obriga a ceder a passagem a todos os veículos que transitem na via de que me aproximo.",
+  "legal_reference": "RST art. 21.º, sinal B1"
+ },
+ "2987bfcfcacf": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Com o sinal de cedência de passagem, devo ceder a passagem a todos os veículos que transitem na via em que vou entrar, venham de onde vierem.",
+  "legal_reference": "RST art. 21.º, sinal B1"
+ },
+ "6c65cec85124": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O sinal B1 obriga a reduzir a velocidade e a ceder a passagem a todos os veículos da via onde se vai entrar; não obriga a parar.",
+  "legal_reference": "RST art. 21.º, sinal B1"
+ },
+ "f0fcd85c5671": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "O velocípede que circula na rotunda tem prioridade sobre quem nela entra, mas deve ceder a passagem aos veículos em marcha de urgência.",
+  "legal_reference": "CE art. 64.º"
+ },
+ "5fd4be8fbce5": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "O ciclista já circula na rotunda e eu tenho sinal de cedência de passagem, pelo que o velocípede tem prioridade.",
+  "legal_reference": "RST art. 21.º, sinal B1"
+ },
+ "49181421a5be": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "O veículo que surge pela direita tem prioridade, pelo que devo ceder-lhe a passagem.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "a28fc68122d9": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Num troço demasiado estreito, cede a passagem quem chega depois; como cheguei primeiro e o veículo não está em marcha de urgência, tenho prioridade.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "1f0e7ff17458": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Num troço demasiado estreito, cede a passagem o condutor que chega depois; tendo chegado primeiro, posso avançar.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "99ad9a64022e": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O sinal B9 indica entroncamento com via sem prioridade, pelo que se tem prioridade; numa curva de visibilidade reduzida é proibido inverter o sentido de marcha.",
+  "legal_reference": "CE art. 45.º; RST sinal B9"
+ },
+ "00edfd5b13b1": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "É proibido inverter o sentido de marcha nas curvas ou onde a visibilidade seja insuficiente; deve prosseguir-se e desistir da manobra.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "d199d1db7844": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A ambulância está parada e não assinala marcha de urgência; ao iniciar a marcha a partir do estacionamento deve ceder a passagem.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "e378632b1644": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Sem sinais de marcha de urgência, a ambulância que inicia a marcha a partir do estacionamento deve ceder a passagem.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "f95c409b0583": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A ambulância está estacionada e não assinala marcha de urgência, pelo que se pode prosseguir a marcha com as devidas cautelas.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "9f6e8d8d311d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Para mudar de direção à direita, o condutor deve aproximar-se com antecedência do limite direito da faixa de rodagem e fazer a manobra no trajeto mais curto.",
+  "legal_reference": "CE art. 43.º"
+ },
+ "7a0e2b877662": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Na mudança de direção à direita, o veículo deve aproximar-se quanto possível do limite direito da faixa de rodagem.",
+  "legal_reference": "CE art. 43.º"
+ },
+ "9165e1c7e5cb": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Quem inicia a marcha, sem assinalar marcha de urgência, deve ceder a passagem aos veículos que já circulam na via.",
+  "legal_reference": null
+ },
+ "afb8a4246079": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O condutor da frente vai mudar de direção à esquerda, cortando o sentido contrário; deve ceder a passagem a quem segue em frente.",
+  "legal_reference": "CE art. 29.º"
+ },
+ "2e67c015d339": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "O veículo em sentido contrário vai virar à esquerda e tem de ceder a passagem a quem segue em frente.",
+  "legal_reference": "CE art. 29.º"
+ },
+ "f20f91afd246": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Quem entra numa autoestrada ou via reservada pelos ramais de acesso deve sempre ceder a passagem a quem já nela circula.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "428b739bb599": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Quem entra numa rotunda deve ceder a passagem, regra que se aplica também aos condutores de velocípedes.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "5f22127785f7": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O veículo de socorro assinala marcha de urgência com os avisadores luminosos; qualquer condutor lhe deve ceder a passagem.",
+  "legal_reference": "CE art. 65.º"
+ },
+ "4859cb44f685": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O veículo de polícia não assinala marcha de urgência e apresenta-se pela esquerda, pelo que é ele que deve ceder a passagem.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "0e8cc8a41c94": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Tem-se prioridade sobre o veículo de polícia que surge pela esquerda sem marcha de urgência; mantém-se a velocidade com as devidas precauções.",
+  "legal_reference": "CE art. 29.º"
+ },
+ "34ac14d87aa4": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O veículo de polícia sem marcha de urgência segue as regras gerais; apresentando-se pela esquerda, deve ceder a passagem.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "931b87e23b4b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Todo o condutor é obrigado a ceder a passagem aos veículos que saiam de uma passagem de nível.",
+  "legal_reference": "CE art. 31.º n.º 2"
+ },
+ "70a930277fb5": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Deve ceder-se sempre a passagem aos veículos que saiam de uma passagem de nível.",
+  "legal_reference": "CE art. 31.º n.º 2"
+ },
+ "070b706d4bc7": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A ambulância assinala marcha de urgência com luzes azuis, por isso deve ceder-se-lhe a passagem, mesmo na passagem estreita.",
+  "legal_reference": "CE art. 65.º"
+ },
+ "e3b82f281e2a": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Os veículos em missão urgente de socorro, assinalando a marcha, têm prioridade sobre os restantes condutores.",
+  "legal_reference": "CE art. 65.º"
+ },
+ "414744c13b87": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "A ambulância assinala marcha de urgência com o avisador luminoso, pelo que se lhe deve ceder a passagem.",
+  "legal_reference": "CE art. 65.º"
+ },
+ "c50d93546982": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "A ambulância assinala marcha de urgência, pelo que qualquer condutor lhe deve ceder a passagem.",
+  "legal_reference": "CE art. 65.º"
+ },
+ "9e754566d2ab": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Quem entra numa rotunda deve sempre ceder a passagem, como também indica o sinal B1.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "0117e2619a60": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "O velocípede apresenta-se pela direita no cruzamento, pelo que tem prioridade e pode avançar.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "a6c62866de4e": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Nos cruzamentos e entroncamentos cede-se a passagem a quem se apresenta pela direita, incluindo velocípedes.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "6dc2b90af56d": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "O veículo dos bombeiros não assinala marcha de urgência e apresenta-se pela esquerda, por isso deve ceder a passagem.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "a25fbd7acd25": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O sinal STOP obriga a parar antes de entrar no cruzamento e a ceder a passagem a todos os veículos.",
+  "legal_reference": "RST sinal B2"
+ },
+ "3aed9664b3db": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Circula-se na autoestrada; o veículo dos bombeiros, sem marcha de urgência, entra pela via de aceleração e deve ceder a passagem.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "3010029f1fa3": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Todos os utentes da via pública, incluindo os peões, têm direitos e deveres; os peões também devem atravessar com cuidado.",
+  "legal_reference": null
+ },
+ "558580f0b78c": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O sinal B8 indica cruzamento com via sem prioridade: são os outros condutores que devem ceder a passagem.",
+  "legal_reference": "RST art. 21.º, sinal B8"
+ },
+ "138c88fd4a85": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O sinal B8 dá prioridade a quem circula nesta via; prossegue-se com velocidade moderada e as cautelas necessárias.",
+  "legal_reference": "RST art. 21.º, sinal B8"
+ },
+ "3c60a0e82523": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Perante o sinal STOP é obrigatório parar e só iniciar a marcha depois de ceder a passagem a todos os veículos.",
+  "legal_reference": "RST sinal B2"
+ },
+ "47d05b1f3906": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Seguindo em frente, o veículo que vem em sentido contrário não corta a trajetória; se virar à esquerda é ele que deve ceder.",
+  "legal_reference": "CE art. 29.º"
+ },
+ "6711605bd580": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Ao virar à direita não se corta a trajetória do veículo em sentido contrário; se este virar à esquerda, é ele que deve ceder.",
+  "legal_reference": "CE art. 29.º"
+ },
+ "15d7a3a7de9d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Quem sai de um parque de estacionamento deve sempre ceder a passagem.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "1863ed6b7e7a": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Quem sai de um prédio ou caminho particular deve sempre ceder a passagem.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "545567435e2d": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A ambulância está estacionada e não assinala marcha de urgência; ao entrar na via deve ceder a passagem.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "b64498abbfb6": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A mudança de direção à direita faz-se junto ao limite direito da faixa de rodagem e no trajeto mais curto.",
+  "legal_reference": "CE art. 43.º"
+ },
+ "ad8a6c0a38f3": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Cede-se a passagem à ambulância em marcha de urgência; o veículo de tração animal que vira à esquerda deve ceder a passagem.",
+  "legal_reference": "CE art. 65.º; CE art. 32.º"
+ },
+ "2cb03b3a761a": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "Cede-se a passagem à ambulância em marcha de urgência; o veículo de tração animal que vira à esquerda não tem prioridade sobre quem segue em frente.",
+  "legal_reference": "CE art. 65.º"
+ },
+ "6d7752bbf990": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O painel adicional sob o sinal B3 mostra que a via com prioridade vira à direita.",
+  "legal_reference": "RST sinal B3"
+ },
+ "9e1a99156540": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O painel adicional indica que a via com prioridade muda de direção, virando à direita.",
+  "legal_reference": "RST sinal B3"
+ },
+ "1806d7a1c829": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A cedência de passagem aos veículos em marcha de urgência não se aplica a quem entra na autoestrada pelos ramais de acesso; esses devem ceder.",
+  "legal_reference": "CE art. 65.º n.º 1; CE art. 31.º"
+ },
+ "576d7cf2271b": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "O velocípede vai atravessar a faixa de rodagem na passagem assinalada, por isso deve ceder-se-lhe a passagem.",
+  "legal_reference": "CE art. 32.º n.º 3"
+ },
+ "bcd358aa263a": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os condutores devem ceder a passagem aos velocípedes que atravessem a faixa de rodagem nas passagens assinaladas.",
+  "legal_reference": "CE art. 32.º n.º 3"
+ },
+ "131e24da0e80": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "O velocípede vai atravessar na passagem assinalada, pelo que se lhe deve ceder a passagem.",
+  "legal_reference": "CE art. 32.º n.º 3"
+ },
+ "bc9d9ed4541d": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O veículo da polícia não assinala marcha de urgência e apresenta-se pela esquerda, devendo ceder a passagem.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "f260174feb7a": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Sem marcha de urgência, o veículo de polícia cumpre as regras gerais e cede a passagem a quem surge pela sua direita.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "f7e7091f499c": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Tem-se prioridade sobre o veículo da polícia que se apresenta pela esquerda sem marcha de urgência.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "48ef61c48f7c": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O outro condutor está perante o sinal STOP, pelo que deve parar e ceder a passagem, mesmo surgindo pela direita.",
+  "legal_reference": "RST sinal B2"
+ },
+ "a45c0ba9f207": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Ao entrar numa rotunda deve ceder-se a passagem aos veículos que nela circulam.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "142df650ef4c": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Quem entra na rotunda cede a passagem ao veículo cinzento que já nela circula.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "6db8b769d6f0": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "O outro veículo apresenta-se pela direita na intersecção, pelo que se deve ceder-lhe a passagem.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "2f44baed9276": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Na intersecção cede-se a passagem ao veículo que se apresenta pela direita.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "13c49bb96533": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O veículo da direita entra na autoestrada pelo ramal de acesso, sinalizado com o sinal B1, e deve ceder a passagem.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "4f336d03c802": {
+  "answer": "c",
+  "confidence": 0.45,
+  "explanation": "[verificar] Não se vê nenhum veículo pela direita; segundo a regra geral, quem surge pela esquerda deve ceder a passagem.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "8177eebc55c8": {
+  "answer": "c",
+  "confidence": 0.45,
+  "explanation": "[verificar] Segundo a regra geral, deve ceder a passagem o condutor que não tem o outro veículo à sua esquerda; aqui parece ser o outro condutor.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "e128c8b40424": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O veículo dos bombeiros assinala marcha de urgência com luzes azuis, pelo que pode avançar e os outros devem ceder-lhe a passagem.",
+  "legal_reference": "CE art. 65.º"
+ },
+ "3af9836d5c7d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O sinal STOP obriga a parar e a ceder a passagem a todos os veículos.",
+  "legal_reference": "RST sinal B2"
+ },
+ "4518bb74ac69": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "O condutor do velocípede vira à esquerda e não se apresenta pela direita dos outros condutores, pelo que deve ceder a passagem.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "c2194e3832c5": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Quem sai de um caminho particular deve ceder a passagem; o condutor do velocípede pode avançar.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "c5776082dc14": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Quem sai de um prédio particular deve sempre ceder a passagem, também aos velocípedes.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "93918ae5cafa": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Ao sair de um prédio particular deve ceder-se a passagem a todos os veículos, incluindo os que não têm motor.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "fa0659c33948": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "O veículo dos bombeiros não assinala marcha de urgência e surge pela esquerda, pelo que se pode avançar em primeiro lugar.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "308c23182bb3": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "O veículo apresenta-se pela esquerda, pelo que se tem prioridade; avança-se com as devidas cautelas.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "3affeb1ac57e": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "O veículo da esquerda deve ceder a passagem a quem se lhe apresenta pela direita.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "582374651470": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "O outro condutor apresenta-se pela direita, pelo que se lhe deve ceder a passagem.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "d83ae160d834": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Numa passagem estreita, deve ceder a passagem quem chega depois ao troço; o veículo vermelho ainda não chegou.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "ef47eeab76f5": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Numa passagem estreita, deve ceder quem chega depois; o veículo vermelho ainda não chegou à zona estreita.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "594cd80ff837": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Quem sai de um caminho particular deve sempre ceder a passagem; ser dos bombeiros não basta, só a marcha de urgência assinalada dá prioridade.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "48e12d74f312": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O sinal de obrigação só permite seguir em frente ou virar à direita; é proibido virar à esquerda.",
+  "legal_reference": "RST sinal D"
+ },
+ "6bbc6f95047e": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "A ambulância entra na autoestrada pelo ramal de acesso; aí, mesmo em marcha de urgência, deve ceder a passagem.",
+  "legal_reference": "CE art. 65.º n.º 1; CE art. 31.º"
+ },
+ "3519eef3fa3d": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "A cedência de passagem aos veículos de urgência não se aplica quando estes entram na autoestrada pelos ramais de acesso.",
+  "legal_reference": "CE art. 65.º n.º 1; CE art. 31.º"
+ },
+ "a517ca376ff5": {
+  "answer": "c",
+  "confidence": 0.65,
+  "explanation": "O motociclo apresenta-se pela direita, por isso cede-se-lhe a passagem; ele, por sua vez, cede ao camião, que surge à sua direita. Avança-se em último lugar.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "fa2470a56f38": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Dentro da rotunda o velocípede tem os mesmos direitos que os outros veículos; só tem de ceder especialmente aos veículos em marcha de urgência.",
+  "legal_reference": "CE art. 65.º"
+ }
+}

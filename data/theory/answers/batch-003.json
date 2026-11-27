@@ -1,0 +1,602 @@
+{
+ "a69c703a58cd": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Com chuva, neve ou gelo a aderência diminui e a distância de travagem aumenta, pelo que é preciso aumentar a distância de segurança.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "e4d00609350d": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "A chuva reduz a aderência dos pneus ao piso e diminui a visibilidade.",
+  "legal_reference": null
+ },
+ "00072c66f3f7": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Recolher e analisar continuamente a informação do ambiente rodoviário, comparando-a com a experiência, permite antecipar as situações de trânsito.",
+  "legal_reference": null
+ },
+ "350d75989509": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "A marcha atrás é proibida nos túneis, independentemente do número de vias ou da visibilidade.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "39fe7eb33ae4": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "A inversão do sentido de marcha é proibida em todos os túneis.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "2d3515dca0e8": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "É proibido inverter o sentido de marcha nas passagens de nível, sem exceções.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "46c84b94de00": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Com chuva e frio, as botas impermeáveis protegem melhor e dão mais segurança no manuseamento dos comandos do que galochas de borracha.",
+  "legal_reference": null
+ },
+ "adf1e0d5efd1": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O sinal A12 indica a proximidade de um troço onde é frequente a ação de vento lateral intenso.",
+  "legal_reference": "RST, sinal A12"
+ },
+ "a369e642e2b8": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Um estado emocional alterado (tristeza, ansiedade) reduz a atenção e aumenta o tempo de reação.",
+  "legal_reference": null
+ },
+ "0456fbc4e625": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A distração atrasa a perceção do perigo, pelo que o tempo de reação fica mais longo.",
+  "legal_reference": null
+ },
+ "9c3e4ddb6b48": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "As marcas em forma de V amarelas (M21) recomendam a distância de segurança ao veículo da frente.",
+  "legal_reference": "RST, marca M21"
+ },
+ "f6bed91442f4": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "Não é permitido inverter a marcha neste ponto: está numa passagem de peões e junto a uma linha contínua, que não pode ser transposta.",
+  "legal_reference": "RST, marca M1"
+ },
+ "6e58edf1b32b": {
+  "answer": "a",
+  "confidence": 0.45,
+  "explanation": "A via parece ter visibilidade suficiente e não há proibição; o veículo que sai do caminho particular é que deve ceder a passagem. Confirmar largura da via.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "e7aa890737b2": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Deve manter-se distância suficiente em relação ao veículo da frente e distância lateral aos restantes veículos, ou seja, a todo o trânsito à volta.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "edc29c47266d": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "A inversão do sentido de marcha é sempre proibida nas pontes.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "786486bf9a6e": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Com piso escorregadio a distância de travagem aumenta, por isso deve aumentar-se a distância de segurança.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "23d81fc33a56": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Trata-se de uma curva de visibilidade reduzida, onde a marcha atrás é proibida.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "4df39bbd64e0": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É proibido inverter o sentido de marcha nas curvas de visibilidade reduzida.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "18574c024599": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A marcha atrás só é proibida nas curvas de visibilidade reduzida, não em todas as curvas.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "03eac7539bdd": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Dentro das localidades, de noite, os sinais sonoros têm de ser substituídos por sinais luminosos.",
+  "legal_reference": "CE art. 23.º"
+ },
+ "661c9007bd7b": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "A marcha atrás é proibida em todos os túneis, em qualquer circunstância.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "c32e64ad9f6e": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "Com chuva a aderência diminui e, por isso, a distância de travagem aumenta.",
+  "legal_reference": null
+ },
+ "dc68aa573f30": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "É uma curva onde a visibilidade não é suficiente, pelo que a marcha atrás é proibida.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "46fa357ff0ab": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Os carris são escorregadios e reduzem a aderência, sobretudo com humidade; não se deve circular sobre eles.",
+  "legal_reference": null
+ },
+ "2608f7ac2f3c": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "O estado emocional é um fator interno do condutor e afeta o tempo de reação; a distância de travagem depende do veículo, da velocidade e do piso.",
+  "legal_reference": null
+ },
+ "e7e00950c5fe": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "O álcool atrasa a adaptação dos olhos e dificulta a recuperação após o encandeamento; não reduz o tempo de reação nem melhora a atenção.",
+  "legal_reference": null
+ },
+ "e530c0c4f7be": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "Para iniciar a marcha é obrigatório assinalar com antecedência e tomar as precauções necessárias para evitar acidentes.",
+  "legal_reference": "CE art. 12.º"
+ },
+ "56965e8a672d": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "A previsão e a antecipação dependem sobretudo da atitude do condutor perante a condução e os riscos.",
+  "legal_reference": null
+ },
+ "6bdac2256201": {
+  "answer": "c",
+  "confidence": 0.55,
+  "explanation": "A 2.ª via da ficha de inspeção deve ser pedida ao centro de inspeções que realizou essa inspeção.",
+  "legal_reference": null
+ },
+ "64d49f878380": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Mesmo pequenas quantidades de álcool afetam a condução, e o efeito não desaparece com um passeio nem com um café.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "e0e1f71ed375": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Os fusíveis protegem a instalação elétrica contra curto-circuitos e sobrecargas.",
+  "legal_reference": null
+ },
+ "9c6da3e1c74d": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Durante o transporte de congelados, cabe ao condutor vigiar a temperatura da caixa.",
+  "legal_reference": null
+ },
+ "16114dd6023d": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Deve praticar-se uma condução económica, que poupa combustível, reduz a poluição e é mais segura.",
+  "legal_reference": null
+ },
+ "9aae30cd2544": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Nos motociclos é proibido o transporte de passageiros com idade inferior a 7 anos (salvo veículos com caixa rígida para passageiros).",
+  "legal_reference": "CE art. 91.º"
+ },
+ "671449803fa3": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Com a cisterna a meio, o líquido desloca-se nas travagens e curvas, criando forças que instabilizam o veículo.",
+  "legal_reference": null
+ },
+ "d0c16d484d61": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "É proibido inverter o sentido de marcha nas passagens de nível.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "16be481f88e8": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "São setas de desvio: indicam a conveniência ou obrigação de passar para a via que apontam.",
+  "legal_reference": "RST, marcas M16"
+ },
+ "24ce54cde43f": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os espelhos retrovisores são indispensáveis para conhecer o trânsito à retaguarda e conduzir com segurança.",
+  "legal_reference": null
+ },
+ "be28fa81fc11": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Fora das localidades deve circular-se pela via mais à direita; dentro das localidades usa-se a via mais conveniente ao destino.",
+  "legal_reference": "CE art. 13.º e 14.º"
+ },
+ "06dce69cb7a8": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Nesta intersecção sem sinalização, deve ceder-se a passagem ao veículo que se apresenta pela direita.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "9dfb30abddef": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Adaptar a condução às características do local é uma das técnicas da condução defensiva.",
+  "legal_reference": null
+ },
+ "e6605463cf98": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A posição de marcha faz-se pelo lado direito da faixa de rodagem, sobretudo numa curva.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "2e3e4d1be365": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Dentro das localidades deve utilizar-se a via de trânsito mais conveniente ao destino.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "cba3634429f5": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Dentro das localidades usa-se a via mais conveniente ao destino; esta via, com seta em frente, serve para seguir em frente.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "1d0fb6488ac1": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É o utilizador do veículo que é responsável pela sua manutenção.",
+  "legal_reference": null
+ },
+ "9d850c78f71b": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "O condutor defensivo adapta o seu comportamento ao dos outros utentes, prevendo os seus erros.",
+  "legal_reference": null
+ },
+ "171e5b589312": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "A linha contínua não pode ser pisada nem transposta.",
+  "legal_reference": "RST, marca M1"
+ },
+ "155ee83774c0": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A linha contínua impede a inversão de marcha, porque não pode ser transposta.",
+  "legal_reference": "RST, marca M1"
+ },
+ "cb2e6d7dccd9": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "Os tranquilizantes provocam sonolência e reduzem os reflexos e a atenção, prejudicando a condução.",
+  "legal_reference": null
+ },
+ "8c305d0d46e4": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os espelhos devem ser observados com regularidade, de forma rápida, para conhecer sempre o trânsito à retaguarda.",
+  "legal_reference": null
+ },
+ "c2ac549d5324": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Antes da entrada e saída de passageiros, o veículo deve estar completamente imobilizado.",
+  "legal_reference": null
+ },
+ "621f85e9f56b": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "Para efeitos de cálculo de peso, convenciona-se atribuir 75 kg ao condutor.",
+  "legal_reference": null
+ },
+ "306559137848": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Não é permitido avançar entre filas de veículos; deve manter-se a posição na via e a distância lateral.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "112d80de854e": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Antes de uma viagem deve verificar-se o nível do líquido de refrigeração, entre outros níveis.",
+  "legal_reference": null
+ },
+ "b2a3df8628df": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "A marcha atrás é proibida nas pontes.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "34021c566529": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "O Código da Estrada proíbe a marcha cuja lentidão cause embaraço injustificado aos outros utentes, com coima de 60 a 300 euros.",
+  "legal_reference": "CE art. 26.º"
+ },
+ "c0a441835a04": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Em filas paralelas, mudar de fila não traz vantagem e aumenta o risco; deve manter-se na mesma fila.",
+  "legal_reference": "CE art. 15.º"
+ },
+ "b823d6338be2": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "De noite a informação visual é menor, o que dificulta a perceção e a tomada de decisão.",
+  "legal_reference": null
+ },
+ "b2fd79a0b3b2": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sinal D6 indica uma via reservada a veículos de transporte público, onde é proibido circular.",
+  "legal_reference": "RST, sinal D6"
+ },
+ "5473f654d506": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Conduzir defensivamente é adequar o comportamento tendo em conta o comportamento dos outros utentes.",
+  "legal_reference": null
+ },
+ "de66b44d66ef": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Numa via estreita, a largura da faixa e dos veículos com que se cruza são decisivas para manter distância lateral segura.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "7797007150e0": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A saída do passageiro pelo lado da faixa de rodagem é perigosa para ele e para o trânsito.",
+  "legal_reference": "CE art. 54.º"
+ },
+ "4da4e9044d6c": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Com o veículo parado à direita, os passageiros devem entrar e sair pelo lado direito.",
+  "legal_reference": "CE art. 54.º"
+ },
+ "07969ef8b40d": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A via de aceleração resulta do alargamento da faixa e permite aos veículos que entram ganhar velocidade; não é a via da esquerda.",
+  "legal_reference": "CE art. 1.º"
+ },
+ "579954232be9": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Trata-se de uma curva de visibilidade reduzida, onde a inversão de marcha é proibida.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "6475dd41fef2": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A escolha de um local adequado é uma das precauções para descarregar um veículo.",
+  "legal_reference": "CE art. 56.º"
+ },
+ "2d241176774f": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "O condutor parou num local onde a paragem é proibida (linha amarela), não escolhendo um local adequado para descarregar.",
+  "legal_reference": "RST, marca M12"
+ },
+ "af8a36654fd5": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "A cancela fechada da ponte móvel obriga a aguardar a sua abertura.",
+  "legal_reference": "RST, sinal A10"
+ },
+ "ee6bde0c5644": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A recolha de informação é feita sobretudo através da visão, não da audição.",
+  "legal_reference": null
+ },
+ "1b1a271fe6ac": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A audição contribui sobretudo para a recolha de informação.",
+  "legal_reference": null
+ },
+ "6b79ddcceb79": {
+  "answer": "c",
+  "confidence": 0.5,
+  "explanation": "O obstáculo está do lado do veículo que vem em sentido contrário, por isso é ele que deve ceder a passagem.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "1867d35e0929": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "Numa autoestrada a marcha atrás é proibida.",
+  "legal_reference": "CE art. 72.º"
+ },
+ "70ac37bd383d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Nas autoestradas a marcha atrás é sempre proibida.",
+  "legal_reference": "CE art. 72.º"
+ },
+ "5f5368689caf": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "Há um veículo parado que estreita a minha metade da via, pelo que devo ceder a passagem ao veículo que vem em sentido contrário em vez de avançar em simultâneo.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "a9bea300835c": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Todos os condutores devem ceder a passagem aos veículos que saem de uma passagem de nível.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "1c099df792dd": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "As marcas amarelas (provisórias) mostram uma via de trânsito em cada sentido.",
+  "legal_reference": null
+ },
+ "4e636b0da04f": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Com o trânsito que se verifica, a inversão do sentido de marcha não é possível em segurança neste momento.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "9d46188130a6": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A guia de transporte de mercadorias perigosas deve indicar a designação técnica e a classe da mercadoria.",
+  "legal_reference": null
+ },
+ "a279b375d482": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O utilizador deve cuidar de todos os componentes para os manter em perfeitas condições de funcionamento.",
+  "legal_reference": null
+ },
+ "5290e4a01e5a": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "O agente de frente com o braço levantado e a palma da mão para a frente manda parar o trânsito que vem de frente, ou seja, a minha via.",
+  "legal_reference": "RST art. 103.º"
+ },
+ "667152175134": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "A inversão do sentido de marcha é proibida em todas as pontes.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "19ee59d36b3c": {
+  "answer": "c",
+  "confidence": 0.65,
+  "explanation": "Para obter título de condução é preciso ter residência habitual em Portugal (ou ser estudante cá há 185 dias).",
+  "legal_reference": "RHLC art. 18.º"
+ },
+ "0c279f65909c": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "A obrigação de ceder a passagem a veículos sobre carris aplica-se nos cruzamentos e entroncamentos, não em todas as situações.",
+  "legal_reference": "CE art. 32.º"
+ },
+ "da3ab02c2bfb": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "As vias sob os painéis da A1 Norte seguem para esse destino; a via da direita destina-se à saída para a N117.",
+  "legal_reference": null
+ },
+ "eb24b6059544": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "É uma seta de desvio, que indica a conveniência de passar para a via que aponta.",
+  "legal_reference": "RST, marcas M16"
+ },
+ "30b62752ab15": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "É uma curva de visibilidade reduzida, onde é proibido inverter a marcha; a guia não é a razão.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "85d7abe48f78": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Pode contornar-se o veículo parado, desde que se sinalize e tomem todas as precauções.",
+  "legal_reference": "CE art. 21.º"
+ },
+ "e07d5c536020": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "O sinal STOP obriga-me a ceder a todos; o veículo da frente cede ao da esquerda (que lhe surge pela direita) e o veículo de tração animal cede aos veículos a motor.",
+  "legal_reference": "CE art. 30.º e 32.º; RST, sinal B2"
+ },
+ "1b3d2ef13785": {
+  "answer": "d",
+  "confidence": 0.65,
+  "explanation": "Com o sinal STOP, devo ceder a passagem a todos os veículos da via em que vou entrar, pelo que passo em último lugar.",
+  "legal_reference": "RST, sinal B2"
+ },
+ "5438a4da4e57": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Não se deve circular entre filas de veículos; é perigoso e não é permitido.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "4c4d53fd617b": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "A via em que circulo está sob o painel que indica Porto (A1), pelo que estou bem posicionado.",
+  "legal_reference": null
+ },
+ "951a369f9848": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "O Carregado é servido pelas mesmas vias da A1; posso manter-me na via em que circulo.",
+  "legal_reference": null
+ },
+ "4880dbbd0b17": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "É proibido inverter o sentido de marcha nas pontes.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "a175ecb83d6e": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "A posição de marcha faz-se pelo lado direito da faixa de rodagem.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "3d7dd31d3066": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "A carga deve ser disposta de modo a assegurar o equilíbrio do veículo, parado ou em marcha; a altura máxima de 4 m conta-se a partir do solo.",
+  "legal_reference": "CE art. 56.º"
+ },
+ "4d5e8af50b5f": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Os condutores de veículos prioritários em missão devem sempre respeitar as ordens dos agentes reguladores do trânsito.",
+  "legal_reference": "CE art. 64.º"
+ },
+ "048ab4b98e01": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O sinal C12 proíbe a inversão do sentido de marcha.",
+  "legal_reference": "RST, sinal C12"
+ },
+ "71c366b37961": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O sinal C12 proíbe a inversão do sentido de marcha neste local.",
+  "legal_reference": "RST, sinal C12"
+ },
+ "87c8bb8b0d83": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Não se deve entrar na passagem de nível quando as instruções dos agentes ferroviários ou a sinalização o proibirem.",
+  "legal_reference": "CE art. 67.º"
+ },
+ "84089cb99003": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "A inversão do sentido de marcha é sempre proibida nas pontes.",
+  "legal_reference": "CE art. 45.º"
+ }
+}

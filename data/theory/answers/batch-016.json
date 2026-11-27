@@ -1,0 +1,602 @@
+{
+ "15a750e44659": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "À noite, no cruzamento com outro veículo, devem usar-se as luzes de cruzamento para não encandear.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "9fb7f3a1ab9f": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Nas rotundas, sem prejuízo das regras de posicionamento para sair, deve usar-se a via de trânsito mais conveniente ao destino.",
+  "legal_reference": "CE art. 14.º-A"
+ },
+ "72c37113efd0": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Deve utilizar-se a via de trânsito mais conveniente ao destino, respeitando as regras de posicionamento para a saída.",
+  "legal_reference": "CE art. 14.º-A"
+ },
+ "cd09d6380849": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "À frente existe uma lomba que reduz a visibilidade; a inversão do sentido de marcha é proibida nas lombas e onde a visibilidade é insuficiente.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "22da70d25e53": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "No cruzamento com outros veículos é obrigatório trocar os máximos pelos médios (luzes de cruzamento).",
+  "legal_reference": "CE art. 61.º"
+ },
+ "a5a33ef57eec": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os máximos devem ser apagados no cruzamento com outros veículos, pessoas ou animais.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "6fd937cd0622": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "O automóvel branco apresenta-se pela direita do veículo que sai da rua à direita, e este apresenta-se pela minha direita; logo passa o branco, depois o da direita e por fim eu.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "c7457009b868": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Para sair por outra saída que não a primeira, só se ocupa a via da direita depois de passar a saída imediatamente anterior.",
+  "legal_reference": "CE art. 14.º-A"
+ },
+ "648e85f86553": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os veículos de tração animal podem ocupar a via mais à direita, mas devem facultar a saída aos condutores que se posicionam à sua esquerda para sair.",
+  "legal_reference": "CE art. 14.º-A"
+ },
+ "629f9c603e3c": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Com nevoeiro e neve a visibilidade é insuficiente, pelo que se devem usar as luzes de cruzamento e as de nevoeiro.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "0e67dacf3e6a": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Com visibilidade reduzida e no cruzamento com outros veículos devem usar-se as luzes de cruzamento.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "a842a1e944df": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Os condutores de motociclos devem circular sempre, de dia e de noite, com as luzes de cruzamento à frente e de presença atrás.",
+  "legal_reference": "CE art. 93.º"
+ },
+ "2dfb58485bc6": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "A via sobe e forma uma lomba que limita a visibilidade; a inversão do sentido de marcha é proibida onde a visibilidade é insuficiente.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "d6c0f6d90522": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Nos cruzamentos e entroncamentos deve ceder-se a passagem aos veículos que se deslocam sobre carris, como o elétrico.",
+  "legal_reference": "CE art. 32.º"
+ },
+ "21bca7254cb6": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Numa via com intenso trânsito de veículos pesados, o mais seguro é seguir até à rotunda e aí tomar a direção pretendida.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "0cf2b6ea8b42": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sinal STOP obriga a parar e a ceder a passagem a todos os veículos que circulam na via em que se entra.",
+  "legal_reference": "RST art. 21.º, sinal B2"
+ },
+ "5a76078d4796": {
+  "answer": "d",
+  "confidence": 0.55,
+  "explanation": "De noite é sempre obrigatório circular com luzes de cruzamento ou de estrada; não se pode circular apenas com as luzes de presença.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "68ca292a5795": {
+  "answer": "d",
+  "confidence": 0.9,
+  "explanation": "Os sinais sonoros só são permitidos em caso de perigo iminente ou fora das localidades nas situações previstas; aqui nenhuma se verifica.",
+  "legal_reference": "CE art. 22.º"
+ },
+ "12bad936890c": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Ao virar à direita não tenho ninguém pela direita; o preto cede-me a passagem e o castanho cede ao preto, que lhe surge pela direita.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "bf9e3eac9d37": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "As setas de desvio indicam a conveniência de passar para a via de trânsito para onde apontam.",
+  "legal_reference": "RST art. 63.º, M16"
+ },
+ "1785b0af6ab9": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "As setas da imagem são setas de desvio, que indicam a conveniência de mudar de via; as que orientam os sentidos junto a cruzamentos são as setas de seleção.",
+  "legal_reference": "RST art. 63.º, M16"
+ },
+ "cbce47c20d85": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A inversão do sentido de marcha é proibida nas curvas, cruzamentos ou entroncamentos de visibilidade reduzida.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "c74493b9b37f": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Com visibilidade insuficiente, como na queda de neve, devem usar-se as luzes de cruzamento.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "efb0afa5250f": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Para sair na primeira saída deve ocupar-se a via da direita, circulando o mais à direita possível.",
+  "legal_reference": "CE art. 14.º-A"
+ },
+ "cb005b75bfde": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Entre veículos da mesma categoria recua o que sobe, salvo se a manobra for manifestamente mais fácil para o que desce.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "7dd424a7e855": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "Com distâncias idênticas e veículos da mesma categoria, deve recuar o que vai a subir, salvo se a manobra for manifestamente mais fácil para o que desce.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "6b9fccf73261": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os velocípedes podem ocupar a via mais à direita da rotunda, mas devem facultar a saída aos condutores que se aproximam pela esquerda para sair.",
+  "legal_reference": "CE art. 14.º-A"
+ },
+ "d030d70654b9": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Nas rotundas o trânsito faz-se de forma a dar a esquerda à parte central.",
+  "legal_reference": "CE art. 16.º"
+ },
+ "1aa0d459fdc8": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Nas rotundas é obrigatório dar a esquerda à parte central; nunca se pode circular dando-lhe a direita.",
+  "legal_reference": "CE art. 16.º"
+ },
+ "4e30ea04e9fd": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "Na rotunda circula-se dando a esquerda à placa central, em sentido giratório.",
+  "legal_reference": "CE art. 16.º"
+ },
+ "f228c1ec1de2": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Com chuva e visibilidade reduzida, num local iluminado e com um peão à frente, devem usar-se as luzes de cruzamento.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "b88a37ceda69": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Transitando a menos de 100 m do veículo da frente, e em local iluminado, devem usar-se as luzes de cruzamento.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "052d20bad603": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "O veículo de polícia não assinala marcha de urgência e apresenta-se pela esquerda, por isso deve ceder a passagem a quem vem pela sua direita.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "7f750a720dcc": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Um veículo de polícia só tem prioridade quando transita em missão urgente e assinala adequadamente a sua marcha.",
+  "legal_reference": "CE art. 64.º e 65.º"
+ },
+ "dc198848f97d": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A marcha atrás só é permitida como manobra auxiliar ou de recurso, lentamente e no menor trajeto possível.",
+  "legal_reference": "CE art. 46.º"
+ },
+ "5ac04e21716d": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "A luz de cruzamento (médios) ilumina a via para a frente numa distância até 30 m.",
+  "legal_reference": "CE art. 60.º"
+ },
+ "01043f89cbb7": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Nas rotundas deve dar-se sempre a esquerda à parte central.",
+  "legal_reference": "CE art. 16.º"
+ },
+ "69ba1c7277e2": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Com chuva intensa a visibilidade é insuficiente, sendo obrigatório o uso das luzes de cruzamento, mesmo de dia.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "c65559f115d3": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A chuva intensa torna a visibilidade insuficiente, pelo que as luzes de cruzamento são obrigatórias também de dia.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "ce6105db2d5f": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "A via termina numa outra via que a atravessa perpendicularmente, formando uma junção de vias: um entroncamento.",
+  "legal_reference": "CE art. 1.º"
+ },
+ "c9acb50cd02f": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Quem pretende sair na primeira saída deve ocupar a via da direita; a infração é punida com coima de 60 a 300 euros.",
+  "legal_reference": "CE art. 14.º-A"
+ },
+ "bf0bd7bd642a": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Para sair na primeira via de saída da rotunda, o condutor deve ocupar a via da direita.",
+  "legal_reference": "CE art. 14.º-A"
+ },
+ "4c28e263cd8c": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Nos túneis sinalizados é obrigatório, mesmo de dia, o uso das luzes de cruzamento.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "4f63b02f8d9e": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Nos túneis sinalizados como tal é obrigatório, durante o dia, transitar com as luzes de cruzamento.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "351a3e95e779": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Deve recuar o condutor do veículo que estiver mais próximo do local em que o cruzamento é possível.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "e0cf27824f28": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Recua quem estiver mais próximo do local onde o cruzamento é possível.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "4ff8eeaa002c": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Com distâncias idênticas e veículos da mesma categoria, deve recuar o que vai a subir.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "9bde90879d2f": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "A direção Areeiro está indicada sobre a via da direita, por isso deve sinalizar-se e mudar progressivamente para essa via.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "b8942396b2af": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A marcha atrás é proibida nas rotundas.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "2c9263875770": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Com visibilidade reduzida devem usar-se as luzes de cruzamento, para ver e ser visto.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "61a6be8fb637": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "De noite, ao transitar a menos de 100 m do veículo da frente, devem usar-se as luzes de cruzamento para não encandear.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "0e220719a04d": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "De noite as luzes de presença só servem para paragem ou estacionamento; em circulação usam-se as de cruzamento (ou as de estrada quando permitidas), nunca só as de presença.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "52b68f815322": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É proibido usar os máximos no cruzamento com outros veículos, pessoas ou animais.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "d6e2ba5b56b9": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Com distâncias idênticas e veículos da mesma categoria, recua o que vai a subir.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "5e1d488794a0": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Com distâncias idênticas e veículos da mesma categoria, recua o condutor que vai a subir.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "11b42a12f9ee": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Com distâncias idênticas e veículos da mesma categoria, deve recuar quem vai a subir.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "a40378b46b42": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O condutor está sobre uma zona de marcas raiadas, onde não pode circular, e próximo de uma rotunda; deve desistir da manobra.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "321db5207630": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Trata-se de uma estrada de faixa única com dois sentidos, sem separação física; não é autoestrada, pelo que pode ter cruzamentos de nível.",
+  "legal_reference": "CE art. 1.º"
+ },
+ "73347861a33b": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "Circulando na via da esquerda, junto ao separador, o condutor está bem posicionado para mudar de direção à esquerda.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "af7ad9b58abf": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Nos túneis sinalizados como tal é obrigatório o uso das luzes de cruzamento, mesmo de dia.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "e6610fa9049b": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Dentro dos túneis sinalizados devem usar-se as luzes de cruzamento.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "cc9688c16592": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As rotundas podem existir dentro ou fora das localidades, em qualquer tipo de estrada.",
+  "legal_reference": "CE art. 1.º"
+ },
+ "7a6e7745741a": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "O veículo que se apresenta no cruzamento vem da direita, pelo que lhe deve ser cedida a passagem antes de virar à esquerda.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "80d23dc48b79": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sinal C11b proíbe virar à esquerda na próxima intersecção; só é possível virar à direita.",
+  "legal_reference": "RST, sinal C11b"
+ },
+ "57fd45a4a38d": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "As luzes de cruzamento (médios) iluminam a via para a frente até 30 m.",
+  "legal_reference": "CE art. 60.º"
+ },
+ "6b5e6e883c8b": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "As luzes de cruzamento destinam-se a iluminar a via numa distância até 30 m.",
+  "legal_reference": "CE art. 60.º"
+ },
+ "c86b4d4c755e": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É proibido inverter o sentido de marcha em cruzamentos de visibilidade reduzida.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "d8a56f82cea1": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "É uma estrada nacional comum, onde existem intersecções de nível, como o entroncamento indicado pela sinalização.",
+  "legal_reference": null
+ },
+ "1633de7bf7b8": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "A autoestrada é uma via pública destinada a trânsito rápido, sem cruzamentos de nível nem acesso a propriedades marginais.",
+  "legal_reference": "CE art. 1.º"
+ },
+ "4f50a6ea4b06": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "De noite, em autoestrada sem iluminação e sem veículos próximos à frente nem a cruzar, usam-se as luzes de estrada.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "34f7ee43e842": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "Em local sem iluminação, de noite, e sem cruzar nem seguir de perto outro veículo, devem usar-se as luzes de estrada.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "16f28c8bb9d6": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Nas rotundas os condutores devem utilizar a via de trânsito mais conveniente ao seu destino, respeitando as regras de saída.",
+  "legal_reference": "CE art. 14.º-A"
+ },
+ "3800351dfb31": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A regra das rotundas aplica-se dentro e fora das localidades: usa-se a via mais conveniente ao destino.",
+  "legal_reference": "CE art. 14.º-A"
+ },
+ "3b4755153bb5": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Para sair numa saída que não a primeira, só se ocupa a via da direita depois de passar a saída imediatamente anterior.",
+  "legal_reference": "CE art. 14.º-A"
+ },
+ "924029c70973": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Para sair na primeira via de saída deve ocupar-se a via da direita.",
+  "legal_reference": "CE art. 14.º-A"
+ },
+ "a2f37345ab9c": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Em local bem iluminado e seguindo outro veículo a menos de 100 m, devem usar-se as luzes de cruzamento.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "07617d45fe49": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Para virar à esquerda, o condutor deve aproximar-se com antecedência do limite esquerdo, ocupando já a via destinada à esquerda.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "f48258a1faf2": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Nos cruzamentos e entroncamentos os condutores devem ceder a passagem aos veículos que se deslocam sobre carris.",
+  "legal_reference": "CE art. 32.º"
+ },
+ "3f8455b1151b": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O sinal indica entrada em autoestrada, via pública destinada a trânsito rápido.",
+  "legal_reference": "CE art. 1.º; RST sinal H24"
+ },
+ "5b75fcc3115d": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A autoestrada é uma via de trânsito rápido, sem cruzamentos de nível nem acesso a propriedades marginais.",
+  "legal_reference": "CE art. 1.º"
+ },
+ "852e4c51c9a5": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Deve recuar o condutor do veículo que estiver mais próximo do local em que o cruzamento é possível.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "57316adbc373": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "O outro veículo apresenta-se pela minha direita, pelo que tem prioridade e deve avançar.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "f23cd4aa6ad5": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O sinal C11b proíbe virar à esquerda na próxima intersecção.",
+  "legal_reference": "RST, sinal C11b"
+ },
+ "7985e192a11a": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O sinal de proibição de virar à esquerda aplica-se à próxima intersecção.",
+  "legal_reference": "RST, sinal C11b"
+ },
+ "28f8a3cb73ab": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "A proibição indicada para a saída à direita aplica-se apenas a automóveis de mercadorias; um ligeiro de passageiros pode virar.",
+  "legal_reference": null
+ },
+ "93e345ec075b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Recua o condutor que estiver mais próximo do local em que o cruzamento é possível.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "5905f4a18d9c": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Estando o meu veículo mais próximo do local em que o cruzamento é possível, sou eu que devo recuar.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "e567242b82f5": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Recua o veículo mais próximo do local onde o cruzamento é possível, neste caso o dos bombeiros (sem marcha de urgência assinalada).",
+  "legal_reference": "CE art. 33.º"
+ },
+ "2b64691f11ca": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O sinal de sentido obrigatório (seta para a frente) obriga a seguir em frente no cruzamento.",
+  "legal_reference": "RST, sinal D1a"
+ },
+ "258e1d5c8cb8": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Os condutores de motociclos devem transitar sempre com as luzes de cruzamento à frente e de presença atrás acesas.",
+  "legal_reference": "CE art. 93.º"
+ },
+ "33e19b19120e": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "Em via estreita a marcha atrás é proibida, mas a lei ressalva o caso de cruzamento de veículos em que seja necessário recuar.",
+  "legal_reference": "CE art. 47.º e 33.º"
+ },
+ "4819ff453672": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Para virar à direita deveria já ocupar a via da direita, assinalada com a seta de mudança de direção para a direita.",
+  "legal_reference": "CE art. 43.º"
+ },
+ "ee0e04f687ff": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Deve recuar o condutor do veículo mais próximo do local em que o cruzamento é possível.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "ec46c640b2e8": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Com nevoeiro ou neve que reduzam significativamente a visibilidade, devem usar-se as luzes de cruzamento e a de nevoeiro da retaguarda.",
+  "legal_reference": "CE art. 60.º e 61.º"
+ },
+ "165dcb4e9761": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Quando as condições atmosféricas tornam a visibilidade insuficiente, devem usar-se as luzes de cruzamento.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "5a23d5cc33f5": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É proibido usar os máximos no cruzamento com outros veículos.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "b5ed8534dae9": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Nas vias de sentido reversível, sinalizadas com sinais luminosos de via, é obrigatório usar as luzes de cruzamento, mesmo de dia.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "51a011a81f1c": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Seguindo todos em frente, passa primeiro o veículo cinzento, que não tem ninguém à sua direita; depois passo eu e por fim o preto.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "2b1e511060b1": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Ao anoitecer, seguindo outro veículo a menos de 100 m e na aproximação de passagem de nível, devem usar-se as luzes de cruzamento.",
+  "legal_reference": "CE art. 61.º"
+ },
+ "e6f8d3c39bf4": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Os condutores de motociclos devem transitar sempre com as luzes de cruzamento à frente e de presença à retaguarda acesas.",
+  "legal_reference": "CE art. 93.º"
+ }
+}

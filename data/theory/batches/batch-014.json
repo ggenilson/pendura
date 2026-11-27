@@ -1,0 +1,2242 @@
+[
+ {
+  "id": "ee195df6ea0a",
+  "text": "Quem deve ceder a passagem nesta intersecção?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O condutor que vai mudar de direcção."
+   },
+   {
+    "key": "b",
+    "text": "Eu."
+   },
+   {
+    "key": "c",
+    "text": "O condutor que transitar a menor velocidade."
+   }
+  ],
+  "image": "data/theory/images/42634315d372e585.jpeg",
+  "topics": [
+   "priority",
+   "speed",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "3c69ddb21378",
+  "text": "Nesta situação tenho o dever de ceder a passagem ao automóvel que circula em sentido contrário?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque o automóvel ligeiro muda de direcção."
+   }
+  ],
+  "image": "data/theory/images/42634315d372e585.jpeg",
+  "topics": [
+   "priority",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "97a1a2ff1f68",
+  "text": "Na próxima intersecção pretendo mudar de direcção à direita, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ocupar com a devida antecedência a via de trânsito mais à direita."
+   },
+   {
+    "key": "b",
+    "text": "Continuar nesta via de trânsito, porque quando há grande intensidade de trânsito a mudança de direcção não é permitida."
+   },
+   {
+    "key": "c",
+    "text": "Ocupar qualquer uma das vias de trânsito porque o trânsito circula com velocidade muito reduzida."
+   }
+  ],
+  "image": "data/theory/images/4273f27fa22d7513.jpeg",
+  "topics": [
+   "priority",
+   "speed",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "e3012f8e77c7",
+  "text": "O que deve acontecer nesta intersecção?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O automóvel ligeiro deve parar para me ceder a passagem."
+   },
+   {
+    "key": "b",
+    "text": "Eu devo parar para ceder a passagem ao automóvel ligeiro."
+   },
+   {
+    "key": "c",
+    "text": "Eu e o condutor do automóvel ligeiro podemos avançar em simultâneo."
+   }
+  ],
+  "image": "data/theory/images/42bcc3f70e02222b.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "3c7bcab99517",
+  "text": "Nesta situação o condutor do automóvel ligeiro, tem o dever de me ceder a passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque muda de direcção."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque eu circulo a uma velocidade bastante moderada."
+   }
+  ],
+  "image": "data/theory/images/42bcc3f70e02222b.jpeg",
+  "topics": [
+   "priority",
+   "speed",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "3bfdd0b9844b",
+  "text": "Nas zonas de coexistência:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Os condutores que saiam, têm prioridade de passagem sobre os restantes veículos."
+   },
+   {
+    "key": "b",
+    "text": "É permitida a realização de jogos na via pública."
+   },
+   {
+    "key": "c",
+    "text": "É permitido circular, no máximo, a 40 quilómetros hora."
+   }
+  ],
+  "image": "data/theory/images/44462cc06dfc8d19.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "3bef04478904",
+  "text": "Numa zona de coexistência:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Os condutores que saiam da zona, têm prioridade de passagem sobre os restantes veículos."
+   },
+   {
+    "key": "b",
+    "text": "É permitido circular, no máximo, a 30 quilómetros hora."
+   },
+   {
+    "key": "c",
+    "text": "Os utilizadores vulneráveis podem utilizar toda a largura da via pública."
+   }
+  ],
+  "image": "data/theory/images/44462cc06dfc8d19.jpeg",
+  "topics": [
+   "priority",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "2932cff3fd37",
+  "text": "A via de aceleração permite que os condutores:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Regulem a velocidade de circulação."
+   },
+   {
+    "key": "b",
+    "text": "Reduzam a velocidade de circulação."
+   },
+   {
+    "key": "c",
+    "text": "Não tenham que ceder a passagem aos veículos que circulam na via."
+   }
+  ],
+  "image": "data/theory/images/45df1a482fe68881.jpeg",
+  "topics": [
+   "priority",
+   "speed"
+  ]
+ },
+ {
+  "id": "d1bc2e27c846",
+  "text": "No próximo entroncamento tenho prioridade de passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/48315537c5061ef4.jpeg",
+  "topics": [
+   "priority",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "7b138a606ac5",
+  "text": "Nesta situação devo ceder a passagem ao veículo dos bombeiros.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/483ed3d89d42d1ae.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "47db9d2cc334",
+  "text": "Nesta situação, devo ceder a passagem ao veículo dos bombeiros porque:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Os veículos dos bombeiros são sempre prioritários."
+   },
+   {
+    "key": "b",
+    "text": "O veículo apresenta-se pela direita."
+   },
+   {
+    "key": "c",
+    "text": "O veículo assinala marcha de urgência."
+   }
+  ],
+  "image": "data/theory/images/483ed3d89d42d1ae.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "0f11efbcbc20",
+  "text": "O que devo fazer nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar e ceder a passagem."
+   },
+   {
+    "key": "b",
+    "text": "Parar e ceder a passagem, porque o outro veículo tem motor."
+   },
+   {
+    "key": "c",
+    "text": "Ceder a passagem, porque o outro condutor segue em frente."
+   }
+  ],
+  "image": "data/theory/images/485757eb63d22998.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "3197b6c6df54",
+  "text": "Ao circular neste local, se pretendesse entrar na área de serviço deveria ter-me aproximado o mais possível, e com a necessária antecedência, do limite direito da faixa de rodagem. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/4880319b51642e3d.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "92bf704f8dfd",
+  "text": "O que devo fazer nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ceder a passagem."
+   },
+   {
+    "key": "b",
+    "text": "Avançar em primeiro lugar."
+   },
+   {
+    "key": "c",
+    "text": "Aguardar que o outro condutor pare, para me ceder a passagem."
+   }
+  ],
+  "image": "data/theory/images/4b1d05f2d4855828.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "849248b7b84c",
+  "text": "O que deve fazer o condutor do veículo cinzento?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Avançar."
+   },
+   {
+    "key": "c",
+    "text": "Ceder a passagem."
+   }
+  ],
+  "image": "data/theory/images/4b1d05f2d4855828.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "9976561450f2",
+  "text": "Quem deve ceder a passagem, nesta intersecção?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O veículo que se apresenta à minha direita."
+   },
+   {
+    "key": "b",
+    "text": "Aquele que chegou em último lugar à intersecção."
+   },
+   {
+    "key": "c",
+    "text": "Eu."
+   }
+  ],
+  "image": "data/theory/images/4b1d05f2d4855828.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "ffdf43bfc113",
+  "text": "Os condutores devem ceder a passagem aos velocípedes que atravessem as faixas de rodagem nas passagens assinaladas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas dentro as localidades."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas dentro das localidades, nas zonas de coexistência."
+   },
+   {
+    "key": "d",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/4baab5a6046bcc23.jpeg",
+  "topics": [
+   "priority",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "91ecffa4c672",
+  "text": "No próximo entroncamento devo ceder a passagem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A todos os veículos com motor, que venham da esquerda ou da direita."
+   },
+   {
+    "key": "b",
+    "text": "A todos os veículos que transitem na via em que vou entrar."
+   },
+   {
+    "key": "c",
+    "text": "A todos os veículos que se apresentem à minha direita."
+   }
+  ],
+  "image": "data/theory/images/4dbf30ba92586625.jpeg",
+  "topics": [
+   "priority",
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "2987bfcfcacf",
+  "text": "No próximo entroncamento pretendo mudar de direcção à esquerda. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ceder a passagem aos veículos da direita e avançar antes dos vindos da esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem a todos os veículos que transitem na via em que vou entrar."
+   },
+   {
+    "key": "c",
+    "text": "Ceder a passagem, somente a todos os veículos com motor."
+   }
+  ],
+  "image": "data/theory/images/4dbf30ba92586625.jpeg",
+  "topics": [
+   "priority",
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "6c65cec85124",
+  "text": "No próximo entroncamento, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Reduzir a velocidade e ceder a passagem a todos os veículos."
+   },
+   {
+    "key": "b",
+    "text": "Parar, e ceder a passagem aos veículos com motor."
+   },
+   {
+    "key": "c",
+    "text": "Reduzir a velocidade e ceder a passagem aos veículos com motor."
+   }
+  ],
+  "image": "data/theory/images/4dbf30ba92586625.jpeg",
+  "topics": [
+   "priority",
+   "speed",
+   "parking_stopping",
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "f0fcd85c5671",
+  "text": "Ao circular nesta rotunda, o condutor do velocípede:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Deve ceder a passagem a todos os veículos a motor."
+   },
+   {
+    "key": "b",
+    "text": "Deve ceder a passagem aos veículos que circulem em serviço de urgência."
+   }
+  ],
+  "image": "data/theory/images/4eb189b26e93b74b.jpeg",
+  "topics": [
+   "priority",
+   "roundabouts_junctions",
+   "vulnerable_users",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "5fd4be8fbce5",
+  "text": "O condutor do velocípede deve ceder-me a passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, os condutores dos velocípedes devem ceder a passagem a todos os veículos a motor."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque se apresenta pela esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Não, o condutor do velocípede tem prioridade de passagem."
+   }
+  ],
+  "image": "data/theory/images/4eb189b26e93b74b.jpeg",
+  "topics": [
+   "priority",
+   "vulnerable_users",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "49181421a5be",
+  "text": "Nesta situação:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Posso avançar rapidamente."
+   },
+   {
+    "key": "b",
+    "text": "Devo ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Posso avançar em primeiro lugar, mas a uma velocidade moderada."
+   }
+  ],
+  "image": "data/theory/images/500885c8e7d1d2e0.jpeg",
+  "topics": [
+   "priority",
+   "speed"
+  ]
+ },
+ {
+  "id": "a28fc68122d9",
+  "text": "Nesta situação, sabendo que eu cheguei ao troço em primeiro lugar, quem tem prioridade?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O condutor do veículo dos bombeiros."
+   },
+   {
+    "key": "b",
+    "text": "Eu, mas apenas se ligar as luzes de perigo."
+   },
+   {
+    "key": "c",
+    "text": "Eu."
+   }
+  ],
+  "image": "data/theory/images/51622b6a1180abe7.jpeg",
+  "topics": [
+   "priority",
+   "lights"
+  ]
+ },
+ {
+  "id": "1f0e7ff17458",
+  "text": "Cheguei ao troço em primeiro lugar. O que devo fazer?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Recuar se necessário, de modo a ceder a passagem."
+   }
+  ],
+  "image": "data/theory/images/51622b6a1180abe7.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "99ad9a64022e",
+  "text": "Ao circular neste local um condutor deve saber que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas pode inverter o sentido de marcha no próximo entroncamento."
+   },
+   {
+    "key": "b",
+    "text": "Está proibido de inverter o sentido de marcha e que tem prioridade no próximo entroncamento."
+   }
+  ],
+  "image": "data/theory/images/51b07070bac4b4fa.jpeg",
+  "topics": [
+   "priority",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "00edfd5b13b1",
+  "text": "Neste local é permitido inverter o sentido de marcha e em caso afirmativo, como devo proceder?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, é permitido e devo aproximar-me com a necessária antecedência e tanto quanto possível, do limite esquerdo da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Sim, é permitido e devo aproximar-me com a necessária antecedência e tanto quanto possível, do eixo da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Não. Devo prosseguir a marcha e desistir da manobra porque estou próximo de uma curva."
+   }
+  ],
+  "image": "data/theory/images/5329ce7d6d36c998.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "d199d1db7844",
+  "text": "Nesta situação, o condutor da ambulância:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Deve parar obrigatoriamente."
+   },
+   {
+    "key": "b",
+    "text": "Deve ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Pode avançar em primeiro lugar."
+   }
+  ],
+  "image": "data/theory/images/547540de96776c7c.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "e378632b1644",
+  "text": "Nesta situação, o condutor da ambulância:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Deve ceder a passagem."
+   },
+   {
+    "key": "b",
+    "text": "Pode avançar em primeiro lugar."
+   },
+   {
+    "key": "c",
+    "text": "Pode avançar em simultâneo com o meu veículo."
+   }
+  ],
+  "image": "data/theory/images/547540de96776c7c.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "f95c409b0583",
+  "text": "Nesta situação:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo parar e ceder passagem à ambulância."
+   },
+   {
+    "key": "b",
+    "text": "Devo ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Posso prosseguir a marcha."
+   }
+  ],
+  "image": "data/theory/images/547540de96776c7c.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "9f6e8d8d311d",
+  "text": "Neste local, ao pretender mudar de direcção à direita, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aproximar o veículo do eixo da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Aproximar o veículo do lado esquerdo da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Aproximar com antecedência o veículo do limite direito da faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/54769212cd305139.jpeg",
+  "topics": [
+   "priority",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "7a0e2b877662",
+  "text": "Pretendo mudar de direcção à direita. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Manter o veículo o mais à direita possível."
+   },
+   {
+    "key": "b",
+    "text": "Aproximar o veículo ao lado esquerdo da minha via de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Aproximar o veículo com a necessária antecedência do lado esquerdo da faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/54769212cd305139.jpeg",
+  "topics": [
+   "priority",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "9165e1c7e5cb",
+  "text": "Nesta situação, o condutor da direita pode iniciar a marcha sem me ceder a passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/54fe38206ee9b58e.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "afb8a4246079",
+  "text": "Nesta situação:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo reduzir a velocidade e ceder a passagem ao condutor da frente."
+   },
+   {
+    "key": "b",
+    "text": "Posso prosseguir, pois o condutor da frente tem o dever de me ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Devo buzinar, para o informar que lhe estou a ceder a passagem."
+   }
+  ],
+  "image": "data/theory/images/5816dc5a919ac42a.jpeg",
+  "topics": [
+   "priority",
+   "speed"
+  ]
+ },
+ {
+  "id": "2e67c015d339",
+  "text": "Pretendo seguir em frente.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo ceder a passagem ao veículo da frente, porque está a dificultar a circulação."
+   },
+   {
+    "key": "b",
+    "text": "Devo ceder a passagem ao veículo da frente, porque vai mudar de direcção."
+   },
+   {
+    "key": "c",
+    "text": "Posso prosseguir a marcha."
+   }
+  ],
+  "image": "data/theory/images/5816dc5a919ac42a.jpeg",
+  "topics": [
+   "priority",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "f20f91afd246",
+  "text": "Ao circular nesta via de aceleração, tenho prioridade de passagem sobre os veículos que circulam na via pública em que vou entrar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque me apresento pela direita."
+   },
+   {
+    "key": "c",
+    "text": "Não, nunca."
+   }
+  ],
+  "image": "data/theory/images/58cbb77c907ffbd1.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "428b739bb599",
+  "text": "O condutor do velocípede:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Deve parar sempre à entrada das rotundas."
+   },
+   {
+    "key": "b",
+    "text": "Deve ceder a passagem ao entrar na rotunda."
+   },
+   {
+    "key": "c",
+    "text": "Não pode transitar na rotunda."
+   }
+  ],
+  "image": "data/theory/images/58d1412da9d41af8.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping",
+   "roundabouts_junctions",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "5f22127785f7",
+  "text": "Pretendo mudar de direcção à esquerda. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem à ambulância."
+   }
+  ],
+  "image": "data/theory/images/5b13c159b0c8c6ab.png",
+  "topics": [
+   "priority",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "4859cb44f685",
+  "text": "Quem deve ceder a passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Eu, porque o outro veículo não assinala marcha de urgência."
+   },
+   {
+    "key": "b",
+    "text": "O veículo de polícia, porque se encontra à minha esquerda e não assinala marcha de urgência."
+   }
+  ],
+  "image": "data/theory/images/5b8a7c9e2e492382.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "0e8cc8a41c94",
+  "text": "Como devo proceder nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar, para ceder a passagem ao veículo de polícia."
+   },
+   {
+    "key": "b",
+    "text": "Manter a velocidade, com as devidas precauções."
+   },
+   {
+    "key": "c",
+    "text": "Acelerar, para passar o mais depressa possível."
+   }
+  ],
+  "image": "data/theory/images/5b8a7c9e2e492382.jpeg",
+  "topics": [
+   "priority",
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "34ac14d87aa4",
+  "text": "No cruzamento, devo ceder a passagem ao veículo de polícia?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque circulo numa via principal."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque esse veículo é sempre prioritário."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque esse veículo se encontra à minha esquerda e não assinala marcha de urgência."
+   }
+  ],
+  "image": "data/theory/images/5b8a7c9e2e492382.jpeg",
+  "topics": [
+   "priority",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "931b87e23b4b",
+  "text": "Ao sair de uma passagem de nível tenho prioridade de passagem sobre os restantes veículos que circulam na via em que vou entrar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, todos os condutores são obrigados a ceder-me a passagem."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/5c8715b70b5998bb.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "70a930277fb5",
+  "text": "Sou obrigado a ceder a passagem a todos os veículos que saiam de uma passagem de nível?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas àqueles que se apresentem pela direita."
+   },
+   {
+    "key": "b",
+    "text": "Sim, devo ceder sempre a passagem aos veículos que saiam de uma passagem de nível."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/5c8715b70b5998bb.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "070b706d4bc7",
+  "text": "Quem deve ceder a passagem, nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O condutor da ambulância."
+   },
+   {
+    "key": "b",
+    "text": "Eu."
+   },
+   {
+    "key": "c",
+    "text": "O condutor do veículo que chegou primeiro à passagem estreita."
+   }
+  ],
+  "image": "data/theory/images/6013c856c1851196.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "e3b82f281e2a",
+  "text": "Nesta situação devo ceder a passagem à ambulância?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, se eu tiver chegado à passagem estreita em primeiro lugar."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas se a ambulância chegou em primeiro lugar à passagem estreita."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque a ambulância transita em missão urgente de socorro."
+   }
+  ],
+  "image": "data/theory/images/6013c856c1851196.jpeg",
+  "topics": [
+   "priority",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "414744c13b87",
+  "text": "Nesta situação sou obrigado a ceder a passagem à ambulância?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque a ambulância assinala a marcha de urgência."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque a ambulância se apresenta pela esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/603871aacfba9cde.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "c50d93546982",
+  "text": "Nesta situação sou obrigado a ceder a passagem à ambulância?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque a ambulância assinala marcha de urgência."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se circular a menos de 100 km/h."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/603871aacfba9cde.jpeg",
+  "topics": [
+   "priority",
+   "speed"
+  ]
+ },
+ {
+  "id": "9e754566d2ab",
+  "text": "Ao entrar numa rotunda devo ceder a passagem.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/60ed84a6d5cfaee3.jpeg",
+  "topics": [
+   "priority",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "0117e2619a60",
+  "text": "O que deve fazer o condutor do velocípede?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar obrigatoriamente."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Avançar."
+   }
+  ],
+  "image": "data/theory/images/611f5d0dfa0e859e.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "a6c62866de4e",
+  "text": "Nesta situação, devo ceder a passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas se o condutor do velocípede criar uma perigosa."
+   },
+   {
+    "key": "b",
+    "text": "Não, nesta situação não posso ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque o velocípede se apresenta à minha direita."
+   }
+  ],
+  "image": "data/theory/images/611f5d0dfa0e859e.jpeg",
+  "topics": [
+   "priority",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "6dc2b90af56d",
+  "text": "Quem deve ceder a passagem nesta intersecção?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Eu."
+   },
+   {
+    "key": "b",
+    "text": "O condutor do veículo dos bombeiros."
+   },
+   {
+    "key": "c",
+    "text": "O condutor que chegou por último à intersecção."
+   }
+  ],
+  "image": "data/theory/images/6244ae65353a53ce.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "a25fbd7acd25",
+  "text": "O que devo fazer nesta intersecção?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar em cima da passagem assinalada para peões e depois avançar."
+   },
+   {
+    "key": "b",
+    "text": "Parar, antes do cruzamento e ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Moderar a velocidade e parar se a intensidade de trânsito o justificar."
+   }
+  ],
+  "image": "data/theory/images/636de7f41465b586.jpeg",
+  "topics": [
+   "priority",
+   "speed",
+   "parking_stopping",
+   "roundabouts_junctions",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "3aed9664b3db",
+  "text": "O que devo fazer nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar, sem ceder a passagem."
+   },
+   {
+    "key": "b",
+    "text": "Parar, se necessário para ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Avançar, depois de ceder a passagem."
+   }
+  ],
+  "image": "data/theory/images/669feb9eb35cdef2.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "3010029f1fa3",
+  "text": "Os peões têm sempre o direito de avançar e os condutores o dever de ceder a passagem.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo. Os peões não têm deveres."
+   },
+   {
+    "key": "b",
+    "text": "Errado. Todos os utentes da via pública têm deveres."
+   },
+   {
+    "key": "c",
+    "text": "Errado. Os condutores têm sempre o direito de avançar primeiro."
+   }
+  ],
+  "image": "data/theory/images/675ce976466d0f5e.jpeg",
+  "topics": [
+   "priority",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "558580f0b78c",
+  "text": "Em regra geral, no próximo cruzamento devo ceder a passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Sim."
+   }
+  ],
+  "image": "data/theory/images/694bf2f070bd7554.jpeg",
+  "topics": [
+   "priority",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "138c88fd4a85",
+  "text": "No cruzamento devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ceder a passagem aos veículos da direita."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem a todos os veículos."
+   },
+   {
+    "key": "c",
+    "text": "Prosseguir a marcha com velocidade moderada."
+   }
+  ],
+  "image": "data/theory/images/694bf2f070bd7554.jpeg",
+  "topics": [
+   "priority",
+   "speed",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "3c60a0e82523",
+  "text": "Nesta situação devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Abrandar a marcha e ceder a passagem aos automóveis."
+   },
+   {
+    "key": "b",
+    "text": "Iniciar a marcha depois de terem passado todos os veículos."
+   },
+   {
+    "key": "c",
+    "text": "Avançar, pois tenho prioridade de passagem."
+   }
+  ],
+  "image": "data/theory/images/6b5f798b3fec7bef.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "47d05b1f3906",
+  "text": "Nesta situação pretendo seguir em frente. Devo ceder a passagem ao outro condutor.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/6e65f56b1dc09d8f.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "6711605bd580",
+  "text": "Pretendo mudar de direcção à direita. Devo ceder a passagem ao outro condutor.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/6e65f56b1dc09d8f.jpeg",
+  "topics": [
+   "priority",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "15d7a3a7de9d",
+  "text": "Os condutores que estão a sair do estacionamento devem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Entrar rapidamente na via onde eu já circulo."
+   },
+   {
+    "key": "b",
+    "text": "Transitar na berma, porque têm o dever de ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Ceder a passagem."
+   }
+  ],
+  "image": "data/theory/images/6efe009ddcf4bbd8.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "1863ed6b7e7a",
+  "text": "Os condutores que saiam de caminhos particulares têm o dever de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar em primeiro lugar."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Parar em qualquer situação."
+   }
+  ],
+  "image": "data/theory/images/6efe009ddcf4bbd8.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "545567435e2d",
+  "text": "Nesta situação, quem tem o dever de ceder a passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O condutor da ambulância."
+   },
+   {
+    "key": "b",
+    "text": "O último condutor a chegar à intersecção."
+   },
+   {
+    "key": "c",
+    "text": "Eu."
+   }
+  ],
+  "image": "data/theory/images/712bb921cfc21702.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "b64498abbfb6",
+  "text": "A manobra de mudança de direcção à direita deve ser executada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Respeitando a posição de marcha e no trajecto mais curto."
+   },
+   {
+    "key": "b",
+    "text": "Ocupando com a devida antecedência o eixo da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "No menor trajecto possível, desde que tenha espaço disponível na faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/72deff9f52a70bcb.jpeg",
+  "topics": [
+   "priority",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "ad8a6c0a38f3",
+  "text": "Considerando que o veículo de tracção animal vai mudar de direcção para a esquerda, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ceder a passagem à ambulância e avançar."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem à ambulância e ao veículo de tracção animal e avançar."
+   }
+  ],
+  "image": "data/theory/images/72e28f8084b2257a.jpeg",
+  "topics": [
+   "priority",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "2cb03b3a761a",
+  "text": "Neste cruzamento, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar antes dos outros veículos."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem à ambulância e avançar ao mesmo tempo que o outro veículo."
+   }
+  ],
+  "image": "data/theory/images/72e28f8084b2257a.jpeg",
+  "topics": [
+   "priority",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "6d7752bbf990",
+  "text": "Circulo numa via com prioridade:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Se seguir em frente."
+   },
+   {
+    "key": "b",
+    "text": "Se voltar à direita."
+   },
+   {
+    "key": "c",
+    "text": "Se voltar à esquerda."
+   }
+  ],
+  "image": "data/theory/images/75b80f0e4e0ba984.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "9e1a99156540",
+  "text": "Nesta situação sou informado de que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Tenho de respeitar a regra geral da prioridade."
+   },
+   {
+    "key": "b",
+    "text": "A orientação da via com prioridade muda de direcção."
+   },
+   {
+    "key": "c",
+    "text": "Tenho de ceder passagem aos veículos vindos da esquerda."
+   }
+  ],
+  "image": "data/theory/images/75b80f0e4e0ba984.jpeg",
+  "topics": [
+   "priority",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "1806d7a1c829",
+  "text": "Devo ceder a passagem a um veículo que transite em missão urgente de socorro e que pretenda entrar nesta auto-estrada. Concorda com a afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, devo ceder sempre a passagem em qualquer circunstância."
+   },
+   {
+    "key": "b",
+    "text": "Não, mas posso ceder a passagem se não resultar daí qualquer perigo para todos os utentes da via."
+   }
+  ],
+  "image": "data/theory/images/75b9928e35b35dae.jpeg",
+  "topics": [
+   "priority",
+   "motorway",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "576d7cf2271b",
+  "text": "Devo ceder a passagem ao condutor do velocípede?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque se apresenta pela esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/799f4c02e0997b08.jpeg",
+  "topics": [
+   "priority",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "bcd358aa263a",
+  "text": "Os condutores devem ceder a passagem aos velocípedes:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Que atravessem a faixa de rodagem nas passagens assinaladas."
+   },
+   {
+    "key": "b",
+    "text": "Que saiam de um parque de estacionamento."
+   },
+   {
+    "key": "c",
+    "text": "Que entrem numa rotunda."
+   }
+  ],
+  "image": "data/theory/images/799f4c02e0997b08.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping",
+   "roundabouts_junctions",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "131e24da0e80",
+  "text": "Ao circular neste local devo saber que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Tenho prioridade de passagem sobre o condutor do velocípede."
+   },
+   {
+    "key": "b",
+    "text": "Devo ceder a passagem ao condutor do velocípede."
+   },
+   {
+    "key": "c",
+    "text": "Tenho prioridade de passagem mas devo reduzir a velocidade."
+   }
+  ],
+  "image": "data/theory/images/799f4c02e0997b08.jpeg",
+  "topics": [
+   "priority",
+   "speed",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "bc9d9ed4541d",
+  "text": "Quem deve ceder a passagem, nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O veículo da polícia."
+   },
+   {
+    "key": "b",
+    "text": "O meu veículo."
+   },
+   {
+    "key": "c",
+    "text": "O veículo que transitar mais devagar."
+   }
+  ],
+  "image": "data/theory/images/7c364277d65725cc.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "f260174feb7a",
+  "text": "O veículo da polícia deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar em primeiro lugar."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Parar, porque não assinala a marcha de urgência."
+   }
+  ],
+  "image": "data/theory/images/7c364277d65725cc.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "f7e7091f499c",
+  "text": "Nesta situação, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Prosseguir a marcha."
+   }
+  ],
+  "image": "data/theory/images/7c364277d65725cc.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "48ef61c48f7c",
+  "text": "Nesta situação, devo ceder a passagem ao outro condutor pelo facto dele se apresentar pela minha direita.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/7e1fa266d487b97e.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "a45c0ba9f207",
+  "text": "Nesta situação, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Ligar as luzes de perigo."
+   },
+   {
+    "key": "c",
+    "text": "Ceder a passagem."
+   }
+  ],
+  "image": "data/theory/images/818fa1f2855843f7.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping",
+   "lights"
+  ]
+ },
+ {
+  "id": "142df650ef4c",
+  "text": "O que devo fazer nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ceder a passagem ao veículo cinzento."
+   },
+   {
+    "key": "b",
+    "text": "Avançar em primeiro lugar, porque me apresento pela direita."
+   },
+   {
+    "key": "c",
+    "text": "Parar obrigatoriamente, porque pretendo entrar na rotunda."
+   }
+  ],
+  "image": "data/theory/images/818fa1f2855843f7.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "6db8b769d6f0",
+  "text": "Nesta intersecção:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo parar obrigatoriamente."
+   },
+   {
+    "key": "b",
+    "text": "Posso avançar."
+   },
+   {
+    "key": "c",
+    "text": "Devo ceder a passagem."
+   }
+  ],
+  "image": "data/theory/images/8391c88acde3b230.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "2f44baed9276",
+  "text": "Perante esta situação:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo ceder a passagem."
+   },
+   {
+    "key": "b",
+    "text": "Posso avançar, porque vou seguir em frente."
+   },
+   {
+    "key": "c",
+    "text": "Devo parar obrigatoriamente."
+   }
+  ],
+  "image": "data/theory/images/8391c88acde3b230.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "13c49bb96533",
+  "text": "O condutor do veículo que circula do meu lado direito tem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O dever de parar."
+   },
+   {
+    "key": "b",
+    "text": "O dever de ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "O direito de passar em primeiro lugar."
+   }
+  ],
+  "image": "data/theory/images/83e8817fea579320.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "4f336d03c802",
+  "text": "O que devo fazer nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Avançar."
+   }
+  ],
+  "image": "data/theory/images/86868bb9500d7008.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "8177eebc55c8",
+  "text": "Qual dos dois condutores, tem o dever de ceder a passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Eu."
+   },
+   {
+    "key": "b",
+    "text": "O último a chegar à intersecção."
+   },
+   {
+    "key": "c",
+    "text": "O outro condutor."
+   }
+  ],
+  "image": "data/theory/images/86868bb9500d7008.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "e128c8b40424",
+  "text": "O veículo que transita em sentido contrário, deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Se necessário recorrer à manobra de marcha atrás."
+   }
+  ],
+  "image": "data/theory/images/88c2f05a60db0f1a.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "3af9836d5c7d",
+  "text": "Se seguir em frente devo parar e ceder a passagem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aos veículos que se apresentem pela direita."
+   },
+   {
+    "key": "b",
+    "text": "Aos automóveis."
+   },
+   {
+    "key": "c",
+    "text": "A todos os veículos."
+   }
+  ],
+  "image": "data/theory/images/8913d8de2791b3dd.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "4518bb74ac69",
+  "text": "Neste entroncamento, o condutor do velocípede deve ceder a passagem, porque:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Muda de direcção à esquerda."
+   },
+   {
+    "key": "b",
+    "text": "O seu veículo só tem duas rodas."
+   },
+   {
+    "key": "c",
+    "text": "O seu veículo não tem motor."
+   }
+  ],
+  "image": "data/theory/images/8b46378918edb359.jpeg",
+  "topics": [
+   "priority",
+   "roundabouts_junctions",
+   "vulnerable_users",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "c2194e3832c5",
+  "text": "Saio de um caminho particular. O que deve fazer o condutor do velocípede?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Simplesmente, avançar."
+   },
+   {
+    "key": "b",
+    "text": "Parar."
+   },
+   {
+    "key": "c",
+    "text": "Ceder a passagem, porque eu conduzo um veículo com motor."
+   }
+  ],
+  "image": "data/theory/images/8b81a8f0b3a85ab7.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping",
+   "vulnerable_users",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "c5776082dc14",
+  "text": "Nesta situação em que saio de um prédio particular:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Posso avançar, porque o outro veículo não tem motor."
+   },
+   {
+    "key": "b",
+    "text": "Devo parar."
+   },
+   {
+    "key": "c",
+    "text": "Devo ceder a passagem ao velocípede."
+   }
+  ],
+  "image": "data/theory/images/8b81a8f0b3a85ab7.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping",
+   "vulnerable_users",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "93918ae5cafa",
+  "text": "Ao sair de um prédio particular:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo ceder a passagem aos veículos sem motor."
+   },
+   {
+    "key": "b",
+    "text": "Devo ceder a passagem só aos veículos a motor."
+   },
+   {
+    "key": "c",
+    "text": "Posso avançar."
+   }
+  ],
+  "image": "data/theory/images/8b81a8f0b3a85ab7.jpeg",
+  "topics": [
+   "priority",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "fa0659c33948",
+  "text": "Perante esta situação:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo ceder a passagem ao veículo afecto à prestação de socorro."
+   },
+   {
+    "key": "b",
+    "text": "Devo parar."
+   },
+   {
+    "key": "c",
+    "text": "Posso avançar em primeiro lugar."
+   }
+  ],
+  "image": "data/theory/images/8cd9596fb6973568.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "308c23182bb3",
+  "text": "O que devo fazer nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar."
+   },
+   {
+    "key": "b",
+    "text": "Parar para ceder a passagem ao veículo que se apresenta à minha esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Ceder a passagem ao veículo da esquerda."
+   }
+  ],
+  "image": "data/theory/images/8ed146a570701fa1.jpeg",
+  "topics": [
+   "priority",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "3affeb1ac57e",
+  "text": "O que deve fazer o condutor do veículo à minha esquerda?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar."
+   },
+   {
+    "key": "b",
+    "text": "Ceder a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Fazer marcha atrás."
+   }
+  ],
+  "image": "data/theory/images/8ed146a570701fa1.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "582374651470",
+  "text": "Para seguir em frente devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar, uma vez que me apresento pela direita"
+   },
+   {
+    "key": "b",
+    "text": "Reduzir a velocidade, para me certificar que o condutor me cede a passagem."
+   },
+   {
+    "key": "c",
+    "text": "Ceder a passagem ao condutor da direita."
+   }
+  ],
+  "image": "data/theory/images/902d65203b1aeaf9.jpeg",
+  "topics": [
+   "priority",
+   "speed"
+  ]
+ },
+ {
+  "id": "d83ae160d834",
+  "text": "Nesta passagem estreita, devo ceder a passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque conduzo um ligeiro."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque circulo a maior velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque chego primeiro à passagem."
+   }
+  ],
+  "image": "data/theory/images/9575897a4ce34fce.jpeg",
+  "topics": [
+   "priority",
+   "speed"
+  ]
+ },
+ {
+  "id": "ef47eeab76f5",
+  "text": "Quem deve ceder a passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Eu."
+   },
+   {
+    "key": "b",
+    "text": "O condutor do veículo vermelho, por não ter ainda chegado à zona estreita."
+   },
+   {
+    "key": "c",
+    "text": "O que circular a maior velocidade."
+   }
+  ],
+  "image": "data/theory/images/9575897a4ce34fce.jpeg",
+  "topics": [
+   "priority",
+   "speed"
+  ]
+ },
+ {
+  "id": "594cd80ff837",
+  "text": "Um veículo que sai de um caminho particular, tem o dever de ceder a passagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Sim."
+   },
+   {
+    "key": "c",
+    "text": "Não, se for um veículo dos bombeiros."
+   }
+  ],
+  "image": "data/theory/images/980a914cc9ccd805.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "48e12d74f312",
+  "text": "Posso mudar de direcção à esquerda?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, observando as regras de cedência de passagem."
+   },
+   {
+    "key": "b",
+    "text": "Não, em nenhum caso."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas só depois de ceder a passagem a todos os veículos."
+   }
+  ],
+  "image": "data/theory/images/98487675c1f6658e.jpeg",
+  "topics": [
+   "priority",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "6bbc6f95047e",
+  "text": "Circulo numa auto-estrada. Tenho o dever de ceder a passagem ao condutor da ambulância?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque círculo em auto-estrada."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque a ambulância deve ceder-me a passagem"
+   }
+  ],
+  "image": "data/theory/images/9b06071dd2f5ad44.jpeg",
+  "topics": [
+   "priority",
+   "motorway"
+  ]
+ },
+ {
+  "id": "3519eef3fa3d",
+  "text": "Circulo numa auto-estrada. Quem tem o dever de ceder a passagem, nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O condutor da ambulância."
+   },
+   {
+    "key": "b",
+    "text": "Eu."
+   },
+   {
+    "key": "c",
+    "text": "O condutor que transitar com maior velocidade."
+   }
+  ],
+  "image": "data/theory/images/9b06071dd2f5ad44.jpeg",
+  "topics": [
+   "priority",
+   "speed",
+   "motorway"
+  ]
+ },
+ {
+  "id": "a517ca376ff5",
+  "text": "Considerando a regra de cedência de passagem, quando posso avançar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Em primeiro lugar."
+   },
+   {
+    "key": "b",
+    "text": "Em segundo lugar."
+   },
+   {
+    "key": "c",
+    "text": "Em último lugar."
+   }
+  ],
+  "image": "data/theory/images/9d050fc7bdbf4494.jpeg",
+  "topics": [
+   "priority"
+  ]
+ },
+ {
+  "id": "fa2470a56f38",
+  "text": "Ao circular numa rotunda o condutor de um velocípede deve ceder a passagem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A todos os veículos."
+   },
+   {
+    "key": "b",
+    "text": "Apenas aos veículos a motor."
+   },
+   {
+    "key": "c",
+    "text": "Apenas aos veículos que transitem em serviço de urgência."
+   }
+  ],
+  "image": "data/theory/images/9dcee10d8123c478.jpeg",
+  "topics": [
+   "priority",
+   "roundabouts_junctions",
+   "vulnerable_users",
+   "vehicle_mechanics"
+  ]
+ }
+]

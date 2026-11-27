@@ -1,0 +1,2172 @@
+[
+ {
+  "id": "1207230a315c",
+  "text": "Das afirmações que se seguem, assinale a que entender como verdadeira:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O asfalto que revele bastante uso não influencia a distância de paragem, mas compromete a aderência."
+   },
+   {
+    "key": "b",
+    "text": "O asfalto que revele bastante uso influencia a distância de travagem sem comprometer a aderência."
+   },
+   {
+    "key": "c",
+    "text": "O asfalto em perfeitas condições garante bom nível de aderência."
+   },
+   {
+    "key": "d",
+    "text": "O asfalto em perfeitas condições garante bom nível de aderência e promove o aumento da distância de travagem."
+   }
+  ],
+  "image": "data/theory/images/29891d34a6d88805.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "6b3317aedff8",
+  "text": "No âmbito do transporte rodoviário de passageiros e de longo curso, é da responsabilidade do condutor:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Garantir a alimentação dos passageiros;"
+   },
+   {
+    "key": "b",
+    "text": "Garantir as paragens necessárias para alimentação dos passageiros;"
+   },
+   {
+    "key": "c",
+    "text": "Garantir uma paragem a cada 45 minutos."
+   }
+  ],
+  "image": "data/theory/images/2993f9163e6fc9d8.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "d84df83c9f68",
+  "text": "O automóvel ligeiro de mercadorias está correctamente estacionado?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque está o mais próximo possível do respectivo limite direito da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Não, o estacionamento deve fazer-se sempre fora da faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/2999c8f19340ab33.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "47adeb792d40",
+  "text": "Ao circular fora de uma localidade devo saber que o estacionamento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Deve fazer-se fora da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Deve fazer-se fora da faixa de rodagem ou, não sendo possível, o mais próximo possível da berma."
+   },
+   {
+    "key": "c",
+    "text": "Deve fazer-se na faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/2999c8f19340ab33.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "74f03098454b",
+  "text": "Antes de uma curva de visibilidade reduzida é proibido parar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A 30 metros da mesma."
+   },
+   {
+    "key": "b",
+    "text": "A 60 metros da mesma."
+   },
+   {
+    "key": "c",
+    "text": "A 80 metros da mesma."
+   }
+  ],
+  "image": "data/theory/images/2b7de01e64fa34a9.png",
+  "topics": [
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "7834c196579d",
+  "text": "Posso parar na faixa de rodagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que seja para largar passageiros."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque as regras de paragem mo proíbem."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se a paragem for rápida."
+   }
+  ],
+  "image": "data/theory/images/2b7de01e64fa34a9.png",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "223b0a82b6d3",
+  "text": "Ao parar junto desta passagem de nível, devo utilizar as luzes de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Presença."
+   },
+   {
+    "key": "b",
+    "text": "Cruzamento."
+   },
+   {
+    "key": "c",
+    "text": "Estrada."
+   }
+  ],
+  "image": "data/theory/images/2bf983ecb2d97daa.jpeg",
+  "topics": [
+   "parking_stopping",
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "14f6a2bb424b",
+  "text": "Estou a menos de 10 metros da passagem de nível. Posso estacionar neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque é proibido."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque só a menos de 8 metros da passagem de nível é proibido estacionar."
+   },
+   {
+    "key": "c",
+    "text": "Não, é proibido estacionar a menos de 20 metros das passagens de nível."
+   }
+  ],
+  "image": "data/theory/images/2bf983ecb2d97daa.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "8582506ede76",
+  "text": "Pretendo seguir em frente. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Avançar com precaução."
+   },
+   {
+    "key": "c",
+    "text": "Avançar rapidamente."
+   }
+  ],
+  "image": "data/theory/images/2c9ffea15b58a9b7.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "b3ed32e7e68a",
+  "text": "Pretendo mudar de direcção à direita. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Avançar com precaução."
+   },
+   {
+    "key": "c",
+    "text": "Avançar rapidamente."
+   }
+  ],
+  "image": "data/theory/images/2c9ffea15b58a9b7.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "185a28cf128a",
+  "text": "Um condutor de um veículo em missão urgente de socorro, estará obrigado a parar nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, independentemente do trajecto a seguir."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Não, se a sua intenção for mudar de direcção à direita."
+   }
+  ],
+  "image": "data/theory/images/2c9ffea15b58a9b7.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vehicle_mechanics",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "78e0aadc3885",
+  "text": "Neste local, devido às marcas existentes no pavimento, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminuir a distância de segurança."
+   },
+   {
+    "key": "b",
+    "text": "Parar."
+   },
+   {
+    "key": "c",
+    "text": "Transitar com muita precaução."
+   }
+  ],
+  "image": "data/theory/images/2dc2b0b7e89079f5.jpeg",
+  "topics": [
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "35aaf5523378",
+  "text": "Neste momento, ao transitar na via da direita sou obrigado a:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Mudar de direcção."
+   },
+   {
+    "key": "c",
+    "text": "Parar e a mudar de direcção."
+   }
+  ],
+  "image": "data/theory/images/2e2807a4da0f0e16.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "592a9eee2b02",
+  "text": "A indicação dada pelo agente regulador de trânsito significa que devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Avançar."
+   },
+   {
+    "key": "c",
+    "text": "Parar, unicamente se a minha intenção for seguir em frente."
+   }
+  ],
+  "image": "data/theory/images/3050194405e626b7.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "c0fbed6eb162",
+  "text": "Ao circular nesta ponte, nunca posso inverter o sentido de marcha. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, a manobra é proibida."
+   },
+   {
+    "key": "b",
+    "text": "Não, a manobra é possível se o veículo que circula em sentido contrário parar."
+   },
+   {
+    "key": "c",
+    "text": "Não, a manobra é permitida se não houver intensidade de trânsito."
+   }
+  ],
+  "image": "data/theory/images/316612df5d4def2c.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "91af7b44ffdf",
+  "text": "Posso estacionar em segunda fila?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que por breves momentos."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Não, se for por mais do que 5 minutos."
+   }
+  ],
+  "image": "data/theory/images/31e421c611e5fcff.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "74d20ee6a619",
+  "text": "Neste local, posso estacionar na via de trânsito?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque circulo dentro da localidade."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se ligar as luzes de perigo."
+   }
+  ],
+  "image": "data/theory/images/31e421c611e5fcff.jpeg",
+  "topics": [
+   "parking_stopping",
+   "lights"
+  ]
+ },
+ {
+  "id": "afca8839002d",
+  "text": "Ao circular neste local, se algum peão já tiver iniciado a travessia da faixa de rodagem devo parar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, devo."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/34e0099be58bdeba.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "f0d62a5be85b",
+  "text": "O condutor pode estacionar sobre a guia?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/355c82b342091ee1.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "014658ada50f",
+  "text": "Todos os condutores devem manter entre o seu veículo e aquele que circula à sua frente, uma distância:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não inferior a 30 metros."
+   },
+   {
+    "key": "b",
+    "text": "Não inferior a 50 metros, se transitar fora da localidade."
+   },
+   {
+    "key": "c",
+    "text": "Que permita parar o veículo no espaço livre e visível."
+   }
+  ],
+  "image": "data/theory/images/35993eed9b22866c.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "b88461467dfd",
+  "text": "Neste local, posso estacionar em cima do passeio?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/39d0a50977146e2c.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "dc758d6efeb6",
+  "text": "Considera-se estacionamento abusivo quando para além do período de tempo permitido, o veículo permanecer em local de estacionamento limitado por:",
+  "options": [
+   {
+    "key": "a",
+    "text": "30 minutos."
+   },
+   {
+    "key": "b",
+    "text": "1 hora."
+   },
+   {
+    "key": "c",
+    "text": "2 horas."
+   }
+  ],
+  "image": "data/theory/images/3ab5c63868c88ba2.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "a374d49d718f",
+  "text": "Devo parar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/3b59e5aa5893f5f0.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "20c631b461ac",
+  "text": "Nesta situação devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Avançar lentamente."
+   },
+   {
+    "key": "c",
+    "text": "Buzinar."
+   }
+  ],
+  "image": "data/theory/images/3b59e5aa5893f5f0.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "d739fe8a3c30",
+  "text": "Posso pisar ou transpor as raias oblíquas que se encontram à minha esquerda?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas se pretender mudar de direcção à esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Sim, sempre que pretenda parar."
+   },
+   {
+    "key": "c",
+    "text": "Não, nunca."
+   }
+  ],
+  "image": "data/theory/images/3cbb331d859938ee.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "a130de90fafd",
+  "text": "As raias oblíquas à minha esquerda significam:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Permissão de parar ou estacionar na área por elas delimitadas."
+   },
+   {
+    "key": "b",
+    "text": "Proibição de estacionar na área por elas delimitadas."
+   },
+   {
+    "key": "c",
+    "text": "Proibição de entrar na área por elas delimitadas."
+   }
+  ],
+  "image": "data/theory/images/3cbb331d859938ee.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "7c20e304e296",
+  "text": "O que devo fazer nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Transitar com precaução."
+   },
+   {
+    "key": "b",
+    "text": "Parar, porque estou na proximidade de uma passagem de nível."
+   },
+   {
+    "key": "c",
+    "text": "Avançar rapidamente, desde que desligue as luzes de cruzamento."
+   }
+  ],
+  "image": "data/theory/images/4042769167e6b2a1.jpeg",
+  "topics": [
+   "parking_stopping",
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "30f825d28c66",
+  "text": "Perante este acidente, que não sei como ocorreu e do qual não há vítimas, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Dar a minha opinião face ao posicionamento dos veículos."
+   },
+   {
+    "key": "b",
+    "text": "Parar para ser solidários com os intervenientes."
+   },
+   {
+    "key": "c",
+    "text": "Prosseguir a marcha."
+   }
+  ],
+  "image": "data/theory/images/404b6a9d706c605c.jpeg",
+  "topics": [
+   "parking_stopping",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "440086dbf058",
+  "text": "Fora de uma localidade o estacionamento é proibido dentro da faixa de rodagem.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/41ecd2494892820c.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "9fe2cb975d5d",
+  "text": "Posso parar na berma da faixa de rodagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, depois de tomadas as devidas precauções."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque circulo em meio não urbano."
+   },
+   {
+    "key": "c",
+    "text": "Não, a manobra é proibida."
+   }
+  ],
+  "image": "data/theory/images/41ecd2494892820c.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "b3df977ad130",
+  "text": "Dada a ausência de berma no local em que me encontro, posso parar mais à frente na rotunda para largar um passageiro?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que assinale convenientemente a minha intenção."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que a paragem seja rápida e sinalizada com as luzes de perigo."
+   },
+   {
+    "key": "c",
+    "text": "Não, a paragem é proibida nas rotundas."
+   }
+  ],
+  "image": "data/theory/images/42a7641f70e9c2a7.jpeg",
+  "topics": [
+   "parking_stopping",
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "e6019d6d6e4a",
+  "text": "Posso estacionar na faixa de rodagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/467eaaf78545c884.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "0ccbaf9ab33a",
+  "text": "Como deve ser feita a carga e descarga de um veículo na via pública?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pela direita ou pela esquerda, o mais rapidamente possível."
+   },
+   {
+    "key": "b",
+    "text": "Rapidamente, pelo lado permitido para a paragem do veículo ou pela retaguarda."
+   },
+   {
+    "key": "c",
+    "text": "Pela direita, tão rápido quanto possível."
+   }
+  ],
+  "image": "data/theory/images/46dba1c98cb73ef2.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "7a0af7706a12",
+  "text": "A carga e descarga de veículos deve ser efectuada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pelo lado permitido para a paragem do veículo ou pela retaguarda."
+   },
+   {
+    "key": "b",
+    "text": "Sempre pela esquerda ou pela retaguarda."
+   },
+   {
+    "key": "c",
+    "text": "Sempre pela direita ou pela retaguarda."
+   }
+  ],
+  "image": "data/theory/images/46dba1c98cb73ef2.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "e290954257ff",
+  "text": "A carga e descarga de um veículo na via pública deve fazer-se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sempre pela retaguarda."
+   },
+   {
+    "key": "b",
+    "text": "Pela retaguarda ou pelo lado permitido para a paragem do veículo."
+   },
+   {
+    "key": "c",
+    "text": "Sempre pela direita."
+   }
+  ],
+  "image": "data/theory/images/46dba1c98cb73ef2.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "5b7ae6592528",
+  "text": "Neste local:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A manobra de inversão de sentido de marcha torna-se obrigatória."
+   },
+   {
+    "key": "b",
+    "text": "A paragem é obrigatória."
+   },
+   {
+    "key": "c",
+    "text": "A manobra de mudança de direcção à esquerda é proibida."
+   }
+  ],
+  "image": "data/theory/images/49142eef2b296036.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "0962ce64880a",
+  "text": "Neste local, posso parar ou estacionar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/495c754c6d863b07.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "6df1b2bb3415",
+  "text": "Os veículos estacionados abusivamente:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Podem ser removidos pelas entidades competentes."
+   },
+   {
+    "key": "b",
+    "text": "São sempre apreendidos pelas entidades competentes."
+   }
+  ],
+  "image": "data/theory/images/4ab04eb4f4314d2e.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "19f47ffbccdb",
+  "text": "O estacionamento abusivo do veículo pode dar origem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "À apreensão do veículo."
+   },
+   {
+    "key": "b",
+    "text": "À apreensão dos documentos do veículo."
+   },
+   {
+    "key": "c",
+    "text": "À sua remoção."
+   }
+  ],
+  "image": "data/theory/images/4ab04eb4f4314d2e.jpeg",
+  "topics": [
+   "parking_stopping",
+   "law_fines"
+  ]
+ },
+ {
+  "id": "206f0d488c42",
+  "text": "A figura que se apresenta, pode ser legendada da seguinte forma:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A (comutador de luzes), B (interruptor de indicadores de mudança de direcção) e C (interruptor de paragem de emergência)."
+   },
+   {
+    "key": "b",
+    "text": "A (interruptor de paragem de emergência), B (comutador de luzes) e C (interruptor de luzes)."
+   },
+   {
+    "key": "c",
+    "text": "A (comutador de luzes), B (interruptor de paragem de emergência) e C (interruptor de indicadores de mudança de direcção)."
+   }
+  ],
+  "image": "data/theory/images/4afa38eb161cbcb9.jpeg",
+  "topics": [
+   "parking_stopping",
+   "lights",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "344ea01ac51c",
+  "text": "Ao circular neste local durante o dia, se tiver de parar para aguardar a abertura da passagem de nível, devo utilizar algum dispositivo de iluminação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se existirem condições meteorológicas que tornem a visibilidade insuficiente devo ligar as luzes de presença."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se existirem condições meteorológicas que tornem a visibilidade insuficiente devo ligar as luzes de estrada."
+   },
+   {
+    "key": "c",
+    "text": "Não, apenas devo utilizar as luzes de nevoeiro se a visibilidade for"
+   }
+  ],
+  "image": "data/theory/images/4b29a36306f00a64.jpeg",
+  "topics": [
+   "parking_stopping",
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "a8a9bfa7baf1",
+  "text": "No local em que me encontro devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Continuar a marcha e seguir em frente."
+   },
+   {
+    "key": "b",
+    "text": "Parar e depois seguir em frente."
+   },
+   {
+    "key": "c",
+    "text": "Parar para depois prosseguir a marcha e mudar de direcção à esquerda."
+   }
+  ],
+  "image": "data/theory/images/4ca326fa64179f7d.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "d8797ea73969",
+  "text": "No local em que me encontro:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sou obrigado a parar se pretender seguir em frente."
+   },
+   {
+    "key": "b",
+    "text": "Posso prosseguir desde que mude de direcção à esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Sou obrigado a parar e a mudar de direcção à esquerda."
+   }
+  ],
+  "image": "data/theory/images/4ca326fa64179f7d.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "5ea61f847c8b",
+  "text": "Neste local posso parar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "No lado direito, se possível fora da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "No lado esquerdo da faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/4daf15eac69e6831.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "8dddda28c667",
+  "text": "O que devo fazer perante a indicação dada pelo agente regulador de trânsito?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Avançar porque a mesma se destina apenas ao trânsito que vem em sentido contrário."
+   }
+  ],
+  "image": "data/theory/images/5050e4d2afadda53.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "d92dfe469b85",
+  "text": "Nas pontes é proibido:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar e estacionar."
+   },
+   {
+    "key": "b",
+    "text": "Parar, sendo no entanto permitido estacionar."
+   },
+   {
+    "key": "c",
+    "text": "Estacionar, sendo no entanto permitido parar."
+   }
+  ],
+  "image": "data/theory/images/50b7384eaedf5ffe.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "e4b39587f535",
+  "text": "Nas pontes o estacionamento é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Limitado."
+   },
+   {
+    "key": "b",
+    "text": "Condicionado."
+   },
+   {
+    "key": "c",
+    "text": "Proibido."
+   }
+  ],
+  "image": "data/theory/images/50b7384eaedf5ffe.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "2478a2dabc3d",
+  "text": "Posso realizar a manobra de marcha atrás neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas para efectuar a manobra de estacionamento."
+   },
+   {
+    "key": "c",
+    "text": "Não, devido às características do local."
+   }
+  ],
+  "image": "data/theory/images/5154d2a6012be697.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "e550a3079b9a",
+  "text": "Ao iniciar a marcha, o que deve fazer o condutor caso verifique que o sistema de escape está defeituoso e causa demasiado ruído?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mandá-lo reparar."
+   },
+   {
+    "key": "b",
+    "text": "Desmontar o sistema de escape."
+   }
+  ],
+  "image": "data/theory/images/517e6dd09caad549.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "15b806c04903",
+  "text": "O que deve fazer o condutor caso verifique que o sistema de escape do veículo está defeituoso ou causa um ruído anormal?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mandar reparar o sistema de escape."
+   },
+   {
+    "key": "b",
+    "text": "Desmontar o sistema de escape."
+   },
+   {
+    "key": "c",
+    "text": "Nada, não é obrigatório o correcto funcionamento do escape."
+   }
+  ],
+  "image": "data/theory/images/517e6dd09caad549.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "aefc5ed9d874",
+  "text": "Quando um condutor verificar que o seu veículo produz demasiado fumo, deve reparar a anomalia:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Somente antes de se apresentar à próxima inspecção periódica obrigatória."
+   },
+   {
+    "key": "b",
+    "text": "Só no caso dos fumos serem negros."
+   },
+   {
+    "key": "c",
+    "text": "O mais rapidamente possível."
+   }
+  ],
+  "image": "data/theory/images/517e6dd09caad549.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "bf80d64eb9ce",
+  "text": "Neste local é proibido estacionar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/527f2da25911df3b.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "29ac598d8a8b",
+  "text": "Neste local é permitido estacionar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/527f2da25911df3b.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "b3535127bb86",
+  "text": "Nos locais de visibilidade insuficiente:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Posso estacionar, mas não devo parar."
+   },
+   {
+    "key": "b",
+    "text": "Não posso parar, mas posso estacionar."
+   },
+   {
+    "key": "c",
+    "text": "Não posso parar nem estacionar."
+   }
+  ],
+  "image": "data/theory/images/527f2da25911df3b.jpeg",
+  "topics": [
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "dc6a53922f25",
+  "text": "Como devo proceder para circular em segurança no local em que me encontro?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumentar a distância de paragem do veículo que conduzo."
+   },
+   {
+    "key": "b",
+    "text": "Circular em marcha lenta fazendo uso das luzes de perigo."
+   },
+   {
+    "key": "c",
+    "text": "Guardar distância de segurança em relação ao veículo da frente."
+   }
+  ],
+  "image": "data/theory/images/56ca85c77545d4aa.jpeg",
+  "topics": [
+   "parking_stopping",
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "f483bd52d070",
+  "text": "Nesta situação, estou proibido de parar imediatamente antes da rotunda de que me aproximo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se a distância for inferior a 5 metros."
+   },
+   {
+    "key": "b",
+    "text": "Não, apenas o estacionamento é proibido."
+   },
+   {
+    "key": "c",
+    "text": "Não, a paragem só é proibida dentro da rotunda."
+   }
+  ],
+  "image": "data/theory/images/5ad51bfbaebd5b73.jpeg",
+  "topics": [
+   "parking_stopping",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "f7d5fe5e55da",
+  "text": "Nas rotundas posso parar e/ou estacionar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas só nas rotundas fora das localidades."
+   },
+   {
+    "key": "b",
+    "text": "Não, apenas posso parar."
+   },
+   {
+    "key": "c",
+    "text": "Não, ambas as manobras são proibidas."
+   }
+  ],
+  "image": "data/theory/images/5ad51bfbaebd5b73.jpeg",
+  "topics": [
+   "parking_stopping",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "3461efac12bf",
+  "text": "Nas rotundas a paragem é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Permitida."
+   },
+   {
+    "key": "b",
+    "text": "Desaconselhada."
+   },
+   {
+    "key": "c",
+    "text": "Proibida."
+   }
+  ],
+  "image": "data/theory/images/5ad51bfbaebd5b73.jpeg",
+  "topics": [
+   "parking_stopping",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "fa3a1fbe98a5",
+  "text": "O condutor da ambulância pretende mudar de direcção à direita. Deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Avançar."
+   },
+   {
+    "key": "c",
+    "text": "Ceder-me a passagem."
+   }
+  ],
+  "image": "data/theory/images/5b13c159b0c8c6ab.png",
+  "topics": [
+   "parking_stopping",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "d71c58e5af05",
+  "text": "Considera-se que um veículo está estacionado abusivamente, num parque, quando não são pagas as taxas de utilização durante:",
+  "options": [
+   {
+    "key": "a",
+    "text": "48 horas."
+   },
+   {
+    "key": "b",
+    "text": "10 dias."
+   },
+   {
+    "key": "c",
+    "text": "5 dias."
+   }
+  ],
+  "image": "data/theory/images/5cee5a5f2996bff2.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "1124459cb4ca",
+  "text": "Regra geral, o estacionamento abusivo implica:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Uma contra-ordenação grave."
+   },
+   {
+    "key": "b",
+    "text": "A remoção do veículo."
+   },
+   {
+    "key": "c",
+    "text": "A apreensão dos documentos."
+   }
+  ],
+  "image": "data/theory/images/5cee5a5f2996bff2.jpeg",
+  "topics": [
+   "parking_stopping",
+   "law_fines"
+  ]
+ },
+ {
+  "id": "5af8f8b1b1a3",
+  "text": "O facto de um veículo circular carregado, implica que a distância de paragem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumente;"
+   },
+   {
+    "key": "b",
+    "text": "Diminua;"
+   },
+   {
+    "key": "c",
+    "text": "Não varie, já que o sistema de travagem mantém a plenitude da capacidade."
+   }
+  ],
+  "image": "data/theory/images/5de47bb580f443af.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "1ab5455a598e",
+  "text": "Fora das localidades é proibido estacionar na faixa de rodagem.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/606ab1b4d71cb6eb.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "8cb34d8713e7",
+  "text": "Neste local, é permitido o estacionamento fora da faixa de rodagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/606ab1b4d71cb6eb.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "2c7aac09278f",
+  "text": "Posso estacionar neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, nunca."
+   },
+   {
+    "key": "b",
+    "text": "Não, neste local só posso parar."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desde que o faça o mais à direita possível."
+   }
+  ],
+  "image": "data/theory/images/632a9cc6f70bce55.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "a29bb86bc9f8",
+  "text": "A distância de paragem aumenta quando a aderência ao piso é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Maior."
+   },
+   {
+    "key": "b",
+    "text": "Menor."
+   }
+  ],
+  "image": "data/theory/images/6479a092c8237cf0.jpeg",
+  "topics": [
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "65c223faf71d",
+  "text": "Entende-se por «Tempo de condução»:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O período de condução registado para o condutor do veículo."
+   },
+   {
+    "key": "b",
+    "text": "O período em que o veículo está estacionado."
+   },
+   {
+    "key": "c",
+    "text": "O período em que o veículo circula."
+   }
+  ],
+  "image": "data/theory/images/64bc091a53d1dd5d.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "d5e5a2a79c1d",
+  "text": "Nesta situação, o que devo fazer?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Transitar com precaução, mas nunca utilizar o motor como auxiliar do travão."
+   },
+   {
+    "key": "b",
+    "text": "Transitar com precaução, utilizando se necessário o motor como auxiliar do travão."
+   },
+   {
+    "key": "c",
+    "text": "Parar."
+   }
+  ],
+  "image": "data/theory/images/676b99fac0a4f2e2.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "fdb1262ea122",
+  "text": "Nesta situação, sou alertado para um perigo que pode ter como consequência:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O aumento da aderência ao piso."
+   },
+   {
+    "key": "b",
+    "text": "A diminuição da distância de paragem devido à diminuição da aderência ao piso."
+   },
+   {
+    "key": "c",
+    "text": "O aumento da distância de paragem."
+   }
+  ],
+  "image": "data/theory/images/6a6497003cf49239.jpeg",
+  "topics": [
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "7fa948226c36",
+  "text": "O que devo fazer nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Contornar o veículo que está a inverter o sentido de marcha."
+   },
+   {
+    "key": "b",
+    "text": "Permitir que o outro condutor termine a manobra."
+   },
+   {
+    "key": "c",
+    "text": "Estacionar."
+   }
+  ],
+  "image": "data/theory/images/6ba22dbf9f5e435a.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "b42d36230740",
+  "text": "Se a intensidade de trânsito o justificar, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar antes da intersecção."
+   },
+   {
+    "key": "b",
+    "text": "Parar ao centro da intersecção."
+   },
+   {
+    "key": "c",
+    "text": "Recorrer à manobra de marcha atrás."
+   }
+  ],
+  "image": "data/theory/images/6f36698799afc718.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "29344b32215e",
+  "text": "O que devo fazer nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Avançar."
+   },
+   {
+    "key": "b",
+    "text": "Parar na passagem estreita."
+   },
+   {
+    "key": "c",
+    "text": "Recuar na passagem estreita."
+   }
+  ],
+  "image": "data/theory/images/6fae463633544e80.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "f7d62f9900f1",
+  "text": "Devo ceder passagem ao peão?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas não devo parar."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque não existe passagem assinalada na faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/702c0cf211f56938.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "9ba2fa25a133",
+  "text": "É proibido estacionar nas curvas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, nas curvas de visibilidade reduzida."
+   },
+   {
+    "key": "b",
+    "text": "Sim, em todas as curvas."
+   },
+   {
+    "key": "c",
+    "text": "Sim, em todas as curvas fora das localidades."
+   }
+  ],
+  "image": "data/theory/images/739010db6eb325c3.jpeg",
+  "topics": [
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "e0afc0eb0ca3",
+  "text": "Pode ser bloqueado o veículo que se encontre em local de estacionamento limitado, para além do tempo permitido mais de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "30 minutos."
+   },
+   {
+    "key": "b",
+    "text": "1 hora."
+   },
+   {
+    "key": "c",
+    "text": "2 horas."
+   }
+  ],
+  "image": "data/theory/images/755f9cf92e28c3f0.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "863a297ae0ba",
+  "text": "Se um veículo estiver estacionado indevidamente, pode ser bloqueado?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, por tempo ilimitado."
+   },
+   {
+    "key": "b",
+    "text": "Sim."
+   },
+   {
+    "key": "c",
+    "text": "Não, só pode ser bloqueado por razões de segurança nacional."
+   }
+  ],
+  "image": "data/theory/images/755f9cf92e28c3f0.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "d57bae93ee91",
+  "text": "Posso parar no local onde me encontro?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, posso parar e estacionar."
+   },
+   {
+    "key": "b",
+    "text": "Posso parar mas não posso estacionar."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/768d0eae95b7e591.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "ea956cc8c457",
+  "text": "Qual o significado da linha amarela em ziguezague?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Proibição de parar ou estacionar."
+   },
+   {
+    "key": "b",
+    "text": "Proibição de parar."
+   },
+   {
+    "key": "c",
+    "text": "Proibição de estacionar."
+   }
+  ],
+  "image": "data/theory/images/768d0eae95b7e591.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "1d73f067bb1e",
+  "text": "Qual a distância mínima de segurança entre veículos ligeiros a circularem no mesmo sentido?",
+  "options": [
+   {
+    "key": "a",
+    "text": "40 m."
+   },
+   {
+    "key": "b",
+    "text": "50 m."
+   },
+   {
+    "key": "c",
+    "text": "Uma distância que me permita parar o veículo no espaço livre e visível à minha frente."
+   }
+  ],
+  "image": "data/theory/images/7a87b17bdadd960e.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "84aa0a3c891b",
+  "text": "Neste local só é possível estacionar fora da faixa de rodagem.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/7c7ecb19acff712a.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "bb0eb911ae0b",
+  "text": "A distância mínima permitida para parar ou estacionar para trás da paragem de eléctricos é de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "3 metros"
+   },
+   {
+    "key": "b",
+    "text": "5 metros"
+   },
+   {
+    "key": "c",
+    "text": "6 metros"
+   }
+  ],
+  "image": "data/theory/images/7dfc90d1678c729e.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "1b2b5dc13ed3",
+  "text": "Quando o piso está escorregadio, devo utilizar o motor como auxiliar do travão?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, devo utilizar apenas o travão de serviço."
+   },
+   {
+    "key": "b",
+    "text": "Sim e também devo evitar travagens bruscas."
+   },
+   {
+    "key": "c",
+    "text": "Sim, apesar de ser mais seguro o travão de estacionamento."
+   }
+  ],
+  "image": "data/theory/images/7e559290bd737bb4.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vehicle_mechanics",
+   "law_fines",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "ad376c151d41",
+  "text": "Indique uma das funções das luzes de presença existentes no veículo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Assinalar a presença e a largura do veículo durante a paragem ou o estacionamento."
+   },
+   {
+    "key": "b",
+    "text": "Iluminar a via para a frente do veículo."
+   },
+   {
+    "key": "c",
+    "text": "Melhorar a iluminação da via quando a visibilidade é reduzida."
+   }
+  ],
+  "image": "data/theory/images/7eac5f58d5df33d9.jpeg",
+  "topics": [
+   "parking_stopping",
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "9eccdd761710",
+  "text": "Sempre que se verifique uma grande intensidade de trânsito o estacionamento é proibido.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/81fb39bb56a4cf2b.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "13c019f3b575",
+  "text": "Encontrando-se o trânsito congestionado não devo entrar neste cruzamento se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pretender mudar de direcção à esquerda."
+   },
+   {
+    "key": "b",
+    "text": "As condições de aderência da via forem deficientes."
+   },
+   {
+    "key": "c",
+    "text": "For previsível a necessidade de parar na área demarcada."
+   }
+  ],
+  "image": "data/theory/images/82a3cfc02e00386a.jpeg",
+  "topics": [
+   "parking_stopping",
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "84e5670c324b",
+  "text": "Ao estacionar neste local, irei impedir a formação de uma fila. Posso estacionar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que por pouco tempo."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Não, mas apenas se não deixar ligadas as luzes de perigo."
+   }
+  ],
+  "image": "data/theory/images/8653e585de8d3fe8.jpeg",
+  "topics": [
+   "parking_stopping",
+   "lights"
+  ]
+ },
+ {
+  "id": "b576f4b68159",
+  "text": "No local em que me encontro a paragem e o estacionamento só são permitidos na berma direita da faixa de rodagem.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/8744c28611285800.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "bca33bf60bde",
+  "text": "É proibido estacionar em segunda fila?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas se impedir a formação de uma fila de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Sim."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/882e9e9709c9c5ac.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "4f0939fc791c",
+  "text": "O veículo de matrícula 08-08-AM pode ser removido, porque:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Está parado em segunda fila."
+   },
+   {
+    "key": "b",
+    "text": "Não tem as luzes de perigo."
+   },
+   {
+    "key": "c",
+    "text": "Se encontra estacionado em segunda fila na faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/882e9e9709c9c5ac.jpeg",
+  "topics": [
+   "parking_stopping",
+   "lights"
+  ]
+ },
+ {
+  "id": "feae831cda5b",
+  "text": "O veículo preto comete uma contra-ordenação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se estiver estacionado."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se estiver parado."
+   }
+  ],
+  "image": "data/theory/images/882e9e9709c9c5ac.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "18bd5c5c4392",
+  "text": "Vou seguir na direcção da Covilhã:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Devo parar obrigatoriamente."
+   },
+   {
+    "key": "b",
+    "text": "Não devo parar."
+   }
+  ],
+  "image": "data/theory/images/8913d8de2791b3dd.jpeg",
+  "topics": [
+   "parking_stopping",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "b1abd8cf585b",
+  "text": "Nesta situação, devo parar?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, para ceder passagem."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque não tenho de ceder passagem."
+   }
+  ],
+  "image": "data/theory/images/8a7ed80bb6b76ae9.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "e265a1ba109d",
+  "text": "Nesta situação, se a passagem de nível se encontrar fechada, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar e ligar as luzes de perigo."
+   },
+   {
+    "key": "b",
+    "text": "Parar e ligar as luzes de presença."
+   },
+   {
+    "key": "c",
+    "text": "Parar e ligar as luzes de estrada."
+   }
+  ],
+  "image": "data/theory/images/8aabd8538a2806ab.jpeg",
+  "topics": [
+   "parking_stopping",
+   "lights"
+  ]
+ },
+ {
+  "id": "9f8087e34816",
+  "text": "As cargas e descargas devem ser feitas:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sempre pelo lado esquerdo."
+   },
+   {
+    "key": "b",
+    "text": "Pela retaguarda ou pelo lado da faixa de rodagem permitido para a paragem."
+   },
+   {
+    "key": "c",
+    "text": "Sempre pelo lado direito."
+   }
+  ],
+  "image": "data/theory/images/8b3a1a0211898809.png",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "1bd8950ee0a2",
+  "text": "A entrada e saída de passageiros deve ser feita:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sempre pelo lado esquerdo."
+   },
+   {
+    "key": "b",
+    "text": "Sempre pelo lado direito."
+   },
+   {
+    "key": "c",
+    "text": "Pelo lado esquerdo, se a paragem do veículo for permitida desse lado."
+   }
+  ],
+  "image": "data/theory/images/8ca94dd538d9c014.png",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "8add670d3a86",
+  "text": "Posso estacionar em segunda fila?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que não obrigue os condutores a utilizar a outra faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que não impeça o trânsito de veículos."
+   },
+   {
+    "key": "c",
+    "text": "Não, o estacionamento é proibido."
+   }
+  ],
+  "image": "data/theory/images/8e61282bbc2a12ce.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "f98fbe4d2f5e",
+  "text": "Estes veículos encontram-se correctamente estacionados em segunda fila?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que não impeçam a saída dos outros veículos estacionados."
+   },
+   {
+    "key": "b",
+    "text": "Não, salvo se não impedirem o acesso aos veículos estacionados."
+   },
+   {
+    "key": "c",
+    "text": "Não, o estacionamento em segunda fila é proibido."
+   }
+  ],
+  "image": "data/theory/images/8e61282bbc2a12ce.jpeg",
+  "topics": [
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "a95a874f382e",
+  "text": "O que devo fazer nesta situação, em que as distâncias do local em que o cruzamento é possível são idênticas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Recuar."
+   },
+   {
+    "key": "b",
+    "text": "Avançar."
+   },
+   {
+    "key": "c",
+    "text": "Parar, porque fui o primeiro condutor a chegar à passagem estreita."
+   }
+  ],
+  "image": "data/theory/images/8f64c3b322ae7b12.jpeg",
+  "topics": [
+   "parking_stopping",
+   "roundabouts_junctions"
+  ]
+ },
+ {
+  "id": "c84fb0d535fd",
+  "text": "Neste entroncamento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Só posso mudar de direcção à esquerda."
+   },
+   {
+    "key": "b",
+    "text": "A paragem é obrigatória."
+   },
+   {
+    "key": "c",
+    "text": "Só é permitido mudar de direcção à direita."
+   }
+  ],
+  "image": "data/theory/images/90aaa8750636b036.jpeg",
+  "topics": [
+   "parking_stopping",
+   "roundabouts_junctions",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "99fbe44f2b46",
+  "text": "Na auto-estrada em que circulo quais são as manobras proibidas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Só as de paragem e estacionamento."
+   },
+   {
+    "key": "b",
+    "text": "Só as de paragem, de estacionamento e marcha atrás."
+   },
+   {
+    "key": "c",
+    "text": "Paragem, estacionamento, marcha atrás e inversão do sentido de marcha."
+   }
+  ],
+  "image": "data/theory/images/90be2c486b933e17.jpeg",
+  "topics": [
+   "parking_stopping",
+   "motorway"
+  ]
+ }
+]

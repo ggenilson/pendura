@@ -1,0 +1,602 @@
+{
+ "b0ddd032e91c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A fadiga torna o condutor mais lento a perceber e a reagir, ou seja, aumenta o tempo de reação.",
+  "legal_reference": null
+ },
+ "d32b382f19f1": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "A única forma eficaz de combater a fadiga é parar, sair do veículo e descansar.",
+  "legal_reference": null
+ },
+ "8a9ff97ff6ac": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A fadiga torna os reflexos mais lentos; o tempo de reação e a distância de paragem aumentam, não diminuem.",
+  "legal_reference": null
+ },
+ "951d521ba6f2": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Com fadiga, o condutor fica menos atento ao que se passa à sua volta.",
+  "legal_reference": null
+ },
+ "528639556038": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Fazer paragens regulares para descansar e desentorpecer as pernas é a forma correta de prevenir a fadiga; café ou estimulantes apenas a mascaram.",
+  "legal_reference": null
+ },
+ "7d85401b71a9": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O cansaço torna o condutor mais lento, aumentando o tempo de reação.",
+  "legal_reference": null
+ },
+ "c74ac76fc43e": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Alguns medicamentos (calmantes, antialérgicos, etc.) provocam sonolência e reflexos lentos, com efeitos comparáveis aos do álcool.",
+  "legal_reference": null
+ },
+ "fceac3b88823": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Antes de conduzir, deve consultar-se o folheto informativo ou o médico/farmacêutico sobre os efeitos do medicamento na condução.",
+  "legal_reference": null
+ },
+ "f058d420f6c9": {
+  "answer": "a",
+  "confidence": 0.92,
+  "explanation": "Há medicamentos cujos efeitos (sonolência, perturbações visuais) tornam a condução desaconselhada ou impossível enquanto são tomados.",
+  "legal_reference": null
+ },
+ "0920972bcbf8": {
+  "answer": "c",
+  "confidence": 0.98,
+  "explanation": "Considera-se sob influência do álcool o condutor com TAS igual ou superior a 0,5 g/l (0,2 g/l para alguns condutores, como os do regime probatório).",
+  "legal_reference": "CE art. 81.º"
+ },
+ "2b9eb9fad707": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A condução com TAS igual ou superior a 1,2 g/l constitui crime.",
+  "legal_reference": "CE art. 146.º, al. j)"
+ },
+ "6688b876c0dc": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "Com TAS igual ou superior a 0,8 g/l e inferior a 1,2 g/l, a infração é uma contraordenação muito grave.",
+  "legal_reference": "CE art. 146.º, al. j)"
+ },
+ "54059f9bb2cc": {
+  "answer": "a",
+  "confidence": 0.98,
+  "explanation": "O álcool prejudica a perceção, a atenção e os reflexos, afetando negativamente a condução.",
+  "legal_reference": null
+ },
+ "ef953da11830": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O álcool reduz a capacidade de recolher e processar a informação; não aumenta a visão lateral nem a capacidade de previsão.",
+  "legal_reference": null
+ },
+ "f068e28678e1": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Sob o efeito do álcool, o condutor recolhe menos informação do ambiente rodoviário.",
+  "legal_reference": null
+ },
+ "acda36315d2e": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A condução com TAS igual ou superior a 1,2 g/l é crime; abaixo disso é contraordenação.",
+  "legal_reference": "CE art. 146.º, al. j)"
+ },
+ "60ef0e7878f4": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Entre 0,8 g/l e 1,2 g/l de TAS a infração é uma contraordenação muito grave.",
+  "legal_reference": "CE art. 146.º, al. j)"
+ },
+ "f922738e3623": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O álcool e as drogas aumentam o tempo de reação e, por isso, a distância de paragem, o que é especialmente perigoso às velocidades da autoestrada.",
+  "legal_reference": null
+ },
+ "39effa25d94f": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Para um condutor comum, a contraordenação é muito grave com TAS igual ou superior a 0,8 g/l e inferior a 1,2 g/l, ou seja, 0,9 g/l.",
+  "legal_reference": "CE art. 146.º, al. j)"
+ },
+ "99eea77f9c4c": {
+  "answer": "c",
+  "confidence": 0.93,
+  "explanation": "Uma TAS igual ou superior a 1,2 g/l constitui crime; abaixo de 0,5 g/l (condutor comum) não há infração e entre 0,5 e 0,8 g/l é grave.",
+  "legal_reference": "CE art. 146.º, al. j)"
+ },
+ "9c9dcdfd1a13": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Quem apresentar resultado positivo fica impedido de conduzir durante 12 horas, salvo se comprovar antes disso que já não está influenciado pelo álcool.",
+  "legal_reference": "CE art. 154.º"
+ },
+ "26d728598917": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "A insonorização depende do estado dos forros isolantes da carroçaria e da cabina, que devem ser verificados e repostos quando necessário.",
+  "legal_reference": null
+ },
+ "14dddb3248c8": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O álcool tem efeitos negativos mesmo em taxas baixas; o limite de 0,5 g/l é apenas o limite legal.",
+  "legal_reference": null
+ },
+ "8fa1b96b8042": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Com TAS igual ou superior a 1,2 g/l, a condução sob o efeito do álcool é crime.",
+  "legal_reference": "CE art. 146.º, al. j)"
+ },
+ "227035eb94fb": {
+  "answer": "b",
+  "confidence": 0.93,
+  "explanation": "O álcool reduz a capacidade de avaliar distâncias e velocidades; o tempo de reação aumenta.",
+  "legal_reference": null
+ },
+ "2983c78c38b8": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O álcool é absorvido rapidamente e os seus efeitos começam a sentir-se pouco tempo depois da ingestão.",
+  "legal_reference": null
+ },
+ "0f8038bce57e": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Os efeitos do álcool manifestam-se logo durante a primeira hora após a ingestão.",
+  "legal_reference": null
+ },
+ "4f98200e6199": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O álcool diminui a perceção visual (campo visual, avaliação de distâncias, recuperação ao encandeamento).",
+  "legal_reference": null
+ },
+ "b4346e5cc093": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Como a TAS depende de muitos fatores, o mais seguro é não ingerir qualquer bebida alcoólica antes de conduzir.",
+  "legal_reference": null
+ },
+ "aae2b3687017": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "A TAS mede gramas de álcool puro por litro de sangue: 0,8 g/l significa 0,8 g de álcool em cada litro de sangue.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "32892ce905ed": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Com 0,5 g/l as capacidades para conduzir já estão diminuídas, sendo esse o limite legal a partir do qual se é considerado sob influência.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "8eee0d27641a": {
+  "answer": "a",
+  "confidence": 0.92,
+  "explanation": "O álcool causa euforia e excesso de confiança, levando a velocidades excessivas e condução instável.",
+  "legal_reference": null
+ },
+ "4de8dc578be3": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Com TAS de 0,9 g/l (entre 0,8 e 1,2 g/l) o condutor comete uma contraordenação muito grave.",
+  "legal_reference": "CE art. 146.º, al. j)"
+ },
+ "a97fa73c0d3c": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "Uma TAS superior a 1,3 g/l ultrapassa 1,2 g/l, pelo que é crime.",
+  "legal_reference": "CE art. 146.º, al. j)"
+ },
+ "028d497551f9": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Os peões só têm de se submeter às provas de álcool quando intervêm em acidentes de trânsito.",
+  "legal_reference": "CE art. 152.º"
+ },
+ "2f950199df55": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "TAS igual ou superior a 0,5 g/l e inferior a 0,8 g/l constitui contraordenação grave para um condutor comum.",
+  "legal_reference": "CE art. 145.º, n.º 1, al. l)"
+ },
+ "2954b69713a3": {
+  "answer": "a",
+  "confidence": 0.98,
+  "explanation": "O álcool diminui as capacidades do condutor e aumenta o risco de acidente.",
+  "legal_reference": null
+ },
+ "fff985a91b79": {
+  "answer": "b",
+  "confidence": 0.93,
+  "explanation": "O impedimento de conduzir após resultado positivo é de 12 horas, por isso 10 horas não chegam.",
+  "legal_reference": "CE art. 154.º"
+ },
+ "de5e9160b57a": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "O impedimento de conduzir após resultado positivo dura 12 horas; passadas 14 horas já terminou (salvo outra decisão).",
+  "legal_reference": "CE art. 154.º"
+ },
+ "73620a9b69b6": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A contraprova é feita por novo exame de ar expirado ou por análise de sangue, de acordo com a vontade do condutor examinado.",
+  "legal_reference": "CE art. 153.º"
+ },
+ "945d33e69912": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Para condutores de táxi, a contraordenação é muito grave com TAS igual ou superior a 0,5 g/l e inferior a 1,2 g/l, ou seja, 0,7 g/l.",
+  "legal_reference": "CE art. 146.º, al. j)"
+ },
+ "851794e3550f": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "A idade não altera o limite: o condutor comum é considerado sob influência a partir de 0,5 g/l (0,2 g/l apenas se estiver em regime probatório ou noutros casos especiais).",
+  "legal_reference": "CE art. 81.º"
+ },
+ "f36c06e698af": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "Quem apresentar resultado positivo fica impedido de conduzir durante 12 horas.",
+  "legal_reference": "CE art. 154.º"
+ },
+ "a8a835bc3f9d": {
+  "answer": "a",
+  "confidence": 0.98,
+  "explanation": "A lei estabelece que o resultado da contraprova prevalece sobre o do exame inicial.",
+  "legal_reference": "CE art. 153.º"
+ },
+ "1defcdbeaaa9": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A recusa é possível, mas constitui crime de desobediência.",
+  "legal_reference": "CE art. 152.º"
+ },
+ "6dae2c15cb5a": {
+  "answer": "b",
+  "confidence": 0.93,
+  "explanation": "Todos os condutores devem submeter-se às provas de álcool quando a autoridade o determine, mesmo sem acidente.",
+  "legal_reference": "CE art. 152.º"
+ },
+ "7b6eb0983d4d": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Para um condutor de táxi, TAS de 1 g/l (entre 0,5 e 1,2 g/l) é contraordenação muito grave.",
+  "legal_reference": "CE art. 146.º, al. j)"
+ },
+ "c0bddc8fabad": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "Legalmente está sob influência do álcool o condutor com TAS igual ou superior a 0,5 g/l (condutor comum).",
+  "legal_reference": "CE art. 81.º"
+ },
+ "fc84662f9e86": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Se a contraprova der resultado positivo, as despesas são suportadas pelo condutor que a requereu.",
+  "legal_reference": "CE art. 153.º"
+ },
+ "fe8e9a8c4d2e": {
+  "answer": "c",
+  "confidence": 0.93,
+  "explanation": "A recusa é punida como crime de desobediência e quem recusa fica impedido de conduzir durante 12 horas.",
+  "legal_reference": "CE art. 154.º"
+ },
+ "fff4655470bc": {
+  "answer": "d",
+  "confidence": 0.95,
+  "explanation": "Devem submeter-se às provas os condutores, os peões intervenientes em acidentes e as pessoas que se propõem iniciar a condução.",
+  "legal_reference": "CE art. 152.º"
+ },
+ "82f092eb6326": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Uma TAS igual ou superior a 1,2 g/l é crime, punível com pena de prisão até um ano (Código Penal), mesmo com veículo sem motor.",
+  "legal_reference": null
+ },
+ "baeedb415ead": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Ao conduzir o seu automóvel ligeiro particular aplica-se o limite geral: 0,7 g/l (entre 0,5 e 0,8 g/l) é contraordenação grave.",
+  "legal_reference": "CE art. 145.º, n.º 1, al. l)"
+ },
+ "7d7f4208f4b0": {
+  "answer": "c",
+  "confidence": 0.93,
+  "explanation": "Para o condutor de ambulância (veículo de socorro), a contraordenação é muito grave com TAS igual ou superior a 0,5 g/l e inferior a 1,2 g/l, ou seja, 0,7 g/l.",
+  "legal_reference": "CE art. 146.º, al. j)"
+ },
+ "aae290bf1d5c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Chuva, neve ou gelo reduzem a aderência e aumentam a distância de travagem; não alteram a taxa de alcoolemia.",
+  "legal_reference": null
+ },
+ "1af66ed24a3d": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Muitas outras categorias de medicamentos (antialérgicos, analgésicos fortes, antidepressivos, etc.) também afetam a condução.",
+  "legal_reference": null
+ },
+ "8dd56ac4aeed": {
+  "answer": "b",
+  "confidence": 0.93,
+  "explanation": "Muitos medicamentos causam sonolência e reduzem a capacidade de vigilância; o tempo de reação e a distância de paragem aumentam.",
+  "legal_reference": null
+ },
+ "e980c4176482": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Conduzir sob influência do álcool pode levar a seguradora, depois de indemnizar os lesados, a exigir ao condutor o reembolso dos danos (direito de regresso).",
+  "legal_reference": null
+ },
+ "6f839dcd741a": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Álcool e medicamentos potenciam-se mutuamente, agravando os efeitos de ambos na condução.",
+  "legal_reference": null
+ },
+ "e927e25bd116": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Certos medicamentos podem prejudicar tanto a visão como os reflexos e a coordenação motora.",
+  "legal_reference": null
+ },
+ "64a74579cde0": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "O álcool torna o condutor mais lento a reagir ao que se passa à sua volta.",
+  "legal_reference": null
+ },
+ "58318b2aa80e": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O álcool provoca o estreitamento do campo visual (visão em túnel).",
+  "legal_reference": null
+ },
+ "6ec9638710a5": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Um dos primeiros efeitos do álcool é a euforia, que gera excesso de confiança.",
+  "legal_reference": null
+ },
+ "8307ae5cdc57": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "O álcool diminui a capacidade de atenção.",
+  "legal_reference": null
+ },
+ "d3e92165cdca": {
+  "answer": "a",
+  "confidence": 0.98,
+  "explanation": "Tanto o cansaço como o álcool prejudicam a atenção, os reflexos e a tomada de decisão.",
+  "legal_reference": null
+ },
+ "8fdba9c40317": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "O transporte de mercadorias perigosas, como botijas de gás, reduz o limite para 0,2 g/l.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "16c0b62784f5": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O álcool aumenta o tempo que os olhos levam a recuperar após um encandeamento; não melhora a concentração nem reduz o tempo de reação.",
+  "legal_reference": null
+ },
+ "e6203c91ba8f": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Alguns medicamentos têm efeitos semelhantes aos do álcool (sonolência, reflexos lentos).",
+  "legal_reference": null
+ },
+ "d3a41fadb743": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Álcool e medicamentos reforçam os efeitos um do outro.",
+  "legal_reference": null
+ },
+ "e6dfb19a4b44": {
+  "answer": "a",
+  "confidence": 0.98,
+  "explanation": "A visibilidade é reduzida ou insuficiente quando não se avista a faixa de rodagem em toda a largura numa extensão de, pelo menos, 50 m.",
+  "legal_reference": "CE art. 19.º"
+ },
+ "37ed06ccf102": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "De noite a visibilidade é menor, por isso é preciso redobrar a recolha de informação.",
+  "legal_reference": null
+ },
+ "a9e8405cb3a9": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O álcool estreita o campo visual do condutor.",
+  "legal_reference": null
+ },
+ "beb82561c9ec": {
+  "answer": "b",
+  "confidence": 0.98,
+  "explanation": "É proibido inverter o sentido de marcha nas lombas, seja qual for a visibilidade.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "228e606700b8": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "A proibição aplica-se às curvas de visibilidade reduzida; com boa visibilidade e sem outros impedimentos, a manobra não está proibida.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "b12413691598": {
+  "answer": "c",
+  "confidence": 0.98,
+  "explanation": "A visibilidade é insuficiente quando não se avista a faixa de rodagem em toda a largura numa extensão de, pelo menos, 50 m.",
+  "legal_reference": "CE art. 19.º"
+ },
+ "8ef48d4d6889": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Neste local a visibilidade é insuficiente (curva), pelo que a marcha atrás é proibida.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "b3502645be29": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Carga mal acondicionada pode tapar a visibilidade do condutor e desequilibrar o veículo.",
+  "legal_reference": null
+ },
+ "8259d7abfcd2": {
+  "answer": "c",
+  "confidence": 0.65,
+  "explanation": "Numa avenida com várias vias por sentido e trânsito, o local não é apropriado à inversão do sentido de marcha; a visibilidade não é o problema aqui.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "1040121510c5": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O condutor deve adaptar a condução às condições do piso (aderência, estado do pavimento).",
+  "legal_reference": null
+ },
+ "6399ed430309": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A capacidade de prever e antecipar desenvolve-se com a experiência.",
+  "legal_reference": null
+ },
+ "10e7627a377b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "De noite, o principal fator condicionante é a redução da visibilidade.",
+  "legal_reference": null
+ },
+ "5a003b52c4a5": {
+  "answer": "b",
+  "confidence": 0.93,
+  "explanation": "Durante a noite a visibilidade diminui; a distância de travagem não depende da luz.",
+  "legal_reference": null
+ },
+ "ef0c334e324d": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O vestuário do motociclista deve sobretudo proteger o corpo em caso de queda.",
+  "legal_reference": null
+ },
+ "f728d2ad38ff": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Numa curva limitada por uma escarpa, a visibilidade é reduzida e exige atenção redobrada.",
+  "legal_reference": null
+ },
+ "5059c04378bd": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Em curva de visibilidade reduzida é proibido inverter o sentido de marcha.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "330917e44a51": {
+  "answer": "b",
+  "confidence": 0.93,
+  "explanation": "A marcha atrás é proibida em curvas de visibilidade reduzida.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "b2b84c44e528": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Com chuva e piso molhado, a aderência diminui, por isso deve ter-se especial atenção às condições do piso.",
+  "legal_reference": null
+ },
+ "5f399a9f80b6": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "A visibilidade é determinante para decidir se uma manobra pode ser feita em segurança.",
+  "legal_reference": null
+ },
+ "aaa35085f168": {
+  "answer": "c",
+  "confidence": 0.98,
+  "explanation": "Com piso escorregadio a aderência é menor e a distância de travagem aumenta.",
+  "legal_reference": null
+ },
+ "44a912c6d062": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "O local tem boa visibilidade e a marcha atrás não está proibida, desde que feita lentamente e no menor trajeto possível.",
+  "legal_reference": "CE art. 47.º"
+ },
+ "4110f97f1569": {
+  "answer": "b",
+  "confidence": 0.98,
+  "explanation": "A visão cromática é a capacidade de distinguir as cores.",
+  "legal_reference": null
+ },
+ "d5c67678a7bf": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Um estado emocional agressivo prejudica a atenção e pode aumentar o tempo de reação.",
+  "legal_reference": null
+ },
+ "bbd1c26092f9": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "O bloqueio do diferencial faz as rodas do mesmo eixo girar à mesma velocidade, ajudando a sair de situações de patinagem em linha reta; não deve ser usado em curva.",
+  "legal_reference": null
+ },
+ "9727a1ee8402": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "A visibilidade insuficiente é um dos motivos que proíbem a inversão do sentido de marcha.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "c3f49b6f45c0": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "O condutor está sobre uma zona de marcação zebrada de entrada na rotunda, local inapropriado à manobra.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "17c94c9cb620": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "É proibido inverter o sentido de marcha em todos os túneis.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "1087100f9dcf": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Com chuva a distância de travagem aumenta, por isso deve aumentar-se a distância de segurança.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "1edc09b589fa": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O calçado de proteção deve ser usado em qualquer época do ano, pois protege os pés em caso de queda.",
+  "legal_reference": null
+ },
+ "fa8fe5c97a3d": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Com neve e piso escorregadio, a distância de segurança depende sobretudo das condições do pavimento (aderência).",
+  "legal_reference": null
+ },
+ "7bbb035ae815": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Com neve ou gelo a aderência diminui e a distância de travagem aumenta.",
+  "legal_reference": null
+ }
+}

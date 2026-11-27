@@ -1,0 +1,657 @@
+{
+  "common": {
+    "continue": "Continue",
+    "back": "Back",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saved": "Saved",
+    "done": "Done",
+    "close": "Close",
+    "retry": "Try again",
+    "skip": "Skip",
+    "notSure": "Not sure yet",
+    "edit": "Edit",
+    "yes": "Yes",
+    "no": "No",
+    "soon": "Coming soon",
+    "km": "km",
+    "kmh": "km/h",
+    "min": "min",
+    "h": "h",
+    "loadErrorTitle": "Couldn't load this",
+    "loadErrorBody": "Try again in a moment.",
+    "estimate": "This is an estimate, not a guarantee.",
+    "placeholderData": "Sample data, not yet validated",
+    "draft": "Draft",
+    "disclaimer": "Pendura doesn't replace the driving school or the tutor.",
+    "openSettings": "Open Settings"
+  },
+  "tabs": {
+    "home": "Home",
+    "plan": "Plan",
+    "map": "Map",
+    "exam": "Exam",
+    "profile": "Profile",
+    "theory": "Theory"
+  },
+  "welcome": {
+    "eyebrow": "Driving with a tutor",
+    "title": "A driving instructor in the pocket of whoever rides beside you.",
+    "body": "A staged plan, the hard spots around the exam centre and mock exams with a method.",
+    "start": "Get started",
+    "haveAccount": "I already have an account"
+  },
+  "signIn": {
+    "title": "Sign in",
+    "body": "We'll email you a link so you can sign in without a password.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@email.com",
+    "send": "Send link",
+    "apple": "Continue with Apple",
+    "google": "Continue with Google",
+    "or": "or",
+    "sentTitle": "Check your email",
+    "sentBody": "We sent a link to {{email}}. Open it on this phone.",
+    "localOnlyTitle": "Accounts coming soon",
+    "localOnlyBody": "For now your data stays on this phone only. When accounts are available, we'll sync everything.",
+    "continueLocal": "Continue without an account"
+  },
+  "onboarding": {
+    "step": "Step {{current}} of {{total}}",
+    "name": {
+      "title": "What's your name?",
+      "body": "That's what we'll call you.",
+      "placeholder": "Your name",
+      "adult": "I confirm I'm 18 or older"
+    },
+    "tutor": {
+      "title": "Do you have a tutor?",
+      "body": "Your tutor is the person who sits beside you while you practise.",
+      "yes": "Yes",
+      "yesBody": "A relative or friend will practise with me.",
+      "no": "Not yet",
+      "noBody": "I want to know who can be a tutor.",
+      "namePlaceholder": "Tutor's name (optional)",
+      "requirementsTitle": "Who can be a tutor",
+      "requirements": [
+        "Category B licence for at least 10 years.",
+        "No serious or very serious offences or road crimes in the last 5 years.",
+        "Can't be a driving instructor or examiner.",
+        "Can't be paid.",
+        "At most 5 learners every 10 years."
+      ],
+      "schoolNotice": "Your driving school notifies the IMT about your tutor before you start."
+    },
+    "imt": {
+      "title": "When did your school notify the IMT about your tutor?",
+      "body": "You can request the practical exam 90 days after this date.",
+      "pick": "Pick a date",
+      "result": "You can request the exam from {{date}}.",
+      "resultNow": "You can request the exam now."
+    },
+    "school": {
+      "title": "Which driving school are you with?",
+      "body": "You stay enrolled at the school while you practise with a tutor.",
+      "placeholder": "School name"
+    },
+    "center": {
+      "title": "Where will you take the exam?",
+      "body": "For now we cover the Porto district."
+    },
+    "gearbox": {
+      "title": "Is the car manual or automatic?",
+      "manual": "Manual",
+      "manualBody": "With a clutch and gears.",
+      "automatic": "Automatic",
+      "automaticBody": "No clutch pedal."
+    },
+    "confidence": {
+      "title": "How do you feel behind the wheel?",
+      "body": "So we know where to start.",
+      "never": "I've never driven",
+      "neverBody": "We'll start from the beginning, somewhere quiet.",
+      "little": "I've driven a little",
+      "littleBody": "We'll skip the very basics.",
+      "confident": "I feel fairly confident",
+      "confidentBody": "Straight to quiet streets."
+    }
+  },
+  "safety": {
+    "eyebrow": "Safety",
+    "title": "Before you set off",
+    "body": "While the car is moving, Pendura hides almost everything. Only the essentials stay.",
+    "items": [
+      "I don't use my phone while driving.",
+      "The tutor only uses the app with the car stopped or the phone in a holder.",
+      "No motorways, no passengers, and we avoid rush hour."
+    ],
+    "check": "I understand and agree to follow this",
+    "cta": "Let's begin"
+  },
+  "invite": {
+    "title": "Invite your tutor",
+    "body": "Share the code. Your tutor gets linked to you and sees the same plan.",
+    "codeLabel": "Invite code",
+    "share": "Share invite",
+    "copy": "Copy code",
+    "copied": "Code copied",
+    "shareMessage": "I'm practising driving with Pendura and I'd like you to be my tutor. Code: {{code}}",
+    "later": "Do this later",
+    "tutorWebSoon": "A browser version for tutors is coming soon."
+  },
+  "home": {
+    "morning": "Good morning, {{name}}",
+    "afternoon": "Good afternoon, {{name}}",
+    "evening": "Good evening, {{name}}",
+    "withTutor": "Practising with {{tutor}}",
+    "noTutor": "No tutor yet",
+    "stage": "Stage",
+    "stageOf": "of {{total}}",
+    "sessions": "Sessions",
+    "km": "Kilometres",
+    "hours": "Hours",
+    "examDays_one": "day until you can request the exam",
+    "examDays_other": "days until you can request the exam",
+    "examNow": "You can request the exam now",
+    "examNowBody": "Talk to your school to book it.",
+    "examUnknown": "When can you take the exam?",
+    "examUnknownBody": "Add the date your school notified the IMT about your tutor.",
+    "setDate": "Add date",
+    "examOn": "From {{date}}",
+    "readiness": "Readiness",
+    "readinessBands": {
+      "not_yet": "Not yet",
+      "almost": "Almost there",
+      "ready": "Time for the assessment test"
+    },
+    "readinessSentences": {
+      "not_yet": "Keep practising. Every session counts.",
+      "almost": "Nearly there. Mock exams help you fine-tune.",
+      "ready": "Well done. Ask your school about the assessment test."
+    },
+    "today": "Today's session",
+    "todayStage": "Stage {{stage}} · {{title}}",
+    "todayDuration": "30–40 min",
+    "start": "Start session",
+    "mistakes": "Most frequent mistakes",
+    "noMistakes": "No mistakes logged yet. Mistakes marked during sessions show up here.",
+    "recent": "Recent sessions",
+    "seeAll": "See all"
+  },
+  "plan": {
+    "title": "Plan",
+    "subtitle": "8 stages, from an empty car park to the exam.",
+    "current": "Current",
+    "done": "Done",
+    "locked": "Locked",
+    "sessionsDone": "{{done}} of {{total}} sessions",
+    "draftNotice": "Draft content, to be validated by a certified instructor.",
+    "premium": "Pendura Complete",
+    "free": "Free"
+  },
+  "stage": {
+    "eyebrow": "Stage {{n}} of 8",
+    "goal": "Goal",
+    "watch": "What the tutor should watch",
+    "mistakes": "Common mistakes",
+    "exercises": "Exercises",
+    "advance": "Move on when",
+    "tutorTips": "Tips for the tutor",
+    "recommended_one": "Recommended: {{count}} session",
+    "recommended_other": "Recommended: {{count}} sessions",
+    "practise": "Practise this stage",
+    "complete": "Mark as done",
+    "completeTitle": "Was the goal met?",
+    "completeBody": "{{criterion}}. Does your tutor agree?",
+    "completeConfirm": "Yes, mark as done",
+    "completedOn": "Done on {{date}}",
+    "completedToast": "Stage done",
+    "unlock": "Unlock stage",
+    "unlockTitle": "Unlock early?",
+    "unlockBody": "Does your tutor agree you're ready to move on to this stage?",
+    "unlockConfirm": "Yes, unlock",
+    "premiumBody": "This stage is part of Pendura Complete."
+  },
+  "session": {
+    "prepareTitle": "Get ready",
+    "mockTitle": "Get ready for the mock exam",
+    "stage": "Stage",
+    "checklist": "Before you set off",
+    "checklistItems": {
+      "phone": "Phone in the holder",
+      "mirrors": "Mirrors adjusted",
+      "seatbelt": "Seatbelts on"
+    },
+    "start": "Set off",
+    "peak": "It's rush hour. If you can, pick another time or quieter streets.",
+    "battery": "Battery at {{level}}%. Plug the phone in.",
+    "permissionTitle": "Location",
+    "permissionBody": "To record the route, Pendura needs your location during the session, also with the screen locked.",
+    "mockIntro": "Drive for 25 to 40 minutes as if it were the exam. The tutor doesn't help: they only mark mistakes.",
+    "elapsed": "Time",
+    "distance": "Distance",
+    "speed": "Speed",
+    "logMistake": "Log mistake",
+    "end": "End",
+    "moving": "Moving",
+    "stopped": "Stopped",
+    "lockedHint": "While moving you can only log mistakes and end.",
+    "gpsWaiting": "Looking for GPS",
+    "endTitle": "End the session?",
+    "endBody": "The route and mistakes are saved.",
+    "endConfirm": "Yes, end it",
+    "discard": "Discard session",
+    "discardTitle": "Discard this session?",
+    "discardBody": "Nothing will be saved.",
+    "errorsLogged_one": "{{count}} mistake",
+    "errorsLogged_other": "{{count}} mistakes",
+    "logTitle": "What happened?",
+    "minor": "Minor",
+    "serious": "Serious",
+    "passengerConfirm": "I'm the tutor, in the passenger seat",
+    "passengerHint": "While the car is moving, only the person beside the driver can log mistakes.",
+    "logged": "Mistake logged: {{category}}",
+    "undo": "Undo",
+    "summaryTitle": "Session complete",
+    "summaryMockTitle": "Mock exam complete",
+    "duration": "Duration",
+    "avgSpeed": "Average",
+    "errors": "Mistakes",
+    "noPath": "No GPS route for this session.",
+    "rateTitle": "How did it go?",
+    "rateBody": "For the tutor to answer in 10 seconds.",
+    "rate": {
+      "calm": "Calm",
+      "control": "Car control",
+      "attention": "Attention to the road"
+    },
+    "rateScale": "{{value}} of 5",
+    "notes": "Tutor's note",
+    "notesPlaceholder": "What went well? What to practise next?",
+    "saveReview": "Save review",
+    "reviewSaved": "Review saved",
+    "backHome": "Back to home",
+    "seeResult": "See result",
+    "minorCount_one": "{{count}} minor",
+    "minorCount_other": "{{count}} minor",
+    "seriousCount_one": "{{count}} serious",
+    "seriousCount_other": "{{count}} serious"
+  },
+  "exam": {
+    "title": "Exam",
+    "subtitle": "Mock exams and the road to the real one.",
+    "mockTitle": "Mock exam",
+    "mockBody": "25 to 40 minutes, like the exam. The tutor marks minor and serious mistakes by category.",
+    "start": "Start mock exam",
+    "last": "Last mock exam",
+    "history": "History",
+    "none": "No mock exams yet",
+    "noneBody": "Do your first one when you reach stage 8, or earlier to see where you stand.",
+    "assessmentTitle": "Assessment test",
+    "assessmentBody": "We recommend the school's assessment test before the exam. Anyone who takes the exam without it and fails has to wait 4 months to try again this way.",
+    "outcome": {
+      "likely_pass": "Likely pass",
+      "at_risk": "At risk",
+      "likely_fail": "Likely fail"
+    },
+    "outcomeBody": {
+      "likely_pass": "No serious mistakes. Keep it up and repeat to confirm.",
+      "at_risk": "No serious mistakes, but many minor ones. Practise the categories flagged.",
+      "likely_fail": "There was at least one serious mistake. It happens to everyone: let's practise it."
+    },
+    "score": "Score",
+    "byCategory": "By category",
+    "recommendations": "Practise next",
+    "practiseCategory": "Practise: {{category}}",
+    "noErrors": "No mistakes logged in this mock exam.",
+    "runHint": "Tap Minor or Serious when a mistake happens.",
+    "progress": "Progress",
+    "resultTitle": "Result"
+  },
+  "categories": {
+    "mirrors": "Mirrors and blind spot",
+    "signalling": "Signalling (indicators)",
+    "priority": "Priority and giving way",
+    "speed": "Speed",
+    "lanePosition": "Lane position",
+    "manoeuvres": "Manoeuvres",
+    "signsLights": "Signs and traffic lights",
+    "pedestrians": "Pedestrians and crossings"
+  },
+  "map": {
+    "title": "Exam area",
+    "points": "Hard spots",
+    "routes": "Practice routes",
+    "attribution": "© OpenStreetMap",
+    "tip": "Tip",
+    "relatedStage": "Stage {{n}}",
+    "routeMeta": "{{km}} km · {{min}} min · {{points}} spots",
+    "noCenter": "Choose your exam centre",
+    "noCenterBody": "Set where you'll take the exam in your profile to see the hard spots.",
+    "chooseCenter": "Choose centre",
+    "types": {
+      "multi_lane_roundabout": "Multi-lane roundabout",
+      "mini_roundabout": "Mini-roundabout",
+      "uncontrolled_junction": "Uncontrolled junction",
+      "uphill_stop": "Uphill STOP",
+      "dangerous_crossing": "Dangerous crossing",
+      "hidden_sign": "Hidden sign",
+      "road_narrowing": "Road narrowing",
+      "school_zone": "School zone"
+    },
+    "practiseRoute": "Practise this route",
+    "noMotorways": "Routes never use motorways."
+  },
+  "profile": {
+    "title": "Profile",
+    "learner": "Learner",
+    "name": "Name",
+    "tutor": "Tutor",
+    "noTutor": "No tutor",
+    "inviteTutor": "Invite tutor",
+    "school": "Driving school",
+    "examCenter": "Exam centre",
+    "gearbox": "Gearbox",
+    "imtDate": "IMT notification",
+    "minExamDate": "Exam from",
+    "notSet": "Not set",
+    "practice": "Practice",
+    "app": "App",
+    "theme": "Theme",
+    "themes": {
+      "dark": "Dark",
+      "light": "Light",
+      "system": "Automatic"
+    },
+    "export": "Export log as PDF",
+    "notifications": "Notifications",
+    "catalogue": "Component catalogue",
+    "deleteAccount": "Delete account and data",
+    "deleteTitle": "Delete everything?",
+    "deleteBody": "Sessions, mistakes, mock exams and progress are deleted from this phone. This can't be undone.",
+    "deleteConfirm": "Delete",
+    "version": "Version {{version}}",
+    "editName": "Your name",
+    "editTutor": "Tutor's name",
+    "editSchool": "Driving school",
+    "language": "Language",
+    "languages": {
+      "system": "Automatic",
+      "pt-PT": "Português",
+      "en": "English"
+    },
+    "account": "Account",
+    "syncOn": "Synced",
+    "signOut": "Sign out",
+    "signIn": "Sign in",
+    "signInHint": "Back up your progress"
+  },
+  "tutor": {
+    "modeTitle": "Tutor mode",
+    "modeBody": "Large text, few buttons. For use with the car stopped.",
+    "open": "Open tutor mode",
+    "exit": "Leave tutor mode",
+    "todayFor": "Today with {{name}}",
+    "watch": "Watch for this",
+    "startSession": "Start session",
+    "startMock": "Start mock exam"
+  },
+  "catalogue": {
+    "title": "Catalogue",
+    "subtitle": "Pendura's components, in the current theme.",
+    "typography": "Typography",
+    "colors": "Colours",
+    "buttons": "Buttons",
+    "chips": "Chips",
+    "cards": "Cards",
+    "progress": "Progress",
+    "states": "States",
+    "rows": "Rows",
+    "options": "Options"
+  },
+  "errors": {
+    "backendDisabled": "Accounts aren't available yet. Your data is saved on this phone.",
+    "invalidEmail": "That email doesn't look right.",
+    "emailRateLimit": "You asked for several links in a row. Wait a minute and try again.",
+    "locationDenied": "No access to location. Turn it on in Settings to record the route.",
+    "backgroundLocationDenied": "Without background location, recording stops when you lock the screen.",
+    "timeout": "The connection is slow. Try again.",
+    "notFound": "We couldn't find that.",
+    "unknown": "Something went wrong. Try again."
+  },
+  "format": {
+    "today": "Today",
+    "yesterday": "Yesterday"
+  },
+  "location": {
+    "notificationTitle": "Practice session in progress",
+    "notificationBody": "Pendura is recording the route."
+  },
+  "theory": {
+    "title": "Theory",
+    "subtitle": "Prepare for the theory test with the official questions.",
+    "level": "Level {{level}}",
+    "tiers": {
+      "pedestrian": "Pedestrian",
+      "learner": "Learner",
+      "copilot": "Co-pilot",
+      "driver": "Driver",
+      "roadMaster": "Road master"
+    },
+    "xpToNext": "{{xp}} XP to level {{next}}",
+    "xp": "{{xp}} XP",
+    "streak_one": "{{count}}-day streak",
+    "streak_other": "{{count}}-day streak",
+    "streakZero": "Start your streak today",
+    "dailyGoal": "Daily goal",
+    "goalProgress": "{{xp}} / {{goal}} XP",
+    "goalDone": "Goal reached",
+    "start": "Start",
+    "due_one": "{{count}} to review",
+    "due_other": "{{count}} to review",
+    "modes": {
+      "daily": {
+        "title": "Today's lesson",
+        "body": "10 questions: reviews first, then new ones."
+      },
+      "exam": {
+        "title": "Mock exam",
+        "body": "30 questions, 30 minutes. Pass with at most 3 wrong."
+      },
+      "topic": {
+        "title": "By topic",
+        "body": "Practise one topic at a time."
+      },
+      "fixed": {
+        "title": "Fixed tests",
+        "body": "30-question tests you can retake."
+      },
+      "missed": {
+        "title": "Missed",
+        "body": "The questions you got wrong."
+      },
+      "unanswered": {
+        "title": "Not answered",
+        "body": "Questions you haven't seen yet."
+      },
+      "favorites": {
+        "title": "Favourites",
+        "body": "The ones you saved."
+      },
+      "blitz": {
+        "title": "Lightning",
+        "body": "60 seconds. How many can you get?"
+      }
+    },
+    "practice": "Practise",
+    "count_one": "{{count}} question",
+    "count_other": "{{count}} questions",
+    "readiness": "Theory readiness",
+    "readyYes": "Ready for the theory test",
+    "readyNo": "Pass 3 mock exams in a row to be ready.",
+    "answered": "{{answered}} of {{total}} seen",
+    "topicsTitle": "Topics",
+    "mastered": "{{mastered}} of {{total}} mastered",
+    "testsTitle": "Fixed tests",
+    "testN": "Test {{n}}",
+    "bestScore": "Best: {{best}}/{{total}}",
+    "notTaken": "Not taken",
+    "achievementsTitle": "Achievements",
+    "achievementsCount": "{{unlocked}} of {{total}}",
+    "locked": "Locked",
+    "achievements": {
+      "first_answer": {
+        "name": "First answer",
+        "body": "You answered your first question."
+      },
+      "correct_50": {
+        "name": "50 correct",
+        "body": "50 correct answers."
+      },
+      "correct_250": {
+        "name": "250 correct",
+        "body": "250 correct answers."
+      },
+      "correct_1000": {
+        "name": "A thousand correct",
+        "body": "1000 correct answers."
+      },
+      "streak_3": {
+        "name": "Three days in a row",
+        "body": "Daily goal met 3 days in a row."
+      },
+      "streak_7": {
+        "name": "A week in a row",
+        "body": "Daily goal met 7 days in a row."
+      },
+      "streak_30": {
+        "name": "A month in a row",
+        "body": "Daily goal met 30 days in a row."
+      },
+      "exam_first_pass": {
+        "name": "First pass",
+        "body": "You passed your first mock exam."
+      },
+      "exam_three_in_row": {
+        "name": "Ready for the theory test",
+        "body": "3 mock exams passed in a row."
+      },
+      "exam_perfect": {
+        "name": "Zero mistakes",
+        "body": "A mock exam with no mistakes."
+      },
+      "blitz_10": {
+        "name": "Lightning",
+        "body": "10 correct in a lightning round."
+      },
+      "mastered_100": {
+        "name": "A hundred mastered",
+        "body": "100 questions mastered."
+      },
+      "level_5": {
+        "name": "Co-pilot",
+        "body": "You reached level 5."
+      }
+    },
+    "league": {
+      "title": "Weekly league",
+      "body": "Compete with other learners once you have an account.",
+      "weekXp": "{{xp}} XP this week"
+    },
+    "emptyTitle": "No validated questions yet",
+    "emptyBody": "Answers are being reviewed by an instructor.",
+    "emptyMode": "No questions for this practice. Try another.",
+    "devBanner": "Test build: answers not yet validated",
+    "source": "Questions from the official IMT bank",
+    "officialNote": "The official questions are in Portuguese, as in the exam.",
+    "quiz": {
+      "questionOf": "{{current}}/{{total}}",
+      "next": "Next",
+      "finish": "See result",
+      "correct": "Correct",
+      "wrong": "Wrong",
+      "correctAnswer": "Correct answer: {{key}})",
+      "favorite": "Save to favourites",
+      "unfavorite": "Remove from favourites",
+      "quitTitle": "Leave the test?",
+      "quitBody": "Answers given so far are saved.",
+      "quit": "Leave",
+      "timeLeft": "Time left",
+      "explanation": "Explanation",
+      "noExplanation": "Explanation coming soon.",
+      "answeredLater": "Corrected at the end"
+    },
+    "feedback": {
+      "title": "Correction",
+      "instant": "After each answer",
+      "end": "At the end"
+    },
+    "result": {
+      "passed": "Passed",
+      "failed": "Failed",
+      "done": "Practice complete",
+      "score": "{{correct}} of {{total}} correct",
+      "wrong_one": "{{count}} wrong",
+      "wrong_other": "{{count}} wrong",
+      "xpEarned": "+{{xp}} XP",
+      "levelUp": "You reached level {{level}}",
+      "streakUp": "Goal reached · {{count}}-day streak",
+      "newAchievement": "New achievement",
+      "review": "Review answers",
+      "again": "Try again",
+      "close": "Done",
+      "blitzScore": "{{count}} correct in 60 seconds",
+      "yourAnswer": "Your answer: {{key}})",
+      "examNote": "An estimate: the real exam may differ."
+    },
+    "topics": {
+      "signs": "Road signs",
+      "priority": "Priority and giving way",
+      "roundabouts_junctions": "Roundabouts and junctions",
+      "speed": "Speed",
+      "overtaking": "Overtaking",
+      "parking_stopping": "Stopping and parking",
+      "lights": "Lights",
+      "vulnerable_users": "Pedestrians and vulnerable users",
+      "defensive_driving": "Defensive driving",
+      "motorway": "Motorways",
+      "alcohol_drugs": "Alcohol, drugs and fatigue",
+      "vision_perception": "Vision and perception",
+      "vehicle_mechanics": "The vehicle",
+      "safety_equipment": "Safety equipment",
+      "accidents_first_aid": "Accidents and first aid",
+      "law_fines": "Law, fines and documents",
+      "eco_driving": "Eco-driving",
+      "general": "General"
+    },
+    "goal": {
+      "title": "Daily goal",
+      "levels": {
+        "20": "Casual",
+        "50": "Regular",
+        "100": "Serious",
+        "150": "Intense"
+      },
+      "perDay": "{{xp}} XP a day"
+    },
+    "review": {
+      "title": "Tutor review",
+      "counter": "{{current}}/{{total}}",
+      "prev": "Previous",
+      "next": "Next",
+      "export": "Export reviews",
+      "confidence": "Confidence {{value}}%",
+      "aiAnswer": "Suggested answer: {{key}})",
+      "confirm": "Confirm answer",
+      "correct": "Correct to {{key}})",
+      "reject": "Broken question",
+      "verdict": {
+        "confirmed": "Confirmed",
+        "corrected": "Corrected",
+        "rejected": "Broken"
+      },
+      "emptyTitle": "Nothing to review",
+      "emptyBody": "Every answer is already verified."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+# A mock exam in Tutor Mode, ending on the result screen.
+appId: pt.pendura.app
+---
+- launchApp:
+    permissions:
+      location: always
+- extendedWaitUntil:
+    visible: { id: "tab-exam" }
+    timeout: 15000
+- tapOn: { id: "tab-exam" }
+- tapOn: { id: "exam-start" }
+- tapOn: { id: "check-phone" }
+- tapOn: { id: "check-mirrors" }
+- tapOn: { id: "check-seatbelt" }
+- tapOn: { id: "prepare-start" }
+- extendedWaitUntil:
+    visible: { id: "exam-run" }
+    timeout: 15000
+- tapOn: { id: "mock-mirrors-minor" }
+- tapOn: { id: "mock-signalling-minor" }
+- tapOn: { id: "mock-priority-serious" }
+- takeScreenshot: 40-mock-run
+- tapOn: { id: "exam-end" }
+- tapOn: "Sim, terminar"
+- extendedWaitUntil:
+    visible: { id: "exam-result" }
+    timeout: 15000
+- assertVisible: "Provável reprovação"
+- waitForAnimationToEnd
+- takeScreenshot: 41-mock-result
+- scrollUntilVisible:
+    element: "Para treinar a seguir"
+    direction: DOWN
+- takeScreenshot: 42-mock-recommendations

@@ -1,0 +1,602 @@
+{
+  "d0e0666edac5": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "Nos locais assinalados com sinais de perigo o condutor deve moderar especialmente a velocidade.",
+    "legal_reference": "CE art. 25.º"
+  },
+  "b851de190eb6": {
+    "answer": "b",
+    "confidence": 0.6,
+    "explanation": "O sinal indica curva à esquerda e contracurva, ou seja, uma sucessão de curvas perigosas sendo a primeira à esquerda (a estrada curva para a esquerda).",
+    "legal_reference": "RST art. 19.º, sinal A1d"
+  },
+  "79bf5cbb967e": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O sinal mostra duas setas para baixo e uma para cima: há duas vias no sentido oposto e uma no sentido em que se circula.",
+    "legal_reference": "RST art. 19.º"
+  },
+  "3da80b19a1d9": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "A via do meu sentido tem apenas uma via e a linha contínua (dupla) à esquerda não pode ser transposta, pelo que não se pode ultrapassar usando a via de sentido contrário.",
+    "legal_reference": "RST art. 60.º, marca M1"
+  },
+  "fdc199d326f6": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O sinal A21 avisa que a via pode ser sobrevoada a baixa altitude por aviões que descolam ou aterram numa pista próxima.",
+    "legal_reference": "RST art. 19.º, sinal A21"
+  },
+  "b956a595aa01": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "Perante um sinal de perigo deve moderar-se especialmente a velocidade.",
+    "legal_reference": "CE art. 25.º"
+  },
+  "cc63c2ca4394": {
+    "answer": "a",
+    "confidence": 0.75,
+    "explanation": "O sinal azul D10 obriga a transitar com as luzes de cruzamento (médios) acesas a partir do sinal.",
+    "legal_reference": "RST art. 27.º, sinal D10"
+  },
+  "091a083e66c5": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O nome da localidade riscado a vermelho indica o fim da localidade identificada.",
+    "legal_reference": null
+  },
+  "882f8f942452": {
+    "answer": "d",
+    "confidence": 0.9,
+    "explanation": "O sinal A3a indica descida de inclinação acentuada, com a inclinação em percentagem (10%).",
+    "legal_reference": "RST art. 19.º, sinal A3a"
+  },
+  "26c1bc174dc7": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "Dentro das localidades os sinais sonoros só podem ser usados em caso de perigo iminente.",
+    "legal_reference": "CE art. 22.º"
+  },
+  "ba86cd99ed01": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "Os sinais sonoros devem ser breves e, dentro das localidades, só são permitidos em caso de perigo iminente.",
+    "legal_reference": "CE art. 22.º"
+  },
+  "fad3e5dbcfd3": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal C14a proíbe a ultrapassagem de veículos que não sejam de duas rodas, como o automóvel da frente.",
+    "legal_reference": "RST art. 24.º, sinal C14a"
+  },
+  "88adc7c4e90f": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "Mesmo em auto-estrada pode haver sinais que imponham limites de velocidade inferiores ao limite geral.",
+    "legal_reference": "RST art. 24.º, sinal C13"
+  },
+  "6a4861467fb2": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "Podem ser removidos os veículos estacionados ou imobilizados na berma de auto-estrada.",
+    "legal_reference": "CE art. 164.º"
+  },
+  "4fc47242179a": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "Deve moderar-se especialmente a velocidade nas curvas e outros locais de visibilidade reduzida.",
+    "legal_reference": "CE art. 25.º"
+  },
+  "e85029fc7fba": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal de lomba é um sinal de perigo, pelo que não se deve aumentar a velocidade, mas moderá-la.",
+    "legal_reference": "CE art. 25.º"
+  },
+  "ca7a6181b107": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "Perante um sinal de perigo (lomba) deve circular-se a velocidade especialmente moderada.",
+    "legal_reference": "CE art. 25.º"
+  },
+  "74de8fc04a4a": {
+    "answer": "d",
+    "confidence": 0.95,
+    "explanation": "O sinal A2a indica um troço de via com deformação convexa no pavimento (lomba).",
+    "legal_reference": "RST art. 19.º, sinal A2a"
+  },
+  "aa31a4e50a9d": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "O sinal azul circular com seta para cima é de sentido obrigatório: obriga a seguir em frente.",
+    "legal_reference": "RST art. 27.º, sinal D1"
+  },
+  "4ad8555a2ebd": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal de sentido obrigatório com seta para cima obriga a seguir em frente.",
+    "legal_reference": "RST art. 27.º, sinal D1"
+  },
+  "854ee9d2d932": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "É um sinal de obrigação (circular, azul) de sentido obrigatório, não um sinal de sentido único (quadrado).",
+    "legal_reference": "RST art. 27.º, sinal D1"
+  },
+  "0edc188b2bc3": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O sinal obriga a seguir em frente, pelo que não se pode mudar de direção.",
+    "legal_reference": "RST art. 27.º, sinal D1"
+  },
+  "af75461fd4ae": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O sinal C16 proíbe parar e estacionar.",
+    "legal_reference": "RST art. 24.º, sinal C16"
+  },
+  "6f52b1ef2161": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O sinal triangular de fundo amarelo com um trabalhador indica trabalhos na via.",
+    "legal_reference": "RST art. 19.º, sinal A23"
+  },
+  "33f5df84c03e": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal A15 indica um local frequentado por idosos; deve circular-se a velocidade especialmente moderada.",
+    "legal_reference": "CE art. 25.º; RST art. 19.º, sinal A15"
+  },
+  "b79465c594e1": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "Perante o sinal de idosos deve circular-se com especial cuidado e prudência, moderando a velocidade.",
+    "legal_reference": "CE art. 25.º; RST art. 19.º, sinal A15"
+  },
+  "ada3d30160b4": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "O sinal C13 com o painel 'velocidade controlada' limita a velocidade a 60 km/h; o semáforo controla o cumprimento desse limite.",
+    "legal_reference": "RST art. 24.º, sinal C13"
+  },
+  "3b55e59e27ed": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "Condução defensiva é prever e antecipar o comportamento dos outros utentes, neste caso os peões junto à via.",
+    "legal_reference": null
+  },
+  "3c366536ace1": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "Com peões junto à faixa de rodagem deve reduzir-se a velocidade e prestar atenção ao seu comportamento.",
+    "legal_reference": "CE art. 25.º"
+  },
+  "f5b91f000b3b": {
+    "answer": "c",
+    "confidence": 0.8,
+    "explanation": "O sinal proíbe o trânsito a veículos de duas rodas (velocípedes, ciclomotores e motociclos).",
+    "legal_reference": "RST art. 24.º, sinal C4f"
+  },
+  "ea6c9a94e7af": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "Os sinais luminosos são repetidos à esquerda ou por cima da faixa quando, colocados à direita, não possam ser vistos à distância conveniente.",
+    "legal_reference": "RST art. 75.º"
+  },
+  "3a4f5d3f7d6c": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "A linha de paragem indica o local onde se deve parar quando imposto pela sinalização luminosa.",
+    "legal_reference": "RST art. 61.º, marca M8"
+  },
+  "93acc2c084ba": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "A recolha de informação depende sobretudo da experiência, conhecimentos e atitude do condutor.",
+    "legal_reference": null
+  },
+  "1aaa1be27ffd": {
+    "answer": "a",
+    "confidence": 0.85,
+    "explanation": "Fora das localidades é proibido parar ou estacionar a menos de 50 m dos cruzamentos e entroncamentos.",
+    "legal_reference": "CE art. 49.º"
+  },
+  "bd8f655ceffa": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "A velocidade controlada é a máxima permitida; o semáforo muda para vermelho se for excedida.",
+    "legal_reference": "RST art. 24.º, sinal C13"
+  },
+  "575728f9dd77": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "O sinal de mudança de direção deve manter-se durante a manobra e cessar logo que ela esteja concluída.",
+    "legal_reference": "CE art. 21.º"
+  },
+  "2564a86326c2": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "As marcas oblíquas paralelas à esquerda são raias oblíquas (zebras), que proíbem a entrada na área abrangida.",
+    "legal_reference": "RST art. 64.º, marca M17"
+  },
+  "7310e35db751": {
+    "answer": "a",
+    "confidence": 0.85,
+    "explanation": "Deve transitar-se com precaução e permitir que o outro condutor termine a manobra, evitando situações de perigo.",
+    "legal_reference": null
+  },
+  "01f1ab3b2f65": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "Deve estar-se atento ao comportamento do outro condutor que está a efetuar a manobra.",
+    "legal_reference": null
+  },
+  "82d07616f9ce": {
+    "answer": "a",
+    "confidence": 0.8,
+    "explanation": "O sinal B9 indica entroncamento com via sem prioridade: os condutores que se apresentem pela esquerda devem ceder-me a passagem.",
+    "legal_reference": "RST art. 21.º, sinal B9"
+  },
+  "832b63750d0d": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "A sinalização temporária ocupa o topo da hierarquia dos sinais, que por sua vez prevalecem sobre as regras de trânsito; só as ordens dos agentes estão acima.",
+    "legal_reference": "CE art. 7.º"
+  },
+  "90d70699bef8": {
+    "answer": "b",
+    "confidence": 0.7,
+    "explanation": "O painel amarelo temporário mostra uma via de trânsito que termina e se junta à outra, indicando supressão de via de trânsito.",
+    "legal_reference": "RST art. 90.º, sinal ST2"
+  },
+  "91945309fa6a": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O cumprimento das regras e sinais de trânsito destina-se a garantir a segurança e evitar acidentes.",
+    "legal_reference": null
+  },
+  "e8158f2a3cee": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "Existe liberdade de trânsito, mas condicionada ao cumprimento das regras e sinais de trânsito.",
+    "legal_reference": "CE art. 3.º"
+  },
+  "41c859e9ae7f": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal D2 de sentidos obrigatórios possíveis obriga a seguir num dos sentidos indicados: em frente ou à direita.",
+    "legal_reference": "RST art. 27.º, sinal D2"
+  },
+  "094a3e0385c3": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O sinal de sentidos obrigatórios possíveis obriga a circular num dos sentidos indicados pelas setas.",
+    "legal_reference": "RST art. 27.º, sinal D2"
+  },
+  "aca20e9ca387": {
+    "answer": "a",
+    "confidence": 0.6,
+    "explanation": "Nas auto-estradas os outros condutores devem deixar livre a berma, que pode assim ser usada pelos veículos prioritários quando o trânsito está congestionado.",
+    "legal_reference": "CE art. 65.º"
+  },
+  "60dea263d5e5": {
+    "answer": "c",
+    "confidence": 0.65,
+    "explanation": "Ainda não se passou o sinal de fim de localidade, pelo que se circula dentro da localidade, onde o limite geral para ligeiros é 50 km/h.",
+    "legal_reference": "CE art. 27.º"
+  },
+  "b0923ba2ff0a": {
+    "answer": "a",
+    "confidence": 0.85,
+    "explanation": "O sinal de aproximação de saída de fundo verde (itinerário principal) com uma barra indica uma saída a 150 m.",
+    "legal_reference": "RST art. 44.º, sinal O4"
+  },
+  "7ea59a0345a6": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "Fora das auto-estradas cada barra corresponde a 150 m; o fundo verde indica itinerário principal.",
+    "legal_reference": "RST art. 44.º, sinal O4"
+  },
+  "861b9bab4d1b": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O sinal de pré-sinalização indica que, a 1500 m, existe a saída para as localidades indicadas.",
+    "legal_reference": "RST art. 36.º"
+  },
+  "4e243dc2a7c6": {
+    "answer": "a",
+    "confidence": 0.7,
+    "explanation": "Sem sinalização que dê prioridade, deve ceder-se a passagem ao veículo que se apresenta pela direita.",
+    "legal_reference": "CE art. 30.º"
+  },
+  "8fbd624b7606": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O sinal de demarcação com fundo azul e a indicação A1 identifica uma auto-estrada, não um IC.",
+    "legal_reference": "RST art. 44.º"
+  },
+  "fa307e0db898": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "O sinal de demarcação de fundo azul com A1 indica que se circula em auto-estrada.",
+    "legal_reference": "RST art. 44.º"
+  },
+  "964cc4dad40f": {
+    "answer": "a",
+    "confidence": 0.6,
+    "explanation": "As marcas rodoviárias têm menor aderência que o pavimento, sobretudo com piso molhado, sendo sempre um risco para veículos de duas rodas.",
+    "legal_reference": null
+  },
+  "adb7ce84d599": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "Perante um sinal de perigo (passagem estreita) deve circular-se a velocidade especialmente moderada.",
+    "legal_reference": "CE art. 25.º"
+  },
+  "e09d31fd1afc": {
+    "answer": "d",
+    "confidence": 0.95,
+    "explanation": "O sinal A4 indica passagem estreita, com a configuração representada.",
+    "legal_reference": "RST art. 19.º, sinal A4"
+  },
+  "d64d06a85613": {
+    "answer": "a",
+    "confidence": 0.8,
+    "explanation": "O semáforo da esquerda, que regula a via de viragem à esquerda, está vermelho, pelo que não permite avançar.",
+    "legal_reference": "RST art. 69.º"
+  },
+  "0629af4a1a1d": {
+    "answer": "c",
+    "confidence": 0.75,
+    "explanation": "A via onde circulo tem seta para seguir em frente e o seu semáforo está verde; a viragem à esquerda faz-se pela via da esquerda.",
+    "legal_reference": "RST art. 69.º"
+  },
+  "93baa894002f": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "O sinal A11 indica neve ou gelo; deve circular-se a velocidade especialmente moderada.",
+    "legal_reference": "CE art. 25.º; RST art. 19.º, sinal A11"
+  },
+  "c0ab04f1e356": {
+    "answer": "c",
+    "confidence": 0.55,
+    "explanation": "[verificar] As marcas no pavimento da via onde circulo não indicam a viragem à esquerda na próxima intersecção, pelo que a manobra não é permitida.",
+    "legal_reference": "RST art. 63.º, marca M15"
+  },
+  "f628f20be1bb": {
+    "answer": "c",
+    "confidence": 0.5,
+    "explanation": "[verificar] A sinalização da via (seta de seleção no pavimento) não permite virar à esquerda no próximo cruzamento.",
+    "legal_reference": "RST art. 63.º, marca M15"
+  },
+  "9ebc9ae5b2d8": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "O sinal A1c indica curva à direita e contracurva: sucessão de curvas perigosas sendo a primeira à direita.",
+    "legal_reference": "RST art. 19.º, sinal A1c"
+  },
+  "80f3af135177": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "O sinal anuncia curva à direita e contracurva, pelo que se deve moderar a velocidade; o 50 azul é apenas velocidade recomendada.",
+    "legal_reference": "CE art. 25.º; RST art. 19.º, sinal A1c"
+  },
+  "4006ff865978": {
+    "answer": "a",
+    "confidence": 0.5,
+    "explanation": "[verificar] Na Ponte 25 de Abril não há berma nem local seguro fora do veículo, pelo que os ocupantes devem aguardar o socorro dentro do veículo.",
+    "legal_reference": null
+  },
+  "54999673fba7": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "Há proibição de ultrapassar e um veículo em sentido contrário, por isso deve manter-se o veículo na mesma via.",
+    "legal_reference": "RST art. 24.º, sinal C14a"
+  },
+  "dda36d39eeb3": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "A ultrapassagem está proibida pelo sinal C14a e há um veículo a circular em sentido contrário.",
+    "legal_reference": "RST art. 24.º, sinal C14a"
+  },
+  "284d953f03dc": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "O sinal H4 indica via pública sem saída para veículos.",
+    "legal_reference": "RST art. 34.º, sinal H4"
+  },
+  "b5526adbd06f": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal H4 indica que a via pública em frente não tem saída.",
+    "legal_reference": "RST art. 34.º, sinal H4"
+  },
+  "b864797ecd92": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "O agente, de frente para mim, tem o braço levantado verticalmente, o que obriga a parar o trânsito que vem de frente; as ordens do agente prevalecem sobre o semáforo.",
+    "legal_reference": "CE art. 7.º; RST art. 103.º"
+  },
+  "8966f0cc8eec": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "As ordens dos agentes reguladores do trânsito prevalecem sobre a sinalização luminosa.",
+    "legal_reference": "CE art. 7.º"
+  },
+  "add5568ff6db": {
+    "answer": "a",
+    "confidence": 0.85,
+    "explanation": "Apesar da luz verde, o agente está a mandar parar o trânsito e as suas ordens prevalecem.",
+    "legal_reference": "CE art. 7.º; RST art. 103.º"
+  },
+  "434f3b451a67": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "Com a luz vermelha deve parar-se e só avançar quando passar a verde.",
+    "legal_reference": "RST art. 69.º"
+  },
+  "ca96b287c72a": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "O sinal C11a proíbe virar à direita, pelo que com luz verde só se pode seguir em frente ou para a esquerda.",
+    "legal_reference": "RST art. 24.º, sinal C11a"
+  },
+  "0693ba0f0fed": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "É proibido inverter o sentido de marcha em curvas de visibilidade reduzida, e a linha contínua não pode ser transposta.",
+    "legal_reference": "CE art. 45.º"
+  },
+  "ab956698f7bd": {
+    "answer": "a",
+    "confidence": 0.85,
+    "explanation": "O sinal STOP e a linha de paragem obrigam a parar antes de entrar no cruzamento; o outro sinal só proíbe virar à direita.",
+    "legal_reference": "RST art. 21.º, sinal B2"
+  },
+  "1aba4e2c8a50": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "Com chuva intensa e fraca visibilidade é importante estar atento e adaptar a velocidade às condições.",
+    "legal_reference": "CE art. 24.º"
+  },
+  "6f872fd5d248": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal A22 avisa da proximidade de um local regulado por sinalização luminosa.",
+    "legal_reference": "RST art. 19.º, sinal A22"
+  },
+  "f8001999a335": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal A22 é de perigo: deve moderar-se a velocidade pela aproximação da sinalização luminosa.",
+    "legal_reference": "CE art. 25.º; RST art. 19.º, sinal A22"
+  },
+  "145b996c1317": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O sinal A22 indica aproximação de sinalização luminosa.",
+    "legal_reference": "RST art. 19.º, sinal A22"
+  },
+  "723e19e21f90": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "O sinal mostra o símbolo de cedência de passagem na via da direita, cujos condutores devem ceder a passagem ao entrar na outra via.",
+    "legal_reference": "RST art. 90.º"
+  },
+  "f77f1afcecb4": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "Em caso de acidente, se possível, o veículo deve ser retirado da faixa de rodagem para não perturbar o trânsito.",
+    "legal_reference": "CE art. 87.º"
+  },
+  "755f1cacbeb4": {
+    "answer": "d",
+    "confidence": 0.85,
+    "explanation": "Nas localidades há mais peões, cruzamentos, publicidade e trânsito, logo mais fatores de distração.",
+    "legal_reference": null
+  },
+  "ad711116dd91": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O sinal A29 (outros perigos) obriga a moderar especialmente a velocidade.",
+    "legal_reference": "CE art. 25.º; RST art. 19.º, sinal A29"
+  },
+  "a6a525eb65df": {
+    "answer": "b",
+    "confidence": 0.95,
+    "explanation": "O sinal com ponto de exclamação é o A29, outros perigos.",
+    "legal_reference": "RST art. 19.º, sinal A29"
+  },
+  "373ce84d7d71": {
+    "answer": "c",
+    "confidence": 0.9,
+    "explanation": "O sinal de neve ou gelo exige adaptar a condução às condições adversas que possam surgir, nomeadamente piso escorregadio.",
+    "legal_reference": "CE art. 25.º; RST art. 19.º, sinal A11"
+  },
+  "8c7328069ac1": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "O sinal A11 indica neve ou gelo.",
+    "legal_reference": "RST art. 19.º, sinal A11"
+  },
+  "0c4cc06d530c": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "O sinal B5 obriga a ceder a passagem aos veículos que transitem em sentido contrário no estreitamento.",
+    "legal_reference": "RST art. 21.º, sinal B5"
+  },
+  "0bf13fa29410": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "A luz vermelha obriga a parar antes de atingir a zona regulada pelo sinal.",
+    "legal_reference": "RST art. 69.º"
+  },
+  "b20d0c1d9884": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "Mesmo em marcha de urgência, os condutores são obrigados a suspender a marcha perante o sinal de paragem obrigatória.",
+    "legal_reference": "CE art. 64.º"
+  },
+  "043803581c80": {
+    "answer": "c",
+    "confidence": 0.75,
+    "explanation": "O sinal A12 (manga de vento) avisa de vento lateral forte, pelo que se deve conduzir com especial precaução.",
+    "legal_reference": "RST art. 19.º, sinal A12"
+  },
+  "f56ba9f8472a": {
+    "answer": "a",
+    "confidence": 0.95,
+    "explanation": "Os sinais triangulares com orla vermelha são sinais de perigo.",
+    "legal_reference": "RST art. 19.º"
+  },
+  "0b0d1925516f": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "O sinal quadrado azul com 50 riscado indica o fim da velocidade recomendada de 50 km/h.",
+    "legal_reference": "RST art. 34.º, sinal H6"
+  },
+  "72befabea33f": {
+    "answer": "c",
+    "confidence": 0.85,
+    "explanation": "O sinal azul quadrado riscado indica o fim da velocidade recomendada.",
+    "legal_reference": "RST art. 34.º, sinal H6"
+  },
+  "c4419277bfbf": {
+    "answer": "a",
+    "confidence": 0.9,
+    "explanation": "Quem coloca o sinal de pré-sinalização de perigo (ou repara ou remove o veículo) deve usar o colete retrorrefletor.",
+    "legal_reference": "CE art. 88.º"
+  },
+  "97e7f81647c0": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "A luz verde significa passagem autorizada.",
+    "legal_reference": "RST art. 69.º"
+  },
+  "c6db59ab7122": {
+    "answer": "b",
+    "confidence": 0.85,
+    "explanation": "A luz verde do semáforo indica passagem autorizada.",
+    "legal_reference": "RST art. 69.º"
+  },
+  "6c20a8710f93": {
+    "answer": "b",
+    "confidence": 0.9,
+    "explanation": "É proibido parar ou estacionar nos cruzamentos e a menos de 5 m deles, mesmo sem sinalização.",
+    "legal_reference": "CE art. 49.º"
+  },
+  "c8f8a19a05bf": {
+    "answer": "c",
+    "confidence": 0.75,
+    "explanation": "O sinal H4 indica via sem saída, não sentido único; os veículos circulam nos dois sentidos.",
+    "legal_reference": "RST art. 34.º, sinal H4"
+  },
+  "cf4e5d382727": {
+    "answer": "c",
+    "confidence": 0.95,
+    "explanation": "O sinal C5 proíbe o acesso a veículos com peso por eixo superior ao indicado (2,4 t).",
+    "legal_reference": "RST art. 24.º, sinal C5"
+  }
+}

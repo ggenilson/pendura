@@ -1,0 +1,26 @@
+# Tutor review mode: least certain first; confirm one answer, correct the next, export is present.
+appId: pt.pendura.app
+---
+- launchApp
+- extendedWaitUntil:
+    visible: { id: "tab-index" }
+    timeout: 15000
+- tapOn: { id: "tab-index" }
+- tapOn: { id: "tab-index" }
+- waitForAnimationToEnd
+- tapOn: { id: "open-profile" }
+- scrollUntilVisible:
+    element: { id: "profile-review" }
+    direction: DOWN
+- tapOn: { id: "profile-review" }
+- extendedWaitUntil:
+    visible: { id: "review-question" }
+    timeout: 10000
+- assertVisible: { id: "review-export" }
+- takeScreenshot: 70-review
+- tapOn: { id: "review-confirm" }
+- waitForAnimationToEnd
+- tapOn: { id: "quiz-option-a" }
+- tapOn: { id: "review-confirm" }
+- waitForAnimationToEnd
+- takeScreenshot: 71-review-next

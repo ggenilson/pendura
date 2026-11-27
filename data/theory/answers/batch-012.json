@@ -1,0 +1,602 @@
+{
+ "5ee721e2829b": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Nem todas são muito graves: parar ou estacionar na faixa de rodagem da autoestrada é muito grave, mas na berma é apenas grave.",
+  "legal_reference": "CE art. 145.º e 146.º"
+ },
+ "ebe8bda35689": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "A distância de segurança deve permitir parar sem colidir; a regra prática dos 2 segundos ajuda a garantir esse espaço.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "384df1f18946": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A linha transversal de paragem indica o local onde se deve parar, sem a ultrapassar, portanto antes dela.",
+  "legal_reference": null
+ },
+ "a701b5d62d38": {
+  "answer": "d",
+  "confidence": 0.9,
+  "explanation": "Fora das localidades é proibido parar ou estacionar a menos de 50 m de cruzamentos e entroncamentos.",
+  "legal_reference": "CE art. 49.º n.º 2 a)"
+ },
+ "b71b60e25a84": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "As raias oblíquas delimitadas por linha contínua significam proibição de entrar na área por elas abrangida.",
+  "legal_reference": "RST art. 64.º, marca M17"
+ },
+ "b8e395dd10d9": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Conduzir defensivamente é antecipar e evitar conflitos: abrandar e deixar o outro condutor terminar a manobra.",
+  "legal_reference": null
+ },
+ "b3eaebb7e9f4": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "A carga e descarga deve fazer-se pela retaguarda ou pelo lado em que é permitida a paragem, sem perigo para os outros utentes.",
+  "legal_reference": "CE art. 53.º"
+ },
+ "8c2b9de2fd18": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Quem sai de um parque de estacionamento deve ceder a passagem aos veículos que circulam na via.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "4a361c87efcc": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "O veículo que sai do parque de estacionamento tem de ceder a passagem, pelo que posso avançar com atenção.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "91d842c60544": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Numa curva de visibilidade reduzida e com linha contínua não é permitido inverter o sentido de marcha; fora das localidades também não se pode estacionar na faixa de rodagem.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "687ea4b01fd7": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "Sem sinais de marcha de urgência ligados, a ambulância não goza de prioridade e deve parar e ceder a passagem.",
+  "legal_reference": null
+ },
+ "4fc0694639f8": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Os passeios destinam-se aos peões; os veículos de duas rodas não podem circular nem estacionar sobre eles.",
+  "legal_reference": "CE art. 49.º n.º 1 f)"
+ },
+ "5f98ea6856d8": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Ocupar o passeio com um veículo é infração, quer esteja a circular, quer esteja parado.",
+  "legal_reference": "CE art. 49.º n.º 1 f)"
+ },
+ "00ada4052e9b": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Um braço levantado e o outro estendido horizontalmente mandam parar o trânsito que vem de frente e da retaguarda.",
+  "legal_reference": "RST art. 103.º c)"
+ },
+ "e47fc01bb49a": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O agente está a mandar parar o trânsito que vem de frente e da retaguarda, por isso devo parar.",
+  "legal_reference": "RST art. 103.º c)"
+ },
+ "3a8561bf3769": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Com avaria nas luzes, só com as luzes avisadoras de perigo pode circular-se pelo tempo estritamente necessário até um local de paragem ou estacionamento.",
+  "legal_reference": "CE art. 62.º n.º 2 b)"
+ },
+ "74bcce2991aa": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O agente tem o braço levantado verticalmente, o que significa paragem para o trânsito que vem de frente.",
+  "legal_reference": "RST art. 103.º a)"
+ },
+ "43f01d3dd815": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A chuva reduz a visibilidade e a aderência, aumentando a distância de paragem.",
+  "legal_reference": null
+ },
+ "9647876179cd": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Quem sai de um caminho particular deve ceder a passagem, mas é prudente estar atento ao comportamento desse condutor.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "489966916e32": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Amortecedores em mau estado reduzem o contacto dos pneus com o piso e aumentam a distância de travagem e de paragem.",
+  "legal_reference": null
+ },
+ "6cc67b31bd47": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A linha contínua amarela junto ao limite da faixa de rodagem proíbe parar e estacionar desse lado.",
+  "legal_reference": "RST art. 62.º, marca M12"
+ },
+ "b63e294226d8": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A linha contínua amarela junto ao limite da faixa de rodagem proíbe parar e estacionar em toda a sua extensão.",
+  "legal_reference": "RST art. 62.º, marca M12"
+ },
+ "ff5803c95a17": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Numa viagem longa deve descansar-se regularmente, cerca de 2 em 2 horas, para evitar a fadiga.",
+  "legal_reference": null
+ },
+ "07a56c4ec3b1": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "O estacionamento em cima do passeio permite a remoção do veículo, mas não é causa de apreensão.",
+  "legal_reference": "CE art. 164.º"
+ },
+ "5ea8d0eea7e2": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O estacionamento em cima dos passeios é considerado grave perturbação para o trânsito de peões.",
+  "legal_reference": "CE art. 164.º n.º 2 d)"
+ },
+ "219cdcdaa4c4": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O estacionamento em cima dos passeios é considerado grave perturbação para o trânsito, pelo que o veículo pode ser removido.",
+  "legal_reference": "CE art. 164.º n.º 2 al. d)"
+ },
+ "fa8e97705887": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "É proibido estacionar quando isso obrigue os outros veículos a utilizar a parte da faixa de rodagem destinada ao sentido contrário.",
+  "legal_reference": "CE art. 50.º n.º 1 al. a)"
+ },
+ "c38a31b47bd0": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O braço estendido horizontalmente impõe a paragem ao trânsito que se aproxima pela frente e pela retaguarda do agente; quem está atrás dele deve parar.",
+  "legal_reference": "RST art. 103.º al. b)"
+ },
+ "be1d6d7ce48e": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Estou à retaguarda do agente, que tem o braço estendido horizontalmente: esse gesto obriga-me a parar.",
+  "legal_reference": "RST art. 103.º al. b)"
+ },
+ "f45b86c4e962": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Com a via congestionada, os condutores devem encostar-se o mais possível à direita, ocupando a berma se necessário, para dar passagem ao veículo em missão urgente.",
+  "legal_reference": "CE art. 65.º n.º 2"
+ },
+ "8e22eb03766b": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "O sinal indica que uma via se vai juntar à minha pela direita, com cedência de passagem para quem nela circula; devo prosseguir com precaução.",
+  "legal_reference": null
+ },
+ "74e9aca4c991": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Considera-se abusivo o estacionamento em parque quando as taxas correspondentes a cinco dias de utilização não foram pagas (na via pública isenta de taxa, só após 30 dias).",
+  "legal_reference": "CE art. 163.º n.º 1 al. b)"
+ },
+ "125124388133": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Com nevoeiro a visibilidade é insuficiente, e é proibido parar ou estacionar em todos os lugares de visibilidade insuficiente.",
+  "legal_reference": "CE art. 49.º n.º 1 al. a)"
+ },
+ "2934b3a09c45": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "O sinal de parque com o símbolo de deficiente reserva o lugar a veículos de pessoas com deficiência: é um estacionamento condicionado.",
+  "legal_reference": null
+ },
+ "855815ba1df0": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O símbolo da cadeira de rodas indica lugar reservado a veículos que transportem pessoas com deficiência condicionadas na mobilidade.",
+  "legal_reference": "CE art. 145.º n.º 1 al. q)"
+ },
+ "61662c90df58": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Para mudar de direção em segurança, o condutor deve sinalizar a manobra com antecedência e posicionar-se corretamente na via, com prudência.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "51d36fc11d4f": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Há uma peã junto à faixa de rodagem e semáforo de peões; devo estar especialmente atento ao seu comportamento, pois pode atravessar.",
+  "legal_reference": null
+ },
+ "301d5a89a191": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A raia oblíqua (zebrado) delimita uma zona onde é proibido entrar, logo não se pode parar sobre ela.",
+  "legal_reference": null
+ },
+ "ed3671991d32": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O estacionamento em segunda fila é considerado grave perturbação para o trânsito e pode levar à remoção do veículo.",
+  "legal_reference": "CE art. 164.º n.º 2 al. j)"
+ },
+ "ba641e2e3f23": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "É proibido estacionar em segunda fila; as luzes de perigo ligadas não tornam o estacionamento legal.",
+  "legal_reference": "CE art. 50.º n.º 1 al. b)"
+ },
+ "49e49d0e9867": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Estacionar em segunda fila é proibido e não consta das contraordenações graves ou muito graves, sendo portanto leve (coima de 30 a 150 euros).",
+  "legal_reference": "CE art. 50.º n.º 1 al. b) e n.º 2"
+ },
+ "901e4841b637": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Num piso escorregadio a aderência dos pneus diminui, pelo que a distância de travagem e, por consequência, a de paragem aumentam.",
+  "legal_reference": null
+ },
+ "1b495f45d824": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Nas localidades deve-se abrandar e, se necessário, parar para deixar os transportes coletivos retomar a marcha à saída dos locais de paragem.",
+  "legal_reference": "CE art. 20.º n.º 1"
+ },
+ "2fe6b8d661af": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "É proibido parar a menos de 5 m dos entroncamentos; devo seguir até um local onde a paragem seja permitida.",
+  "legal_reference": "CE art. 49.º n.º 1 al. b)"
+ },
+ "445bf4a5fdde": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É proibido parar ou estacionar nas pontes.",
+  "legal_reference": "CE art. 49.º n.º 1 al. a)"
+ },
+ "189b98718205": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Nas pontes é proibido parar ou estacionar.",
+  "legal_reference": "CE art. 49.º n.º 1 al. a)"
+ },
+ "f1ef440e898f": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A ambulância em missão de socorro, assinalando a sua marcha, tem prioridade; devo parar e ceder-lhe a passagem.",
+  "legal_reference": "CE art. 65.º n.º 1"
+ },
+ "864d1b3dade0": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Numa curva sem visibilidade é proibido parar ou estacionar.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "1d5cdbea51c9": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "O painel adicional do sinal de estacionamento indica que este se faz sobre o passeio, paralelamente à via.",
+  "legal_reference": null
+ },
+ "97bafd024eef": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Fora das localidades a paragem e o estacionamento fazem-se fora da faixa de rodagem ou junto ao limite direito; não é correto dirigir-se ao lado esquerdo para estacionar.",
+  "legal_reference": "CE art. 48.º n.º 3"
+ },
+ "ab3f7fd70343": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "O veículo cinzento aproxima-se pela retaguarda do agente, que tem o braço estendido horizontalmente; esse gesto obriga-o, e a quem o segue, a parar.",
+  "legal_reference": "RST art. 103.º al. b)"
+ },
+ "8e606b070259": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A linha amarela contínua junto ao limite da faixa proíbe parar e estacionar; além disso, é uma curva de visibilidade reduzida.",
+  "legal_reference": "CE art. 49.º"
+ },
+ "6d2636604286": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Se os travões atuarem de modo desigual nas rodas do mesmo eixo, o veículo tende a desviar-se para o lado que trava mais.",
+  "legal_reference": null
+ },
+ "670a851a4666": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A travagem desigual nas rodas do mesmo eixo desequilibra o veículo e afeta a sua estabilidade.",
+  "legal_reference": null
+ },
+ "82063db723a2": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Onde há parquímetros o estacionamento está condicionado ao pagamento da taxa.",
+  "legal_reference": "CE art. 163.º n.º 1 al. c)"
+ },
+ "2aa2c60f091b": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O tempo autorizado depende da taxa paga no parquímetro.",
+  "legal_reference": "CE art. 163.º n.º 1 al. c)"
+ },
+ "53082d19287f": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Em parque, o não pagamento das taxas correspondentes a cinco dias torna o estacionamento indevido ou abusivo.",
+  "legal_reference": "CE art. 163.º n.º 1 al. b)"
+ },
+ "56f2a0bf94cf": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Nas pontes é proibido parar ou estacionar, seja qual for o motivo.",
+  "legal_reference": "CE art. 49.º n.º 1 al. a)"
+ },
+ "f955dedbc5b7": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Na passagem inferior estreita há um peão junto ao veículo que vem em sentido contrário; esse condutor deve estar especialmente atento ao comportamento do peão.",
+  "legal_reference": null
+ },
+ "8c6bdfd7501e": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É proibido parar ou estacionar a menos de 5 m antes e nas passagens assinaladas para peões ou velocípedes.",
+  "legal_reference": "CE art. 49.º n.º 1 al. d)"
+ },
+ "3286a6c16e44": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A linha amarela contínua junto ao limite da faixa de rodagem proíbe parar e estacionar em toda a sua extensão.",
+  "legal_reference": "RST art. 62.º, marca M12"
+ },
+ "9a7166e32fe9": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Há veículos à frente e a cruzar a menos de 100 m e a via está iluminada, pelo que se usam as luzes de cruzamento e não as de estrada.",
+  "legal_reference": "CE art. 61.º n.º 1 al. b)"
+ },
+ "7c31a90c0bb5": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Fora das localidades é proibido estacionar nas faixas de rodagem.",
+  "legal_reference": "CE art. 49.º n.º 2 al. b)"
+ },
+ "2e7c13d936b4": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Fora das localidades, quando não é possível imobilizar fora da faixa de rodagem, só é admitida a paragem e o mais próximo possível do limite direito, paralelamente a este.",
+  "legal_reference": "CE art. 48.º n.º 3"
+ },
+ "d392fa108079": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Fora das localidades é proibido estacionar na faixa de rodagem, e de noite é contraordenação muito grave.",
+  "legal_reference": "CE art. 49.º n.º 2 al. b); art. 146.º al. b)"
+ },
+ "3e402bce46e7": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Com menos aderência os pneus travam pior, por isso a distância de travagem aumenta.",
+  "legal_reference": null
+ },
+ "5615cad0eaa7": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Com gelo a aderência é muito reduzida; deve-se aumentar a distância de segurança. As luzes de nevoeiro só se justificam com visibilidade reduzida.",
+  "legal_reference": "CE art. 61.º n.º 2"
+ },
+ "5e24e9dfd2cc": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Quando não é possível identificar o condutor, a responsabilidade recai sobre o titular do documento de identificação do veículo (proprietário).",
+  "legal_reference": "CE art. 135.º n.º 3 al. b)"
+ },
+ "330d8cad8dc0": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Podem ser bloqueados ou removidos os veículos estacionados de modo a constituir evidente perigo ou grave perturbação para o trânsito.",
+  "legal_reference": "CE art. 164.º n.º 1 al. c)"
+ },
+ "fc628484bc31": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "É proibido parar ou estacionar nos passeios e demais locais destinados ao trânsito de peões.",
+  "legal_reference": "CE art. 49.º n.º 1 al. f)"
+ },
+ "d92afd20745b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Só se pode iniciar o atravessamento de uma passagem de nível depois de se ter a certeza de que o trânsito não obriga a parar sobre ela.",
+  "legal_reference": "CE art. 67.º n.º 1"
+ },
+ "9ebebb086798": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A distância ao veículo da frente deve ser suficiente para evitar acidentes se este parar ou abrandar subitamente.",
+  "legal_reference": "CE art. 18.º n.º 1"
+ },
+ "66073f35569c": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O sinal indica que a minha via termina e se junta à da esquerda, com cedência de passagem; devo ceder a passagem a quem circula nessa via.",
+  "legal_reference": null
+ },
+ "3cffaf332f5b": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "O camião está a sair de uma propriedade para a via; devo estar especialmente atento ao comportamento do seu condutor.",
+  "legal_reference": null
+ },
+ "5307cdfecc5e": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "É proibido parar ou estacionar a menos de 5 m antes das passagens assinaladas para peões.",
+  "legal_reference": "CE art. 49.º n.º 1 al. d)"
+ },
+ "846cb4305718": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É proibido estacionar em segunda fila, em qualquer lado da via.",
+  "legal_reference": "CE art. 50.º n.º 1 al. b)"
+ },
+ "ad5bd59507d7": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Nesta via (autoestrada) é proibido parar ou estacionar, mesmo fora da faixa de rodagem, salvo nos locais especialmente destinados a esse fim.",
+  "legal_reference": "CE art. 72.º n.º 2 al. b)"
+ },
+ "55bde56b714e": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Na autoestrada é proibido parar ou estacionar, ainda que fora das faixas de rodagem, exceto nos locais destinados a esse fim.",
+  "legal_reference": "CE art. 72.º n.º 2 al. b)"
+ },
+ "45047bf29599": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A proibição de usar auscultadores e aparelhos semelhantes aplica-se durante a marcha do veículo.",
+  "legal_reference": "CE art. 84.º n.º 1"
+ },
+ "bc025f4338c9": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "De noite, numa localidade iluminada, devem usar-se as luzes de cruzamento.",
+  "legal_reference": "CE art. 61.º n.º 1 al. b)"
+ },
+ "376a88662d04": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Ao estacionar deve-se deixar os intervalos necessários e não causar embaraço aos outros utentes, como sair dos lugares ou circular.",
+  "legal_reference": "CE art. 50.º n.º 1"
+ },
+ "fea27aaa9a22": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "É proibido estacionar impedindo a saída de veículos devidamente estacionados; as luzes de perigo não mudam isso.",
+  "legal_reference": "CE art. 50.º n.º 1 al. b)"
+ },
+ "7b62711b7971": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Os transportes coletivos de passageiros só podem parar para entrada e saída de passageiros nos locais destinados a esse fim.",
+  "legal_reference": "CE art. 52.º n.º 1"
+ },
+ "33532a6cd520": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Fora das localidades é proibido estacionar nas faixas de rodagem.",
+  "legal_reference": "CE art. 49.º n.º 2 al. b)"
+ },
+ "15778d8689ed": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Fora das localidades é proibido estacionar na faixa de rodagem, sobretudo de noite.",
+  "legal_reference": "CE art. 49.º n.º 2 al. b)"
+ },
+ "b9fd971ccce7": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Fora das localidades o estacionamento só pode fazer-se fora da faixa de rodagem.",
+  "legal_reference": "CE art. 48.º n.º 3; art. 49.º n.º 2 al. b)"
+ },
+ "5f8902ca3b4e": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "É proibido estacionar em segunda fila, mesmo por pouco tempo ou com as luzes de perigo ligadas.",
+  "legal_reference": "CE art. 50.º n.º 1 al. b)"
+ },
+ "1669ef28294a": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "É proibido estacionar a menos de 5 m para um e outro lado dos postos de abastecimento de combustíveis.",
+  "legal_reference": "CE art. 50.º n.º 1 al. e)"
+ },
+ "0a25e01e0175": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "A proibição aplica-se a menos de 5 m dos postos de abastecimento; a 5 m pode estacionar-se, tomando as precauções necessárias.",
+  "legal_reference": "CE art. 50.º n.º 1 al. e)"
+ },
+ "1b533eac66d9": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O sinal STOP obriga a parar e a ceder a passagem a todos os veículos que circulam na via em que se vai entrar.",
+  "legal_reference": null
+ },
+ "b630fe1065cb": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A chuva reduz a visibilidade e a aderência, aumentando as distâncias de travagem e de paragem.",
+  "legal_reference": null
+ },
+ "ad38218aeced": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A linha amarela contínua junto ao limite da faixa de rodagem proíbe parar ou estacionar em toda a sua extensão.",
+  "legal_reference": "RST art. 62.º, marca M12"
+ },
+ "704366164f49": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A linha amarela contínua junto ao limite direito proíbe parar e estacionar desse lado.",
+  "legal_reference": "RST art. 62.º, marca M12"
+ },
+ "023c759272a3": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A linha em ziguezague proíbe apenas o estacionamento; a paragem para largar um passageiro é permitida.",
+  "legal_reference": "RST art. 62.º, marca M14"
+ },
+ "61cb167e9172": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "Para mudar de direção para a esquerda deve-se ocupar a via mais à esquerda com antecedência.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "ecd5d55b34cb": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A linha amarela contínua junto ao limite da faixa proíbe parar e estacionar; além disso, fora das localidades não se pode estacionar na faixa de rodagem.",
+  "legal_reference": "RST art. 62.º, marca M12"
+ },
+ "ef54a85a6aba": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "As pessoas entram e saem pelo lado em que o veículo está parado ou estacionado.",
+  "legal_reference": "CE art. 54.º n.º 1"
+ },
+ "3491e162c476": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O estacionamento irregular pode obrigar os peões a andar pela faixa de rodagem, pondo em risco a sua segurança.",
+  "legal_reference": null
+ },
+ "a94f53f115ac": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Fora das localidades é proibido estacionar nas faixas de rodagem.",
+  "legal_reference": "CE art. 49.º n.º 2 al. b)"
+ },
+ "df3779a2af26": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "A rua é sem saída e do lado esquerdo há linha amarela contínua, que proíbe estacionar; é permitido inverter o sentido de marcha.",
+  "legal_reference": "RST art. 62.º, marca M12"
+ }
+}

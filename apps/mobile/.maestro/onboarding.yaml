@@ -1,0 +1,76 @@
+# Fresh install: welcome → 7 questions → safety notice → invite → Home.
+# maestro test .maestro/onboarding.yaml
+appId: pt.pendura.app
+---
+- launchApp:
+    clearState: true
+    permissions:
+      location: always
+- extendedWaitUntil:
+    visible: { id: "welcome-start" }
+    timeout: 20000
+# The simulator runs in English, so the app opens in English: switch to Portuguese.
+- assertVisible: "Get started"
+- takeScreenshot: 00-welcome-en
+- tapOn: { id: "welcome-language-pt-PT" }
+- assertVisible: "Começar"
+- takeScreenshot: 01-welcome
+- tapOn: { id: "welcome-start" }
+# 1. Name + 18+
+- tapOn: { id: "onboarding-name" }
+- inputText: "Ana Sousa"
+- hideKeyboard
+- tapOn: { id: "onboarding-adult" }
+- takeScreenshot: 02-name
+- waitForAnimationToEnd
+- tapOn: { id: "onboarding-continue" }
+# 2. Tutor
+- tapOn: { id: "tutor-yes" }
+- tapOn: "Nome do tutor (opcional)"
+- inputText: "Rui"
+- hideKeyboard
+- takeScreenshot: 03-tutor
+- waitForAnimationToEnd
+- tapOn: { id: "onboarding-continue" }
+# 3. IMT date (not sure yet)
+- tapOn: { id: "imt-unknown" }
+- takeScreenshot: 04-imt
+- waitForAnimationToEnd
+- tapOn: { id: "onboarding-continue" }
+# 4. School
+- tapOn: { id: "onboarding-school" }
+- inputText: "Escola de Condução Exemplo"
+- hideKeyboard
+- waitForAnimationToEnd
+- tapOn: { id: "onboarding-continue" }
+# 5. Exam centre
+- tapOn: { id: "center-porto-example-center" }
+- waitForAnimationToEnd
+- tapOn: { id: "onboarding-continue" }
+# 6. Gearbox
+- tapOn: { id: "gearbox-manual" }
+- waitForAnimationToEnd
+- tapOn: { id: "onboarding-continue" }
+# 7. Confidence → starts at stage 2
+- tapOn: { id: "confidence-little" }
+- takeScreenshot: 05-confidence
+- waitForAnimationToEnd
+- tapOn: { id: "onboarding-continue" }
+# Safety notice: the button stays disabled until the box is ticked.
+- assertVisible: "Antes de arrancar"
+- tapOn: { id: "safety-check" }
+- takeScreenshot: 06-safety
+- tapOn: { id: "safety-accept" }
+# Invite the tutor
+- extendedWaitUntil:
+    visible: { id: "invite-later" }
+    timeout: 10000
+- takeScreenshot: 07-invite
+- tapOn: { id: "invite-later" }
+# Home
+- extendedWaitUntil:
+    visible: { id: "today-card" }
+    timeout: 10000
+- assertVisible: "A praticar com Rui"
+- assertVisible: "Etapa 2 · Embraiagem e mudanças"
+- takeScreenshot: 08-home

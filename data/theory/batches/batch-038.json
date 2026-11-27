@@ -1,0 +1,1591 @@
+[
+ {
+  "id": "c5522c8c330c",
+  "text": "Os gases resultantes da combustão e libertados para a atmosfera pelos veículos a motor, são:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Absorvidos pela atmosfera, sem consequências negativas para o meio ambiente;"
+   },
+   {
+    "key": "b",
+    "text": "Prejudiciais ao meio ambiente e ao ser humano;"
+   },
+   {
+    "key": "c",
+    "text": "Prejudiciais ao meio ambiente, mas, não ao ser humano."
+   }
+  ],
+  "image": "data/theory/images/6ec024c82326b0a3.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "7fe089002cee",
+  "text": "Uma das características do peão criança é a sua imprevisibilidade.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/702c0cf211f56938.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "082453bab318",
+  "text": "A visão é um dos sentidos mais importantes na tarefa da condução.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/71dcea1118874367.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "vision_perception"
+  ]
+ },
+ {
+  "id": "2e80678aee06",
+  "text": "Os peões são utentes da via pública que requerem da minha parte, enquanto condutor, uma atenção especial?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque são utentes bastante vulneráveis."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque os condutores não têm que se preocupar com esse tipo de utente."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas nos locais destinados à sua circulação."
+   }
+  ],
+  "image": "data/theory/images/724e209a1b8fc0ca.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "ef37181f0f74",
+  "text": "Os velocípedes podem circular a par?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que não causem perigo ou embaraço ao trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Sim, exceto em vias com visibilidade reduzida e intensidade de trânsito e desde que não causem perigo ou embaraço."
+   },
+   {
+    "key": "c",
+    "text": "Não, é expressamente proibido."
+   }
+  ],
+  "image": "data/theory/images/777c741fa5c1cd19.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "2fba79402a13",
+  "text": "Os condutores de velocípedes podem transportar crianças com menos de 7 anos?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, em dispositivos homologados, adaptados para o efeito."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se o velocípede for concebido com assentos para passageiros."
+   },
+   {
+    "key": "c",
+    "text": "Não, nunca."
+   }
+  ],
+  "image": "data/theory/images/777c741fa5c1cd19.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "2f78bdc53130",
+  "text": "Nesta situação devo circular junto ao passeio da direita?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que não comprometa a segurança dos peões."
+   },
+   {
+    "key": "b",
+    "text": "Não, devo aproximar-me o mais possível do eixo da faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/7ca2fee60699b6f9.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "d1d1fecc4184",
+  "text": "Nos automóveis ligeiros, quem deve utilizar obrigatoriamente o cinto de segurança?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Todos os passageiros e o condutor."
+   },
+   {
+    "key": "b",
+    "text": "O condutor e os passageiros do banco de trás, se forem crianças."
+   },
+   {
+    "key": "c",
+    "text": "O condutor e o passageiro do banco da frente."
+   }
+  ],
+  "image": "data/theory/images/7e6291ff3d3454b8.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "d0e3f0d70954",
+  "text": "Actualmente, os automóveis ligeiros devem estar providos de cintos de segurança em todos os lugares?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, só nos lugares da frente."
+   },
+   {
+    "key": "b",
+    "text": "Não, apenas no lugar do condutor."
+   },
+   {
+    "key": "c",
+    "text": "Sim, em todos os lugares."
+   }
+  ],
+  "image": "data/theory/images/7e6291ff3d3454b8.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "d39244420c7f",
+  "text": "Antes de iniciar a manobra de marcha atrás é necessário verificar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Quantos sentidos tem a via de trânsito em que circulo."
+   },
+   {
+    "key": "b",
+    "text": "Se a visibilidade é suficiente."
+   },
+   {
+    "key": "c",
+    "text": "Se é possível ou não inverter o sentido de marcha."
+   }
+  ],
+  "image": "data/theory/images/7ea174f56b12e7bf.png",
+  "topics": [
+   "vulnerable_users",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "83c30c2ea8dd",
+  "text": "Posso realizar a manobra de inversão do sentido de marcha no local em que me encontro?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque a via tem dois sentidos de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque circulo dentro duma localidade."
+   },
+   {
+    "key": "c",
+    "text": "Não, nas lombas a manobra é sempre proibida."
+   }
+  ],
+  "image": "data/theory/images/847252c02d77ad70.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "623f75c1384c",
+  "text": "O que me indicam as linhas transversais contínuas?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Passagem para peões."
+   },
+   {
+    "key": "b",
+    "text": "Passagem para ciclistas."
+   }
+  ],
+  "image": "data/theory/images/850651a9c5f493b5.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "ae77dbf1fc7b",
+  "text": "Nesta faixa de rodagem, todos os condutores que pretendam seguir em direcção a Algés:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Podem ocupar a via de trânsito mais conveniente."
+   },
+   {
+    "key": "b",
+    "text": "São obrigados a transitar na via de trânsito da direita."
+   },
+   {
+    "key": "c",
+    "text": "Estão impedidos de mudar de via de trânsito."
+   }
+  ],
+  "image": "data/theory/images/8599443d1054a018.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "dbfad98baff7",
+  "text": "Nesta faixa de rodagem existem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Dois sentidos de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Duas filas para cada sentido."
+   },
+   {
+    "key": "c",
+    "text": "Três vias de trânsito com destino a Sintra."
+   }
+  ],
+  "image": "data/theory/images/8599443d1054a018.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "27741638862d",
+  "text": "O local exacto do acidente, o número de vítimas e respectivo estado, as circunstâncias agravantes e o número de veículos envolvidos, fazem parte:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Das informações a prestar pelas testemunhas depois do acidente;"
+   },
+   {
+    "key": "b",
+    "text": "Das informações a prestar aos serviços de socorro, aquando da comunicação do acidente;"
+   },
+   {
+    "key": "c",
+    "text": "Dos relatórios a elaborar pelos condutores de veículos de transporte de matérias perigosas."
+   }
+  ],
+  "image": "data/theory/images/85a990ae78eefdcf.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "73a6170991c0",
+  "text": "Caso seja envolvido num acidente rodoviário deve identificar-se:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Só ao agente da autoridade."
+   },
+   {
+    "key": "b",
+    "text": "Apenas se houver feridos."
+   },
+   {
+    "key": "c",
+    "text": "Aos envolvidos no acidente e às autoridades."
+   }
+  ],
+  "image": "data/theory/images/879a3bca0c66fbc0.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "33320c0f8d78",
+  "text": "Se de um acidente de viação resultarem feridos ou mortos devo aguardar a chegada de um agente de autoridade?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas se do acidente resultarem feridos graves."
+   },
+   {
+    "key": "b",
+    "text": "Sim, devo aguardar no local a chegada do agente da autoridade."
+   },
+   {
+    "key": "c",
+    "text": "Não, excepto se tiver tido culpa no acidente."
+   }
+  ],
+  "image": "data/theory/images/879a3bca0c66fbc0.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "7345d8d956c8",
+  "text": "O condutor de um automóvel afecto ao transporte colectivo de passageiros idosos, deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Manter a instalação sonora do veículo em funcionamento e imprimir um andamento rápido, já que, por norma, os idosos são um pouco impacientes;"
+   },
+   {
+    "key": "b",
+    "text": "Atender a que, normalmente, os idosos apresentam algumas dificuldades na realização das tarefas de abandono e de acesso ao veículo;"
+   },
+   {
+    "key": "c",
+    "text": "Efectuar uma condução sem qualquer tipo de atenção especial, já que são utentes como os demais."
+   }
+  ],
+  "image": "data/theory/images/89a2c9f414c705af.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "730f4a060e4c",
+  "text": "Neste local os peões devem transitar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Na faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Na berma."
+   },
+   {
+    "key": "c",
+    "text": "É indiferente o local onde transitam porque a intensidade de trânsito é reduzida."
+   }
+  ],
+  "image": "data/theory/images/8a47708db6d6d296.png",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "9fdaed27486f",
+  "text": "Os peões transitam correctamente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Sim, porque no local existe pouca intensidade de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque a faixa de rodagem se destina também ao trânsito de peões."
+   }
+  ],
+  "image": "data/theory/images/8a47708db6d6d296.png",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "51d8a40cccd5",
+  "text": "Os condutores de velocípedes, peões e pessoas com deficiência são considerados utilizadores não vulneráveis da via pública?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/8a5a2dc733de5b01.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "2195d0896c3a",
+  "text": "Um peão que pratique acto que impeça ou embarace o trânsito é sancionado pelo Código da Estrada?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/8b913194858a467a.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "e3a6a9354d82",
+  "text": "O que caracteriza o desempenho de um condutor que se encontra em bom estado físico e psicológico?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Menor nível de atenção e reflexos mais lentos."
+   },
+   {
+    "key": "b",
+    "text": "Maior nível de atenção e reflexos mais rápidos."
+   },
+   {
+    "key": "c",
+    "text": "Maior nível de atenção e reflexos mais lentos."
+   }
+  ],
+  "image": "data/theory/images/91b044ed37feee9e.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "56586f3828be",
+  "text": "Os condutores de velocípedes devem circular sempre o mais próximo possível das bermas ou passeios?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "b",
+    "text": "Sim, excepto quando no mesmo sentido são possíveis duas ou mais filas de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Não, em circunstância alguma."
+   }
+  ],
+  "image": "data/theory/images/9393be24d546485e.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "01f4d091e4bb",
+  "text": "Os peões requerem da parte do condutor, uma atenção especial enquanto utentes da via pública?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque podem ter comportamentos imprevisíveis e são vulneráveis."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque o espaço que devem ocupar na via pública não é a faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desde que ocupem os locais a eles destinados."
+   }
+  ],
+  "image": "data/theory/images/94698311036945cc.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "875bd9a8d29c",
+  "text": "Nesta situação, os peões deveriam circular pelo lado esquerdo da faixa de rodagem.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/9fafcf978ad5df81.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "9c4ea35a96dc",
+  "text": "Os peões que se encontram do meu lado direito circulam correctamente naquele local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não, os peões nunca podem utilizar uma pista especial."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque é proibido correr nas pistas."
+   }
+  ],
+  "image": "data/theory/images/9fafcf978ad5df81.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "1125588144ad",
+  "text": "O veículo à minha frente é um velocípede?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque é um veículo de duas rodas e pode ser accionado só pelo esforço do condutor"
+   },
+   {
+    "key": "b",
+    "text": "Não, porque é equiparado a um peão."
+   }
+  ],
+  "image": "data/theory/images/a30f5f7a6253f87d.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "da99ab6f17b9",
+  "text": "O Homem enquanto utente da via pública assume um papel preponderante:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas como condutor."
+   },
+   {
+    "key": "b",
+    "text": "Como condutor e como peão."
+   },
+   {
+    "key": "c",
+    "text": "Apenas como peão."
+   }
+  ],
+  "image": "data/theory/images/a31e719e5eb7a89b.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "adfbc7493d53",
+  "text": "Podem contribuir para a diminuição do número de acidentes:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas os condutores."
+   },
+   {
+    "key": "b",
+    "text": "Apenas os peões."
+   },
+   {
+    "key": "c",
+    "text": "Todos os utentes da via pública."
+   }
+  ],
+  "image": "data/theory/images/a31e719e5eb7a89b.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "84ed84048223",
+  "text": "No contexto da direcção assistida dos veículos, deve entender-se, por cilindro de duplo efeito:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Dispositivo com capacidade para exercer uma dupla força num só sentido;"
+   },
+   {
+    "key": "b",
+    "text": "Dispositivo com dois êmbolos que exerce a sua acção num só sentido;"
+   },
+   {
+    "key": "c",
+    "text": "Dispositivo com capacidade para exercer a sua acção em dois sentidos."
+   }
+  ],
+  "image": "data/theory/images/a342316a81c310e9.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "75954b631dd1",
+  "text": "O peão transita correctamente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/a664411757f0e46a.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "ab1a0ecd7079",
+  "text": "Os peões podem transitar na faixa de rodagem?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se não existir berma ou passeio."
+   }
+  ],
+  "image": "data/theory/images/a664411757f0e46a.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "a53021193c68",
+  "text": "Na condução urbana, as crianças representam um perigo acrescido para a segurança. Entre outros, devido ao facto de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Serem de pequena estatura."
+   },
+   {
+    "key": "b",
+    "text": "Reconhecerem facilmente o perigo."
+   },
+   {
+    "key": "c",
+    "text": "Andarem sempre em grupos."
+   }
+  ],
+  "image": "data/theory/images/ad8c4b6264ca0e40.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "b56d4d14a9d7",
+  "text": "A sanção acessória de inibição de conduzir deve ser cumprida em dias seguidos?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não, pode ser cumprida apenas durante os dias úteis."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/b2aba46f8498cf02.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "law_fines"
+  ]
+ },
+ {
+  "id": "7f5f1e0457d3",
+  "text": "Podem os motores a dois tempos ser arrefecidos por líquido?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, os motores com mais rendimento e que desenvolvam mais calor podem e devem utilizar este sistema."
+   },
+   {
+    "key": "b",
+    "text": "Não, o arrefecimento através de líquido é uma característica típica dos motores a quatro tempos."
+   }
+  ],
+  "image": "data/theory/images/b64155e63716841e.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "03e2cdecacea",
+  "text": "Os peões requerem da parte do condutor uma atenção especial?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas quando transitam nos locais a eles destinados."
+   },
+   {
+    "key": "b",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas quando atravessam a faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/bc3808a091a2b244.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "49f9827c1aed",
+  "text": "As crianças continuam a ser vítimas de acidentes. Esta situação poderia ser evitada se fossem correctamente transportadas.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/bdf36f6948e0ee29.png",
+  "topics": [
+   "vulnerable_users",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "74a810952a72",
+  "text": "Compete aos educadores alertarem as crianças para a segurança rodoviária?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas no seu comportamento enquanto peões."
+   },
+   {
+    "key": "b",
+    "text": "Sim, enquanto utentes da via pública."
+   },
+   {
+    "key": "c",
+    "text": "Não, essa questão apenas se irá colocar quando estes forem candidatos a condutores."
+   }
+  ],
+  "image": "data/theory/images/bdf36f6948e0ee29.png",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "7fe2013c3941",
+  "text": "Nesta situação devo estar especialmente atento:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ao comportamento dos peões."
+   },
+   {
+    "key": "b",
+    "text": "Às irregularidades do pavimento."
+   },
+   {
+    "key": "c",
+    "text": "À passagem estreita."
+   }
+  ],
+  "image": "data/theory/images/c05543c6b219630e.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "556252818d77",
+  "text": "Neste local:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Existem quatro faixas de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Existe uma faixa de rodagem e quatro sentidos de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Existem quatro vias de trânsito no mesmo sentido."
+   }
+  ],
+  "image": "data/theory/images/c370426466c10281.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "3dd9ea4d69a4",
+  "text": "Para a lotação de um automóvel ligeiro contam:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Todas as pessoas que nele forem, excepto as crianças de colo."
+   },
+   {
+    "key": "b",
+    "text": "As pessoas que nele forem sentadas ou de pé se forem crianças."
+   },
+   {
+    "key": "c",
+    "text": "As pessoas que o veículo pode transportar, incluindo o condutor."
+   }
+  ],
+  "image": "data/theory/images/c96a79d145c6254f.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "d3b3d793a69a",
+  "text": "Um candidato a condutor deve saber que berma é a superfície da via pública:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Geralmente destinada ao trânsito de velocípedes e que ladeia a faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Não especialmente destinada ao trânsito de veículos e que ladeia a faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Especialmente destinada ao trânsito de veículos."
+   }
+  ],
+  "image": "data/theory/images/cd6da24529a20768.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "9c88df59949c",
+  "text": "Como se designa a linha à minha esquerda que faz a separação dos sentidos de trânsito?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Linha longitudinal descontínua."
+   },
+   {
+    "key": "b",
+    "text": "Linha longitudinal contínua."
+   },
+   {
+    "key": "c",
+    "text": "Linha transversal descontínua de aviso."
+   }
+  ],
+  "image": "data/theory/images/cea24ef24d7f7db4.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "692e8ecb2b8e",
+  "text": "Antes de iniciar a marcha, o condutor deste veículo deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Alertar as crianças para o seu comportamento durante a viagem, já que não lhes será colocado cinto de segurança."
+   },
+   {
+    "key": "b",
+    "text": "Garantir a segurança no transporte destas crianças, obrigando-as a colocar o sistema de retenção adequado."
+   },
+   {
+    "key": "c",
+    "text": "Colocar o seu cinto de segurança, já que as crianças se encontram no banco de trás, não necessitando dele."
+   }
+  ],
+  "image": "data/theory/images/d1736a886a3cb3c0.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "6c1c953ea011",
+  "text": "Regra geral, as crianças podem ser transportadas no banco da frente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que tenham idade inferior a 12 anos."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que tenham 7 anos de idade."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desde que tenham 13 anos de idade."
+   }
+  ],
+  "image": "data/theory/images/d1736a886a3cb3c0.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "6608f94718f6",
+  "text": "Observando o banco traseiro deste veículo, considera que está pronto a iniciar a marcha?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Sim, o importante é não colocar as crianças no banco da frente."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desta forma todas as crianças serão devidamente transportadas."
+   }
+  ],
+  "image": "data/theory/images/d1736a886a3cb3c0.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "8f46dd514a9a",
+  "text": "As crianças, idosos, grávidas e pessoas com mobilidade reduzida são considerados utilizadores vulneráveis da via pública?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/d1ddf345b3152aa5.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "f76de742e521",
+  "text": "Regra geral, as crianças podem ser transportadas no lugar da frente, desde que tenham idade superior a:",
+  "options": [
+   {
+    "key": "a",
+    "text": "3 anos."
+   },
+   {
+    "key": "b",
+    "text": "7 anos."
+   },
+   {
+    "key": "c",
+    "text": "12 anos."
+   }
+  ],
+  "image": "data/theory/images/d2b461818dde9766.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "9b9d558c276f",
+  "text": "O cinto de segurança deve ser utilizado pelas crianças?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque apenas utiliza o cinto de segurança quem tiver mais de 18 anos."
+   },
+   {
+    "key": "b",
+    "text": "Sim."
+   },
+   {
+    "key": "c",
+    "text": "Não, nunca."
+   }
+  ],
+  "image": "data/theory/images/d2b461818dde9766.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "3a619be5cca9",
+  "text": "Esta criança pode ser transportada no banco da frente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que tenha idade superior a 7 anos."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desde que tenha idade superior a 12 anos."
+   }
+  ],
+  "image": "data/theory/images/d2b461818dde9766.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "1fa9bec763a8",
+  "text": "As pessoas que transitam de patins ou trotinetas devem fazer uso das pistas destinadas ao trânsito de velocípedes, quando existam.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/d6be8a8013258de2.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "b83675ef96a3",
+  "text": "Quando é que os peões podem utilizar as pistas destinadas aos velocípedes?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sempre que o entendam."
+   },
+   {
+    "key": "b",
+    "text": "Quando nas mesmas não exista qualquer velocípede em circulação."
+   },
+   {
+    "key": "c",
+    "text": "Na ausência dos locais que lhes são especialmente destinados."
+   }
+  ],
+  "image": "data/theory/images/d6be8a8013258de2.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "f9572031e38c",
+  "text": "Uma descida perigosa com 8% de inclinação significa que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Em cada 100 metros percorridos descemos 8 metros."
+   },
+   {
+    "key": "b",
+    "text": "Em cada quilómetro percorrido descemos 8 metros."
+   },
+   {
+    "key": "c",
+    "text": "Em cada 100 metros percorridos descemos 80 metros."
+   }
+  ],
+  "image": "data/theory/images/d7af580f5b6edf75.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "5e0465957069",
+  "text": "Se de um acidente resultarem feridos estou obrigado a aguardar a chegada de agente de autoridade?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, devo aguardar no local do acidente."
+   },
+   {
+    "key": "b",
+    "text": "Não, excepto se do acidente resultarem mortos ou feridos graves."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/da31006993e6dfc1.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "5f80a07fa2dd",
+  "text": "Em caso de acidente, de que resultem feridos, é obrigatória a presença de agente de autoridade?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Não, apenas é obrigatória se os intervenientes a considerarem necessária."
+   }
+  ],
+  "image": "data/theory/images/dccc4fc5cc36e945.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "5da9e7d11092",
+  "text": "Na primeira fase do socorro a vítimas de acidentes rodoviários, importa observar pormenorizadamente:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O estado de consciência das vítimas, a respiração e se existem perdas de sangue e ossos partidos;"
+   },
+   {
+    "key": "b",
+    "text": "O estado de consciência das vítimas e se existem perdas de sangue, já que nestes casos o sinistrado deve ingerir bastantes líquidos;"
+   },
+   {
+    "key": "c",
+    "text": "O estado de consciência das vítimas e a respiração, uma vez que as perdas de sangue e eventuais fracturas não têm relevância."
+   }
+  ],
+  "image": "data/theory/images/de605cb926ee4483.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "775ea02a580d",
+  "text": "Nesta situação, como devo proceder perante o ciclista a virar para a esquerda?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Passar entre o velocípede e o automóvel."
+   },
+   {
+    "key": "b",
+    "text": "Utilizar a via de trânsito da esquerda para prosseguir a marcha."
+   },
+   {
+    "key": "c",
+    "text": "Aguardar a passagem do velocípede e só depois avançar."
+   }
+  ],
+  "image": "data/theory/images/e22357ed69168594.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "bce65d462b6c",
+  "text": "As crianças com menos de 12 anos de idade e altura inferior a 135 cm, podem ser transportadas em automóvel apenas com o cinto de segurança?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, podem, sem qualquer restrição."
+   },
+   {
+    "key": "b",
+    "text": "Não. As crianças podem ser transportadas mas utilizando um sistema de retenção homologado e adaptado ao seu tamanho e peso."
+   }
+  ],
+  "image": "data/theory/images/e489e96360a396bb.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "91c3ff605ccf",
+  "text": "Com que idade as crianças com altura inferior a 135 cm, podem ser transportadas em automóvel com um sistema de retenção homologada e adaptado ao seu tamanho e peso?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Crianças com menos de 12 anos."
+   },
+   {
+    "key": "b",
+    "text": "Crianças até aos 10 anos."
+   },
+   {
+    "key": "c",
+    "text": "Crianças de qualquer idade."
+   }
+  ],
+  "image": "data/theory/images/e489e96360a396bb.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "a9ee73f9ad5c",
+  "text": "Com que idade e altura as crianças podem ser transportadas em automóvel com um sistema de retenção homologada e adaptado ao seu tamanho e peso?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Crianças com menos de 12 anos e altura inferior a 135 cm."
+   },
+   {
+    "key": "b",
+    "text": "Crianças com menos de 12 anos e altura inferior a 150 cm."
+   },
+   {
+    "key": "c",
+    "text": "Não existem idades nem alturas definidas."
+   }
+  ],
+  "image": "data/theory/images/e489e96360a396bb.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "safety_equipment"
+  ]
+ },
+ {
+  "id": "455846b75c51",
+  "text": "Esta faixa de rodagem tem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Dois sentidos de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Três vias de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Apenas um sentido de trânsito."
+   }
+  ],
+  "image": "data/theory/images/efb2ce1e506d527a.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "049cafe8fd15",
+  "text": "Os peões devem atravessar a faixa de rodagem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O mais rapidamente possível e se não existir uma passagem de peões a menos de 50 m."
+   },
+   {
+    "key": "b",
+    "text": "Lenta e calmamente."
+   }
+  ],
+  "image": "data/theory/images/f060fb9c233c2608.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "6db3065683a7",
+  "text": "Ao atravessarem a faixa de rodagem os peões devem certificar-se que o podem fazer sem perigo de acidente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "b",
+    "text": "Não, salvo se atravessarem a faixa de rodagem fora de uma passagem de peões."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/f060fb9c233c2608.jpeg",
+  "topics": [
+   "vulnerable_users",
+   "accidents_first_aid"
+  ]
+ },
+ {
+  "id": "1f73c76a55cd",
+  "text": "A faixa de rodagem, em que circulo, tem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Três vias de trânsito no mesmo sentido."
+   },
+   {
+    "key": "b",
+    "text": "Dois sentidos."
+   },
+   {
+    "key": "c",
+    "text": "Duas vias em cada sentido."
+   }
+  ],
+  "image": "data/theory/images/f3b572f80932d22a.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "fabfdb565762",
+  "text": "Nesta situação, devo circular com especial prudência, porque:",
+  "options": [
+   {
+    "key": "a",
+    "text": "As crianças podem inesperadamente atravessar a via."
+   },
+   {
+    "key": "b",
+    "text": "Vou descrever uma curva."
+   },
+   {
+    "key": "c",
+    "text": "Circulo numa zona residencial."
+   }
+  ],
+  "image": "data/theory/images/f65fa68de19745be.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "50edc3f763db",
+  "text": "Neste local a faixa de rodagem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Tem duas vias de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Tem três sentidos de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Tem três vias de trânsito."
+   }
+  ],
+  "image": "data/theory/images/f69c6bb47f802cf9.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "fea94629e1dc",
+  "text": "Enquanto condutor devo considerar as crianças como utentes vulneráveis?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, sempre."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas quando estão sozinhas."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas dentro das localidades."
+   }
+  ],
+  "image": "data/theory/images/f87b6af99ba2b3a5.png",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "40cceabce665",
+  "text": "Devemos estar atentos ao comportamento dos peões?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas nos locais destinados à sua travessia."
+   },
+   {
+    "key": "b",
+    "text": "Sim, em todas as situações."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas em circulação urbana."
+   }
+  ],
+  "image": "data/theory/images/f87b6af99ba2b3a5.png",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "0ac8be5ea16b",
+  "text": "O peão idoso requer da minha parte uma atenção especial?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não. Todos os peões devem ser considerados da mesma forma."
+   },
+   {
+    "key": "b",
+    "text": "Sim, o idoso pode não se ter apercebido da nossa presença."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas quando se encontra na faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/fbd18727b562afce.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "3596797a0687",
+  "text": "Um peão que tenha algum tipo de deficiência merece, da parte do condutor, uma consideração especial?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, tal como as crianças e os idosos."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas se estiver na faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/fc66d1afa1b10f92.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "04d1138761ec",
+  "text": "Este peão requer uma atenção especial?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque todos os peões requerem a mesma atenção."
+   },
+   {
+    "key": "b",
+    "text": "Sim, apenas porque está de costas."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque para além de evidenciar uma incapacidade física, circula na faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/fc66d1afa1b10f92.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "354e1eac00be",
+  "text": "O trânsito de veículos de tracção animal é equiparado ao trânsito de peões.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/fdceae09c205861b.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ },
+ {
+  "id": "cde0c50605ab",
+  "text": "Considera correcto o comportamento do peão?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, considerando que os peões não têm deveres enquanto utentes da via pública."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   },
+   {
+    "key": "c",
+    "text": "Sim, porque está muito próximo do local assinalado para a sua travessia."
+   }
+  ],
+  "image": "data/theory/images/fefb3004eb0ec935.jpeg",
+  "topics": [
+   "vulnerable_users"
+  ]
+ }
+]

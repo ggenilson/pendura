@@ -1,0 +1,602 @@
+{
+ "d5b665a396c1": {
+  "answer": "c",
+  "confidence": 0.65,
+  "explanation": "Na curva entra-se já com a velocidade reduzida e, ao longo dela, acelera-se de forma suave e progressiva, endireitando gradualmente o veículo à saída.",
+  "legal_reference": null
+ },
+ "a8b49ec76ab7": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Dentro da localidade não há velocidade mínima fixada; apenas não se pode circular tão devagar que se cause embaraço injustificado ao trânsito.",
+  "legal_reference": "CE art. 26.º"
+ },
+ "bdb3b291ff42": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O veículo que entra pelo ramal deve ceder a passagem, mas quem tem prioridade deve tomar as cautelas necessárias: reduzir a velocidade e circular com precaução.",
+  "legal_reference": "CE art. 29.º n.º 2"
+ },
+ "cbf14a2e87e1": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Mesmo com prioridade, deve-se reduzir a velocidade e estar atento ao comportamento do condutor que se apresenta pelo ramal.",
+  "legal_reference": "CE art. 29.º n.º 2"
+ },
+ "b8b6adba22b4": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O sinal indica o fim da zona de estacionamento, mas continua-se dentro da localidade, onde o limite para ligeiros de passageiros é de 50 km/h.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "45adf7d91d1d": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "Com menor aderência a distância de paragem aumenta, pelo que a velocidade deve ser reduzida.",
+  "legal_reference": "CE art. 25.º n.º 1 j)"
+ },
+ "53aca03a05c0": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Em piso de terra, com pó e pouca aderência, deve-se aumentar a distância de segurança ao veículo da frente.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "5775d615ff6f": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Em piso de terra e com pouca visibilidade devido ao pó, deve-se moderar a velocidade.",
+  "legal_reference": "CE art. 25.º n.º 1 j)"
+ },
+ "802015bff569": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Nas localidades o condutor deve moderar especialmente a velocidade, sem prejuízo do limite máximo de 50 km/h.",
+  "legal_reference": "CE art. 25.º n.º 1 c)"
+ },
+ "85176726ef09": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Nas localidades o condutor deve moderar especialmente a velocidade, independentemente de existirem peões ou trânsito intenso.",
+  "legal_reference": "CE art. 25.º n.º 1 c)"
+ },
+ "d7833d2d51bb": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "De noite e com trânsito intenso à frente, deve-se moderar a velocidade; as luzes de estrada encandeariam os outros condutores.",
+  "legal_reference": "CE art. 25.º n.º 1 m)"
+ },
+ "d72bb693f827": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Sempre que exista grande intensidade de trânsito, em qualquer tipo de via, a velocidade deve diminuir.",
+  "legal_reference": "CE art. 25.º n.º 1 m)"
+ },
+ "eda728e78788": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "De noite e com trânsito, o essencial é manter uma velocidade adequada; as luzes de estrada não podem ser usadas com veículos à frente.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "74d9f9dbbb9a": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A sinalização indica Porto em frente e a via onde se circula tem seta de seguir em frente, pelo que se deve continuar nela.",
+  "legal_reference": null
+ },
+ "44b9e2263e98": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A via onde se circula está destinada a quem segue em frente (seta no pavimento), que é a direção do Porto.",
+  "legal_reference": null
+ },
+ "ef01d09a9e67": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "Ao mudar de direção para a esquerda deve-se ceder a passagem a quem vem em sentido contrário, pelo que o condutor que sai da ponte não tem de aguardar.",
+  "legal_reference": "CE art. 35.º"
+ },
+ "beaeef2794be": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Primeiro passa o veículo que se apresenta pela direita; depois, ao virar à esquerda, cede-se a passagem ao veículo que vem de frente.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "83c324ab1e6d": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Pneus gastos perdem capacidade de escoar a água, o que provoca derrapagem em piso molhado mesmo sem travar.",
+  "legal_reference": null
+ },
+ "62420bea9387": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O líquido refrigerante verifica-se com o motor desligado e frio, pois quente o circuito está sob pressão e pode causar queimaduras.",
+  "legal_reference": null
+ },
+ "889bf2c64ef9": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "É uma verificação simples que deve ser feita periodicamente pelo utilizador habitual do veículo.",
+  "legal_reference": null
+ },
+ "1f9677e38b06": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Num incêndio por curto-circuito deve-se, primeiro, desligar o motor e a bateria para cortar a fonte elétrica.",
+  "legal_reference": null
+ },
+ "c4c81298ef5d": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Ao pisar a embraiagem desliga-se a transmissão do movimento do motor às rodas.",
+  "legal_reference": null
+ },
+ "39da2727be77": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "Num cruzamento sem sinalização cede-se a passagem a quem se apresenta pela direita.",
+  "legal_reference": "CE art. 30.º"
+ },
+ "2df25f5c080b": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Deve desligar-se a bateria e usar um extintor apropriado; a água não é adequada para fogos elétricos.",
+  "legal_reference": null
+ },
+ "f548b5e93e90": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Num fogo de origem elétrica desliga-se a ignição e usa-se um extintor; a água conduz eletricidade.",
+  "legal_reference": null
+ },
+ "68118dfc7d45": {
+  "answer": "b",
+  "confidence": 0.3,
+  "explanation": "[verificar] Pela posição do veículo, a hipótese mais provável é seguir para a EXPO 98.",
+  "legal_reference": null
+ },
+ "e646db40500c": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "O manómetro do painel indica a pressão do óleo no circuito de lubrificação.",
+  "legal_reference": null
+ },
+ "5f312985cc21": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A luz de carga acende ao ligar a ignição e apaga-se quando o motor arranca, o que confirma o bom funcionamento.",
+  "legal_reference": null
+ },
+ "ede2412a97f2": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Para virar à esquerda deve ocupar-se a via da esquerda, assinalada com seta de viragem à esquerda.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "13d4be8cf034": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Para virar à esquerda deve passar-se para a via da esquerda, onde está a seta de direção à esquerda.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "7f484e13bf6b": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Uma boa suspensão mantém os pneus em contacto com o piso e reduz a distância de travagem.",
+  "legal_reference": null
+ },
+ "61df0bde39b8": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A pressão deve verificar-se com os pneus frios, pois o aquecimento aumenta a pressão.",
+  "legal_reference": null
+ },
+ "b8ad1aeb2160": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Pressão excessiva faz o pneu abaular e desgastar a zona central do piso, diminuindo a aderência.",
+  "legal_reference": null
+ },
+ "37372e963939": {
+  "answer": "a",
+  "confidence": 0.4,
+  "explanation": "[verificar] Sem sinal de prioridade claro, cede-se passagem ao veículo que vem da direita.",
+  "legal_reference": "CE art. 29.º"
+ },
+ "50f022887c70": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "A ambulância em serviço de urgência tem prioridade, pelo que se avança depois dela.",
+  "legal_reference": "CE art. 64.º"
+ },
+ "9440a2408a01": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Ao virar à esquerda deve contornar-se o centro do cruzamento, deixando-o à direita, ou seja, passando à esquerda dele.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "6653692756c7": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Para virar à esquerda aproxima-se o veículo do eixo da faixa de rodagem.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "396c406f6d3e": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Para virar à esquerda aproxima-se o veículo do eixo da faixa de rodagem.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "e7b485d21e75": {
+  "answer": "b",
+  "confidence": 0.3,
+  "explanation": "[verificar] Os símbolos de setas permitem várias direções; deve-se transitar com precaução.",
+  "legal_reference": null
+ },
+ "8e1c90667a19": {
+  "answer": "a",
+  "confidence": 0.45,
+  "explanation": "[verificar] A via em que se circula tem seta que permite a viragem à direita, pelo que se pode continuar nela.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "f71365dec4fc": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "A saída para Sintra (N 117) é pela direita, pelo que se deve circular na via mais à direita.",
+  "legal_reference": null
+ },
+ "e2231e2526ad": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Alinhar a direção é afinar a convergência ou divergência das rodas direcionais.",
+  "legal_reference": null
+ },
+ "424c447aee55": {
+  "answer": "b",
+  "confidence": 0.4,
+  "explanation": "[verificar] A via da direita pode ser usada para mudar de direção à direita.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "8d272f813baa": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "A sinalização do aeroporto está sobre as vias da esquerda, pelo que se deve passar para a via da esquerda.",
+  "legal_reference": null
+ },
+ "044226c4214e": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O conta-rotações faz parte do painel de instrumentos.",
+  "legal_reference": null
+ },
+ "ca48d919a4f9": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Com piso escorregadio (sinal de perigo) devem evitar-se travagens bruscas, que podem causar derrapagem.",
+  "legal_reference": "RST sinal A 14 (pista escorregadia)"
+ },
+ "11d04f9fb687": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "[verificar] O sinal proíbe inverter o sentido de marcha, mas não a viragem à esquerda; esta via serve a manobra.",
+  "legal_reference": null
+ },
+ "ccdb95e9d5ba": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "O sinal proíbe inverter o sentido de marcha, sendo permitido apenas mudar de direção à esquerda.",
+  "legal_reference": null
+ },
+ "5386327c46c8": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "Junto ao eixo da faixa de rodagem posiciona-se quem pretende virar à esquerda.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "7ea83c58e98a": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Junto ao eixo da faixa de rodagem posiciona-se quem pretende virar à esquerda.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "4212e0c21f81": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Deve desligar-se a ignição e abandonar o veículo, afastando-se, por risco de explosão.",
+  "legal_reference": null
+ },
+ "d8b1c237b427": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Os tempos do motor de ciclo Otto são admissão, compressão, explosão e escape.",
+  "legal_reference": null
+ },
+ "da64966b5f33": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "No momento da faísca, durante a compressão/explosão, ambas as válvulas estão fechadas.",
+  "legal_reference": null
+ },
+ "9e86ccdc2f52": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Uma fuga de óleo (fluido) na bomba central compromete o sistema hidráulico.",
+  "legal_reference": null
+ },
+ "3b3ce1ad95eb": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "Uma deficiência grave na direção torna o veículo inseguro para transportar passageiros.",
+  "legal_reference": null
+ },
+ "ff236db89645": {
+  "answer": "a",
+  "confidence": 0.35,
+  "explanation": "[verificar] Pela situação representada, o automóvel ligeiro tem prioridade.",
+  "legal_reference": null
+ },
+ "c211b410681f": {
+  "answer": "b",
+  "confidence": 0.35,
+  "explanation": "[verificar] O automóvel ligeiro muda de direção, pelo que não se deve avançar em simultâneo.",
+  "legal_reference": null
+ },
+ "50ba33a192ad": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Fumo azulado e consumo de óleo indicam segmentos ou cilindros muito desgastados.",
+  "legal_reference": null
+ },
+ "13ebe72ff614": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Para virar à direita aproxima-se o veículo do lado direito da faixa de rodagem.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "bb75beca92a7": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "[verificar] O pedal do travão de tambor tem regulação do curso/ângulo.",
+  "legal_reference": null
+ },
+ "53b805dafd6e": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "É proibido transpor os separadores de trânsito ou as aberturas neles existentes.",
+  "legal_reference": "CE art. 72.º"
+ },
+ "ac857fad0081": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A falta súbita de travões num sistema hidráulico deve-se tipicamente a fuga na tubagem.",
+  "legal_reference": null
+ },
+ "50ff26cdf523": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "Fuga de ar com o pedal pressionado aponta para a válvula dupla do travão.",
+  "legal_reference": null
+ },
+ "a6bbc0ad38d8": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "[verificar] O sinal proíbe veículos de duas rodas com motor; as bicicletas não estão abrangidas.",
+  "legal_reference": null
+ },
+ "bf5f62fa9e9c": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A interação dos campos magnéticos faz girar o induzido.",
+  "legal_reference": null
+ },
+ "6a7184ab2d23": {
+  "answer": "a",
+  "confidence": 0.4,
+  "explanation": "[verificar] Sem prioridade especial, cede-se a passagem ao veículo da direita.",
+  "legal_reference": "CE art. 29.º"
+ },
+ "8b65b7447224": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "Em caso de avaria imobiliza-se e sinaliza-se o veículo o mais à direita possível.",
+  "legal_reference": "CE art. 88.º"
+ },
+ "22ac2c25bd96": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A combustão exige oxigénio.",
+  "legal_reference": null
+ },
+ "cb8e0e1a4494": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Os automóveis têm de ter dispositivo silencioso (silenciador) de escape.",
+  "legal_reference": null
+ },
+ "ed3595cd7cbc": {
+  "answer": "c",
+  "confidence": 0.45,
+  "explanation": "[verificar] O sinal proíbe a viragem à esquerda, pelo que se segue em frente.",
+  "legal_reference": null
+ },
+ "691fd7854e03": {
+  "answer": "a",
+  "confidence": 0.45,
+  "explanation": "[verificar] A via em que se circula é adequada para seguir a direção IC2.",
+  "legal_reference": null
+ },
+ "6869b7a36294": {
+  "answer": "a",
+  "confidence": 0.45,
+  "explanation": "[verificar] O painel da IC2 tem duas setas, podendo usar-se a via atual ou a da direita.",
+  "legal_reference": null
+ },
+ "08121529d435": {
+  "answer": "b",
+  "confidence": 0.45,
+  "explanation": "[verificar] A A3 está indicada no painel da esquerda.",
+  "legal_reference": null
+ },
+ "e7efaf7a2377": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "A N1 sai pela direita, pelo que se passa progressivamente para a via mais à direita.",
+  "legal_reference": null
+ },
+ "bb61d1507bb9": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A principal vantagem dos motores elétricos é a menor poluição atmosférica e sonora.",
+  "legal_reference": null
+ },
+ "5a4f754d3bef": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A pressão é a indicada pelo fabricante.",
+  "legal_reference": null
+ },
+ "0e17af68e3ae": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A pressão deve verificar-se regularmente, com os pneus frios.",
+  "legal_reference": null
+ },
+ "81417604040d": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A pressão deve verificar-se regularmente.",
+  "legal_reference": null
+ },
+ "b9e532caf073": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A viragem à direita faz-se pelo trajeto mais curto, junto ao limite direito da faixa de rodagem.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "f94da65360f8": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "O nível de óleo verifica-se antes de iniciar a marcha, com o motor frio e o veículo em piso plano.",
+  "legal_reference": null
+ },
+ "de0c9a27b65a": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "O nível de óleo verifica-se regularmente com o motor frio.",
+  "legal_reference": null
+ },
+ "b5009f25595e": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O condutor pode verificar o óleo desde que conheça o procedimento correto.",
+  "legal_reference": null
+ },
+ "8cdd35f872a1": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "A aquaplanagem é provocada por água entre o pneu e o piso.",
+  "legal_reference": null
+ },
+ "6db368dc6266": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Subir passeios danifica os pneus e a suspensão.",
+  "legal_reference": null
+ },
+ "2e36a53a2ed2": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Buracos e passeios podem danificar seriamente os pneus.",
+  "legal_reference": null
+ },
+ "81f6fe2979ee": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O tubo de retorno devolve o gasóleo sobrante acumulado atrás das agulhas dos injetores.",
+  "legal_reference": null
+ },
+ "c28df2564167": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Após a lavagem convém verificar se a humidade ou gordura afetou os calços dos travões.",
+  "legal_reference": null
+ },
+ "96b35eda833c": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Os catalisadores reduzem a emissão de poluentes atmosféricos.",
+  "legal_reference": null
+ },
+ "eb620955f0fc": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A condução económica reduz o consumo e as emissões.",
+  "legal_reference": null
+ },
+ "796df4a0c6a6": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "[verificar] O sinal mostra apenas combustível em geral, não indica GPL.",
+  "legal_reference": null
+ },
+ "40ce47cfb622": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A mola de retorno afasta as maxilas e os calços do tambor quando se liberta o travão.",
+  "legal_reference": null
+ },
+ "3797fb616e05": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Molas de retorno fracas não afastam os calços do tambor.",
+  "legal_reference": null
+ },
+ "f8b9ffa19764": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "A via em que se circula é só para seguir em frente; para virar à direita ocupa-se a via mais à direita.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "33f09017aba5": {
+  "answer": "a",
+  "confidence": 0.45,
+  "explanation": "[verificar] A seta da via em que se circula não permite mudar de direção.",
+  "legal_reference": null
+ },
+ "d9c881a8150e": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "Sinaliza-se a manobra e muda-se, com segurança, para a via mais à direita.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "408cce12596a": {
+  "answer": "c",
+  "confidence": 0.5,
+  "explanation": "[verificar] Ao virar à direita contorna-se a placa de modo a que fique à esquerda.",
+  "legal_reference": null
+ },
+ "25357d6fc0b2": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A via pública também é destinada a peões e outros veículos.",
+  "legal_reference": null
+ },
+ "39d2631be889": {
+  "answer": "a",
+  "confidence": 0.4,
+  "explanation": "[verificar] Falta de pressão dos pneus é deficiência grave.",
+  "legal_reference": null
+ },
+ "78414522781b": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Com sol forte, assinala-se também com o braço.",
+  "legal_reference": "CE art. 21.º"
+ },
+ "1812988232ba": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O servo-freio reduz o esforço do condutor, conferindo maior sensibilidade à travagem.",
+  "legal_reference": null
+ }
+}

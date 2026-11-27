@@ -1,0 +1,602 @@
+{
+ "dc2abbd5929c": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Com nevoeiro e piso molhado deve usar-se o travão motor como auxiliar, sem acelerar e sem travagens bruscas.",
+  "legal_reference": null
+ },
+ "2da8e83747b6": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O quadro (chassis) suporta a carroçaria, a caixa de carga e o motor.",
+  "legal_reference": null
+ },
+ "42b967d939ae": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O conta-rotações indica o regime do motor, isto é, as rotações por minuto.",
+  "legal_reference": null
+ },
+ "6a371073f22a": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "Com aderência reduzida deve reduzir-se a velocidade, pois a distância de travagem aumenta.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "8fc5b092c17a": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Com menor aderência a velocidade deve ser especialmente moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "b5a82aa2d151": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Com visibilidade reduzida deve adaptar-se a velocidade e aumentar a distância de segurança.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "c5a84c62cd9d": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Em caso de condições atmosféricas adversas a velocidade deve ser reduzida, podendo os limites ser alterados.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "147e476219cc": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Na aproximação de curvas e de locais de visibilidade reduzida a velocidade deve ser moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "bacb4dc2df84": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Podem ser fixados limites inferiores aos gerais, por sinalização.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "d09ee14f31e8": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Na autoestrada a velocidade mínima é de 50 km/h.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "58d8549ea6be": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "A visibilidade do local é um dos fatores que condicionam a velocidade.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "c74996b85ccb": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Em localidade, junto a cruzamento com visibilidade reduzida, a velocidade deve ser moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "76acd7f525fe": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "O painel triangular laranja identifica um veículo agrícola lento, com velocidade máxima de 40 km/h.",
+  "legal_reference": null
+ },
+ "6aab3df9378d": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A aquaplanagem ocorre quando a velocidade não é adaptada ao piso com água, mesmo com pneus em bom estado.",
+  "legal_reference": null
+ },
+ "0fbbb15c1d86": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O sinal de curva perigosa obriga a moderar a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "3c8644414118": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "As mãos estão nas posições corretas, uma de cada lado do volante.",
+  "legal_reference": null
+ },
+ "8320a4fd3fd8": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "O amortecedor eletrónico dá agilidade a baixa velocidade e estabilidade a alta velocidade.",
+  "legal_reference": null
+ },
+ "21af2c195366": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "O sinal de pré-sinalização com proibição indica que a via em frente está interdita a circulação.",
+  "legal_reference": null
+ },
+ "eb4c9c156bf2": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Com peões na faixa de rodagem deve moderar-se a velocidade e estar atento ao seu comportamento.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "82e1cc59a53a": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A velocidade deve ser especialmente moderada à aproximação de utilizadores vulneráveis.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "864a7c9c5266": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O limite de velocidade sinalizado aplica-se a toda a faixa de rodagem.",
+  "legal_reference": "RST"
+ },
+ "ce27b3427be0": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Em caso de súbita redução da velocidade devem usar-se as luzes avisadoras de perigo.",
+  "legal_reference": "CE art. 102.º"
+ },
+ "987beccbad9e": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Com piso escorregadio deve aumentar-se a distância de segurança ao veículo da frente.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "c22fd577d7d9": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "A velocidade deve ser especialmente moderada nas curvas.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "fe5a41d25cae": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Deve adequar-se a velocidade às características da via, sem necessidade de parar.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "3c9c5b2114b7": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Aproxima-se uma curva, pelo que se deve reduzir a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "96f464adbdb7": {
+  "answer": "d",
+  "confidence": 0.95,
+  "explanation": "Para assinalar uma redução súbita da velocidade usam-se as luzes avisadoras de perigo.",
+  "legal_reference": "CE art. 102.º"
+ },
+ "ce17c924739b": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O sinal indica descida de inclinação acentuada, onde a velocidade deve ser especialmente moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "49fc86bd5401": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Com condições atmosféricas adversas deve aumentar-se a distância de segurança.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "8ad1fb5648c4": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "As condições ambientais e de circulação (chuva, nevoeiro) são desfavoráveis.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "8f7185a36c83": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Na autoestrada é proibido inverter o sentido de marcha.",
+  "legal_reference": "CE art. 72.º"
+ },
+ "f8832d3e67ce": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "Quanto maior a velocidade, maior a distância de paragem.",
+  "legal_reference": null
+ },
+ "56b1e0280e7a": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "Na passagem de nível deve reduzir-se a velocidade e atravessar com atenção.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "45a19283d58b": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A velocidade regula-se pela intensidade do trânsito e pelas características da via.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "6b14d3f6fa25": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "As marcas transversais no pavimento alertam para a necessidade de moderar a velocidade.",
+  "legal_reference": "RST"
+ },
+ "82509569c3cc": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "As marcas transversais alertam para reduzir a velocidade, não para parar.",
+  "legal_reference": "RST"
+ },
+ "0124ae0b3e1f": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Deve reduzir-se antes da curva, evitando travar dentro dela.",
+  "legal_reference": null
+ },
+ "8cc73523d1eb": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Após o sinal de fim de localidade, o limite é de 90 km/h, logo 60 km/h é permitido.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "de31b5121a53": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Não se deve aumentar a velocidade quando se está a ser ultrapassado.",
+  "legal_reference": "CE art. 40.º"
+ },
+ "dc8409198a5c": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Quem é ultrapassado deve desviar-se o mais possível para a direita e não aumentar a velocidade.",
+  "legal_reference": "CE art. 40.º"
+ },
+ "a961d766764c": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "Deve manter-se a velocidade, sem aumentar, para facilitar a ultrapassagem.",
+  "legal_reference": "CE art. 40.º"
+ },
+ "8ab01a984e37": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "As luzes amarelas alternadas avisam o controlo de velocidade: quem circular a mais de 60 km/h terá luz vermelha e deve parar.",
+  "legal_reference": "RST"
+ },
+ "82ebc60951d2": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O sinal de velocidade controlada impõe um máximo de 60 km/h.",
+  "legal_reference": "RST"
+ },
+ "d12c7ce4b7ba": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "Se o veículo circular a mais de 60 km/h, a luz passa a vermelho.",
+  "legal_reference": "RST"
+ },
+ "6214f2f93b5e": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Em caminho em mau estado a velocidade deve ser especialmente moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "bc7909758c5e": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Num caminho de terra em mau estado, 85/90 km/h é velocidade excessiva para as características da via.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "51c07df899ed": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "250 km em 5 horas dá 50 km/h.",
+  "legal_reference": null
+ },
+ "41cafa5c81e3": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A velocidade deve permitir parar no espaço livre e visível à frente.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "38bc88121dec": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Antes de mudar de direção deve assegurar-se de que não há perigo nem embaraço para o trânsito.",
+  "legal_reference": "CE art. 35.º"
+ },
+ "1ea770ba3ef6": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "As marcas oblíquas (zebrado) indicam zona onde é proibido entrar.",
+  "legal_reference": "RST"
+ },
+ "615329ec9dfd": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Em localidade o limite é 50 km/h, pelo que só 45 km/h é adequado.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "8ba897b1ca7e": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A via de aceleração permite atingir a velocidade adequada para entrar na corrente principal.",
+  "legal_reference": null
+ },
+ "b91bad317c41": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Após o sinal de fim de localidade já não vigora o limite de 50 km/h.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "d01416e78661": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Dentro de localidades o limite para ligeiros é de 50 km/h, independentemente do trânsito.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "c687c0596ae6": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Dentro de localidades o limite é de 50 km/h, com ou sem curvas.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "dc929ed8c383": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A velocidades elevadas a visão periférica é a mais prejudicada.",
+  "legal_reference": null
+ },
+ "91bc64347c76": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Com piso molhado a aderência é menor, pelo que se modera a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "46d8bccdb8ce": {
+  "answer": "c",
+  "confidence": 0.55,
+  "explanation": "A via está marginada por edificações e o piso molhado oferece pouca aderência.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "05f1bc097b80": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Com piso molhado a distância de travagem aumenta, por isso reduz-se a velocidade.",
+  "legal_reference": null
+ },
+ "2a3b79923a6c": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "O sinal de mudança de direção esquerdo do veículo da frente indica a intenção de iniciar ou retomar a marcha.",
+  "legal_reference": "CE art. 21.º"
+ },
+ "86fcc640142b": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Antes de ultrapassar deve certificar-se de que pode fazê-lo sem perigo.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "f26401bbe612": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Não se deve iniciar a mesma manobra em simultâneo nem ultrapassar o veículo que está a ultrapassar.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "3ba366dd4106": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Com nevoeiro deve adaptar-se a velocidade às condições atmosféricas.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "4a672db39b42": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "Em súbita redução da velocidade é obrigatório usar as luzes de perigo.",
+  "legal_reference": "CE art. 102.º"
+ },
+ "c2780fa2046e": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Em filas paralelas a diferença de velocidade entre filas não é ultrapassagem.",
+  "legal_reference": "CE art. 39.º"
+ },
+ "d244ec22c71f": {
+  "answer": "c",
+  "confidence": 0.35,
+  "explanation": "[verificar] Quadro de limites por categoria não disponível no texto; resposta por memória.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "595e66264fe4": {
+  "answer": "a",
+  "confidence": 0.35,
+  "explanation": "[verificar] Consistente com a questão anterior; limite não confirmado no texto.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "3cc9c2f4d13d": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A via de abrandamento permite reduzir a velocidade fora da corrente principal.",
+  "legal_reference": null
+ },
+ "d3d98fab2c9d": {
+  "answer": "a",
+  "confidence": 0.45,
+  "explanation": "Com risco de queda de pedras modera-se a velocidade e evita-se a via junto à encosta.",
+  "legal_reference": "RST"
+ },
+ "4666dfdbe8c5": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Ao ultrapassar velocípedes guarda-se 1,5 m de distância lateral e abranda-se.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "5763a676a324": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Com peões a atravessar a velocidade deve ser especialmente moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "6526c1ef759f": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Com neve e piso escorregadio a velocidade deve ser adequada às condições meteorológicas.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "c3e43b2a57f4": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A súbita redução provocada por condições meteorológicas exige luzes avisadoras de perigo.",
+  "legal_reference": "CE art. 102.º"
+ },
+ "80734b4b21be": {
+  "answer": "c",
+  "confidence": 0.97,
+  "explanation": "Quanto maior a velocidade, maior deve ser a distância de segurança.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "b7271e214d1b": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Nas autoestradas, com velocidades altas, deve aumentar-se a distância de segurança.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "65bda0df9a4e": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Para manter a distância de segurança deve reduzir-se também a velocidade.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "ed0303985d4b": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A monotonia surge em retas longas a velocidade constante.",
+  "legal_reference": null
+ },
+ "f3cf3962a3ae": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "O sinal proíbe a paragem e o estacionamento.",
+  "legal_reference": "RST"
+ },
+ "0d7301bb08a1": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Em autoestrada deve circular-se na via mais à direita, usando a esquerda só para ultrapassar.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "c5c6630edbbf": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A via da esquerda usa-se para ultrapassar.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "528b52ca33a9": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "O sinal indica cais ou margem: deve moderar-se especialmente a velocidade.",
+  "legal_reference": "RST"
+ },
+ "837ebf0d7bbc": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Reduzir a velocidade permite adequar o comportamento a qualquer situação.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "b60cbb8d60ff": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Em localidade o limite é 50 km/h para veículos ligeiros de mercadorias.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "d51c3f3631f7": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A via da esquerda só deve ser usada durante a ultrapassagem.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "7a7c1f1f44e6": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "Não é permitido ultrapassar pela direita; infração às regras de ultrapassagem.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "e90f0a8ca9ac": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "Em localidade e ao aproximar-se de um estreitamento a velocidade deve ser especialmente moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "21b08c62eed8": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Antes de mudar de direção deve assegurar-se de que não há perigo nem embaraço para o trânsito.",
+  "legal_reference": "CE art. 35.º"
+ },
+ "42bd7f92b263": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Deve manter distância que permita qualquer manobra em segurança.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "e42d94e6f76b": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Após o fim de localidade o limite é 90 km/h, logo 60 km/h não é excesso.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "2e846c36e13d": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "[verificar] Limite de quadriciclos em localidade não confirmado no texto.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "f99f2e77815f": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "O sinal de vento lateral indica o sentido do vento pela orientação do símbolo; neste caso vem da esquerda.",
+  "legal_reference": "RST A12"
+ },
+ "e1ebbe27fc75": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A autoestrada tem cruzamentos desnivelados e sem acesso a propriedades marginais.",
+  "legal_reference": "CE art. 72.º"
+ },
+ "587a3c9ffd99": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Dificuldade em engrenar mudanças pode dever-se a sincronizador avariado.",
+  "legal_reference": null
+ },
+ "23b32754906f": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Deve reduzir a velocidade, encostar à direita e ligar as luzes de perigo.",
+  "legal_reference": "CE art. 102.º"
+ },
+ "f175f3e37548": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "O sinal de curva exige velocidade especialmente moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "1309352526ba": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "Em estado emocional alterado não se deve conduzir.",
+  "legal_reference": null
+ },
+ "022f46b5ecc5": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "Em via estreita de forte inclinação cede quem desce.",
+  "legal_reference": "CE art. 33.º"
+ },
+ "928541cf2d21": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Com visibilidade reduzida ligam-se as luzes de cruzamento e adapta-se a velocidade.",
+  "legal_reference": "CE art. 60.º"
+ },
+ "968e72a554d7": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Menor aderência implica moderação especial da velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "20eba467d2bf": {
+  "answer": "c",
+  "confidence": 0.65,
+  "explanation": "Fora de localidade, sem sinal, o limite para ligeiros é 90 km/h.",
+  "legal_reference": "CE art. 27.º"
+ }
+}

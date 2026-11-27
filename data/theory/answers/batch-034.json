@@ -1,0 +1,602 @@
+{
+ "7b0aa4d15224": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "Dentro das localidades, o limite geral para automóveis ligeiros de passageiros é de 50 km/h.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "bbaeba00e4bf": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Não há limite mínimo geral fora das autoestradas; pode circular-se a 40 km/h desde que se mantenha a segurança e não se cause embaraço injustificado ao trânsito.",
+  "legal_reference": "CE art. 24.º e art. 26.º"
+ },
+ "9ce7084aa33a": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O sinal indica uma via reservada a automóveis e motociclos, onde o limite para automóveis ligeiros é de 100 km/h.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "0466a068948b": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "O banco bem regulado permite manusear todo o volante, incluindo o topo, sem afastar as costas do encosto.",
+  "legal_reference": null
+ },
+ "45b6e7e218e0": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Quem sai de um caminho particular deve ceder a passagem; posso prosseguir, mas atento ao comportamento desse condutor.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "1d7551041649": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A velocidade é excessiva sempre que não permite parar o veículo no espaço livre e visível à frente.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "d20584613676": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "A velocidade e a atenção devem adaptar-se às características do local (via urbana, empedrado, veículos estacionados, possíveis peões).",
+  "legal_reference": "CE art. 24.º"
+ },
+ "b20534ab1a50": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "A via é marginada por edificações e tem veículos estacionados e pavimento empedrado; são as características do local que obrigam a moderar a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "b771efa39158": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "Dentro das localidades, todos os automóveis ligeiros (com ou sem reboque) têm o mesmo limite de 50 km/h.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "a9b8cdbbbfab": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Com menor visibilidade, a velocidade deve ser reduzida e adaptada às condições envolventes.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "461faa44cd36": {
+  "answer": "b",
+  "confidence": 0.92,
+  "explanation": "Nos locais de visibilidade reduzida deve moderar-se especialmente a velocidade, sem que exista um limite fixo de 40 km/h.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "f37545b06670": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Depois da ultrapassagem do veículo da frente, retoma-se a posição à direita da faixa de rodagem, em segurança.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "54496c634a06": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "O veículo da frente é um automóvel ligeiro de passageiros; fora das localidades o limite geral é de 90 km/h.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "d2591d9aaeaa": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O piso tem terra e gravilha, com aderência precária, o que obriga a moderar especialmente a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "1001aebf1af1": {
+  "answer": "a",
+  "confidence": 0.88,
+  "explanation": "Com o pavimento sujo de terra e gravilha, a aderência diminui; deve circular-se a velocidade moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "268d1336d73b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O vento lateral afeta sobretudo a estabilidade e a trajetória do veículo.",
+  "legal_reference": null
+ },
+ "4336420dd932": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Adaptar a velocidade às situações de trânsito é condução defensiva e ajuda a evitar acidentes.",
+  "legal_reference": null
+ },
+ "839c1255aafd": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A sinistralidade resulta, em regra, da atitude e do comportamento de alguns condutores, não de um único fator.",
+  "legal_reference": null
+ },
+ "1a8da93a1733": {
+  "answer": "c",
+  "confidence": 0.88,
+  "explanation": "Há peões a caminhar na berma esquerda; a ultrapassagem iria aproximar-me deles, por isso deve esperar-se por local mais adequado.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "bed2f4d89d32": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Ao carregar no pedal da embraiagem, o disco afasta-se do volante do motor e interrompe-se a ligação entre o motor e a caixa.",
+  "legal_reference": null
+ },
+ "ed542254d232": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Com vento lateral intenso, reduzir a velocidade ajuda a manter o controlo do veículo.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "f61dd199d748": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "O condutor deve regular a velocidade atendendo, entre outros fatores, às condições meteorológicas ou ambientais.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "0e6173002c8d": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Há uma passagem de peões sinalizada à frente; à aproximação destas passagens a velocidade deve ser especialmente moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "004559b2a39d": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A velocidade deve ser regulada em função das características e do estado da via, entre outras circunstâncias.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "1fb25b7a2ca5": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A presença de peões, sobretudo utilizadores vulneráveis, condiciona a velocidade.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "963d49968911": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "Com veículos estacionados e peões na via, deve moderar-se a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "b8f7a07d7629": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Quando a recolha de informação é mais difícil (visibilidade reduzida), a velocidade deve diminuir.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "5c84f99fd568": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "De noite a visibilidade é menor, por isso a velocidade deve ser adaptada; as luzes não dispensam essa redução.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "6b667f8b6861": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "A distância de segurança depende sobretudo da velocidade a que se circula, que condiciona o espaço de paragem.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "bbb7dcd6b58c": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "O camião da frente leva a carga mal acondicionada (lona solta), podendo cair objetos; é preciso atenção redobrada.",
+  "legal_reference": null
+ },
+ "fe0e0ca9ce13": {
+  "answer": "a",
+  "confidence": 0.93,
+  "explanation": "Com 12 lugares o veículo é pesado (mais de nove lugares), logo a carta de ligeiros não habilita.",
+  "legal_reference": "CE art. 107.º"
+ },
+ "ebc9f3b000b6": {
+  "answer": "a",
+  "confidence": 0.92,
+  "explanation": "Amortecedores em mau estado reduzem a aderência dos pneus ao piso e aumentam a distância de travagem.",
+  "legal_reference": null
+ },
+ "5949f2abd6a2": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Um amortecedor com fugas está avariado e prejudica a estabilidade e a segurança da circulação.",
+  "legal_reference": null
+ },
+ "89c3af3ec0fc": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Com piso molhado e chuva deve moderar-se a velocidade e usar o motor como auxiliar de travagem, evitando travagens bruscas.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "b95f9777fe58": {
+  "answer": "d",
+  "confidence": 0.55,
+  "explanation": "Com nevoeiro ou chuva a velocidade deve ser adaptada às condições atmosféricas e à visibilidade.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "79c7ac1a3e64": {
+  "answer": "a",
+  "confidence": 0.35,
+  "explanation": "[verificar] Não confirmado nos textos legais disponíveis; resposta provável pelo modelo da placa.",
+  "legal_reference": null
+ },
+ "33c491f215f9": {
+  "answer": "c",
+  "confidence": 0.35,
+  "explanation": "[verificar] Não confirmado nos textos legais disponíveis; placa provavelmente na retaguarda do veículo.",
+  "legal_reference": null
+ },
+ "4e67ff102c54": {
+  "answer": "c",
+  "confidence": 0.45,
+  "explanation": "O GPS pode assinalar a localização de radares de velocidade e pontos de interesse; não localiza patrulhas.",
+  "legal_reference": null
+ },
+ "12270dea829f": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "No cruzamento de veículos deve ter-se em conta a velocidade, de acordo com as características do veículo e da via.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "be5c6ee72476": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "Quanto maior a velocidade, maior o espaço de paragem, logo maior deve ser a distância de segurança.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "abd023aa19d2": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Para aumentar a distância ao veículo da frente reduz-se a velocidade.",
+  "legal_reference": null
+ },
+ "55171d8a5a18": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Com neve e vento forte a aderência e a visibilidade são reduzidas; a velocidade deve ser especialmente moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "e053501538a5": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Deve facilitar a ultrapassagem: não aumentar a velocidade e aproximar-se da direita.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "43b12a7adaba": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "A afirmação é demasiado geral: nem todos os ligeiros podem circular a 90 km/h (ex.: com reboque ou sinalização de limite inferior).",
+  "legal_reference": "CE art. 27.º"
+ },
+ "9abc49918b8c": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "O condutor está sempre obrigado a regular a velocidade em função das características e estado da via.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "8ffe852b6035": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O Código da Estrada obriga a regular a velocidade em função das características da via.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "acda21406a05": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Na aproximação de um cruzamento com muitos obstáculos deve moderar-se especialmente a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "5754179aa540": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "Dentro das localidades o limite geral para ligeiros é 50 km/h.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "1cf1e988fe08": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Para parar em segurança deve considerar-se a carga do veículo e a velocidade a que se circula.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "fc8de4d4fafe": {
+  "answer": "a",
+  "confidence": 0.88,
+  "explanation": "Com animais vivos de grande porte evitam-se manobras bruscas e conduz-se com suavidade.",
+  "legal_reference": null
+ },
+ "38b855dd6d6a": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Neste local (curva com peões e visibilidade reduzida) deve moderar-se a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "060478818b0a": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Em curvas deve moderar-se a velocidade, sem invadir a faixa contrária.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "58475ccd6033": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Nas curvas deve moderar-se a velocidade; desligar o motor é perigoso e travar na curva diminui a aderência.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "e6b2ef4f852c": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "Deve moderar-se a velocidade antes da curva; desligar o motor é perigoso.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "adfa263d9c56": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A velocidade deve ser especialmente moderada nas zonas de coexistência (e não apenas nos casos das outras opções).",
+  "legal_reference": "CE art. 25.º"
+ },
+ "3ccd2d615624": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Nas descidas de inclinação acentuada a velocidade deve ser especialmente moderada; não o fazer é contraordenação.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "285539a2ce4b": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Em vias marginadas por edificações e com peões deve transitar-se a velocidade bastante moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "9237ac1a2fe6": {
+  "answer": "a",
+  "confidence": 0.93,
+  "explanation": "A carga deve garantir o equilíbrio do veículo parado ou em marcha.",
+  "legal_reference": null
+ },
+ "dabe342d01d6": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Em autoestrada é proibido fazer marcha atrás.",
+  "legal_reference": "CE art. 72.º"
+ },
+ "503b955bfa4c": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Um funcionamento incorreto do veículo pode afetar negativamente a condução.",
+  "legal_reference": null
+ },
+ "ff4922e0db53": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "A visibilidade condiciona a velocidade: com menos visibilidade deve reduzir-se.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "f0b6a5b49dde": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "De noite a visibilidade é menor, pelo que a velocidade deve ser tida em conta.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "056d1acbd96f": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "A via da esquerda destina-se a ultrapassar; só deve ser ocupada o tempo necessário para tal.",
+  "legal_reference": null
+ },
+ "5f44ef89b45f": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "O sinal indica uma deformação côncava (depressão) do pavimento; deve moderar-se a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "ed8ae98aaf19": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Deve reduzir a velocidade e aguardar a passagem do peão; a buzina só se usa para evitar acidentes.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "95784d003756": {
+  "answer": "d",
+  "confidence": 0.85,
+  "explanation": "Quanto maior a velocidade, menos tempo se tem para recolher e tratar a informação.",
+  "legal_reference": null
+ },
+ "61948dee05a6": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "A distância de segurança depende sempre da velocidade.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "ac376d6825c4": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Se o da frente reduz e eu não altero a velocidade, a distância diminui.",
+  "legal_reference": null
+ },
+ "24e00e65f946": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Circular em cima do passeio é proibido a veículos, incluindo de duas rodas.",
+  "legal_reference": null
+ },
+ "6b917a6f8df3": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O sinal indica o limite máximo de 40 km/h; pode circular até 40 km/h.",
+  "legal_reference": "RST, sinal C13"
+ },
+ "156cb0e70400": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A marcha atrás faz-se lentamente e com precauções.",
+  "legal_reference": null
+ },
+ "2d4c90843531": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Com pavimento irregular a velocidade deve ser menor.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "093fb0424873": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "As características do pavimento condicionam a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "1395fb596b25": {
+  "answer": "b",
+  "confidence": 0.97,
+  "explanation": "Com menor aderência a velocidade deve diminuir.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "306c152f0689": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Em troços em mau estado de conservação a velocidade deve ser especialmente moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "6e1d77abc762": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Em via em mau estado deve circular-se a velocidade moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "5b31d148fa51": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A via apresenta mau estado de conservação, o que obriga a velocidade especialmente moderada.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "f420dba7adb5": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Com piso molhado a velocidade deve ser adequada à visibilidade e ao tráfego; aumentá-la é perigoso.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "d5d8b9d7cac6": {
+  "answer": "a",
+  "confidence": 0.97,
+  "explanation": "Com menor aderência a distância de paragem aumenta, pelo que se deve diminuir a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "f2502e9edbe7": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Com piso escorregadio aumenta-se a distância de segurança e modera-se a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "03c6484ccd9a": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Com vento intenso deve circular-se a velocidade moderada.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "ea3ca8e6b63c": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "O sinal da via indica velocidade mínima de 60 km/h.",
+  "legal_reference": null
+ },
+ "0fc3d47fab88": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Prever o comportamento do peão é condução defensiva.",
+  "legal_reference": null
+ },
+ "69cb5aa6e1f9": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Deve adaptar a velocidade à presença do peão.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "9be57d5f6cf7": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Na presença de peões deve transitar-se a velocidade reduzida.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "37f24d94bd88": {
+  "answer": "b",
+  "confidence": 0.93,
+  "explanation": "Com menor aderência deve moderar-se a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "c1667425697e": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Com fraca aderência a distância de travagem aumenta, pelo que se deve moderar a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "eb7b6e3e25d9": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A velocidade regula-se atendendo, entre outros fatores, aos utilizadores vulneráveis.",
+  "legal_reference": "CE art. 24.º"
+ },
+ "790f4f12c641": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Fora das localidades não há mínimo fixo geral; não se deve causar embaraço ao trânsito.",
+  "legal_reference": "CE art. 26.º"
+ },
+ "2337b355cb4d": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Podem fixar-se limites diferentes por sinalização quando o trânsito ou as características da via o aconselhem.",
+  "legal_reference": "CE art. 28.º"
+ },
+ "0725618df8ab": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Uma bola na via pode anunciar a presença de crianças; reduzir a velocidade e estar atento.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "630ab6b6644e": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Se o da frente abranda e eu mantenho a velocidade, a distância diminui.",
+  "legal_reference": null
+ },
+ "3da5c7b36a8f": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Na faixa de rodagem de autoestrada é proibido parar; os limites de 90 e 60 km/h não se aplicam.",
+  "legal_reference": null
+ },
+ "7548a4de4cc7": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "A área de serviço está a 30 km; não é necessário moderar a velocidade por esse motivo.",
+  "legal_reference": null
+ },
+ "cd283bbb2970": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Nas autoestradas a velocidade mínima é 50 km/h.",
+  "legal_reference": "CE art. 27.º"
+ },
+ "54c643a9fbf6": {
+  "answer": "b",
+  "confidence": 0.55,
+  "explanation": "A velocidade é condicionada pelo tipo de via (autoestrada); a área de serviço está longe.",
+  "legal_reference": null
+ },
+ "72500204501d": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Ao contornar veículos imobilizados deve estar-se atento ao comportamento dos outros utentes.",
+  "legal_reference": null
+ },
+ "f130207cb608": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A marcha atrás não deve ser feita em locais com muita intensidade de trânsito.",
+  "legal_reference": null
+ },
+ "3e52c20bfe1e": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Em locais de visibilidade reduzida deve moderar-se a velocidade.",
+  "legal_reference": "CE art. 25.º"
+ },
+ "0ab1e047da66": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Adaptar a velocidade e respeitar as marcas no pavimento garante a segurança.",
+  "legal_reference": null
+ }
+}

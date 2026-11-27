@@ -1,0 +1,39 @@
+# Safety (§4.5): while the car moves (> 5 km/h) logging a mistake first asks the tutor to
+# confirm they are the passenger. Run it with ./.maestro/moving-lock.sh, which moves the
+# simulator while the flow runs.
+appId: pt.pendura.app
+---
+- launchApp:
+    permissions:
+      location: always
+- extendedWaitUntil:
+    visible: { id: "today-card" }
+    timeout: 15000
+- scrollUntilVisible:
+    element: { id: "start-session" }
+    direction: DOWN
+- tapOn: { id: "start-session" }
+- tapOn: { id: "check-phone" }
+- tapOn: { id: "check-mirrors" }
+- tapOn: { id: "check-seatbelt" }
+- tapOn: { id: "prepare-start" }
+- extendedWaitUntil:
+    visible: { id: "drive-log" }
+    timeout: 15000
+# moving-lock.sh drives the simulator at ~40 km/h in the background (simctl location start).
+- extendedWaitUntil:
+    visible: "Em andamento só podes marcar erros e terminar."
+    timeout: 20000
+- takeScreenshot: 30-drive-moving
+- tapOn: { id: "drive-log" }
+- assertVisible: { id: "passenger-confirm" }
+- takeScreenshot: 31-passenger-confirm
+- tapOn: { id: "passenger-confirm" }
+- tapOn: { id: "passenger-continue" }
+- tapOn: { id: "log-speed-serious" }
+- tapOn: { id: "drive-end" }
+- tapOn: "Sim, terminar"
+- extendedWaitUntil:
+    visible: "Sessão concluída"
+    timeout: 15000
+- takeScreenshot: 32-summary-path

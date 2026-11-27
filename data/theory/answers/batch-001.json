@@ -1,0 +1,602 @@
+{
+ "78ae9ff03352": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Pode usar-se qualquer meio eficaz para alertar as autoridades: postos SOS, telefones fixos, telemóveis ou até pedir a terceiros que façam a chamada.",
+  "legal_reference": null
+ },
+ "aad5a4831208": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A condução defensiva, que antecipa os erros dos outros e os perigos da via, é o fator que mais contribui para prevenir acidentes.",
+  "legal_reference": null
+ },
+ "2e3b483fa7ff": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O título de condução cujo estado de conservação torne ininteligível qualquer indicação deve ser apreendido preventivamente, sendo entregue uma guia de condução.",
+  "legal_reference": "CE art. 159.º"
+ },
+ "135ba57fd939": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O manuseamento continuado do telemóvel distrai o condutor e é uma causa conhecida de acidentes, sendo por isso proibido durante a condução.",
+  "legal_reference": "CE art. 84.º"
+ },
+ "ef0c468e971c": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A declaração amigável é preenchida e assinada pelos dois condutores envolvidos, descrevendo em conjunto as circunstâncias do acidente.",
+  "legal_reference": null
+ },
+ "f64d45e032e4": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Os comentários dos curiosos sobre o estado das vítimas podem ser ouvidos por estas e agravar o seu estado psicológico, além de perturbarem o socorro.",
+  "legal_reference": null
+ },
+ "8799d5152691": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Os sinais sonoros só são permitidos em perigo iminente ou em situações específicas; os veículos em missão urgente de socorro estão excecionados desta regra.",
+  "legal_reference": "CE art. 22.º"
+ },
+ "b112840c8ea7": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A posição de marcha faz-se pela direita, conservando das bermas ou passeios uma distância suficiente que permita evitar acidentes.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "7aa2cef6c6cd": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Sempre que possível, os condutores devem preencher a declaração amigável, o que facilita a participação do acidente às seguradoras.",
+  "legal_reference": null
+ },
+ "b61ef0f38fcd": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "As ambulâncias não estão dispensadas da inspeção periódica obrigatória; até por prestarem socorro, têm de estar em boas condições de segurança.",
+  "legal_reference": null
+ },
+ "67fc3c8045c2": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Durante a condução, o condutor deve abster-se de quaisquer atos suscetíveis de prejudicar o exercício da condução com segurança.",
+  "legal_reference": "CE art. 11.º"
+ },
+ "51193bca4b39": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Deve circular-se pela direita, mas conservando das bermas ou passeios uma distância suficiente que permita evitar acidentes.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "6b1161359964": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "O veículo dos bombeiros não está a assinalar marcha urgente (sem avisadores ligados), pelo que não beneficia de prioridade especial e vem de uma via secundária.",
+  "legal_reference": "CE art. 64.º"
+ },
+ "90d86ba886d9": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Cada condutor faz parte de um sistema partilhado e deve adaptar o seu comportamento aos outros utentes para evitar acidentes.",
+  "legal_reference": null
+ },
+ "4c00fbf6ca9e": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Uma condução defensiva, que antecipa erros e perigos, evitaria grande parte dos acidentes.",
+  "legal_reference": null
+ },
+ "9b23b451d053": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O álcool provoca euforia e falsa confiança, levando o condutor a sobrevalorizar as suas capacidades e a desvalorizar o risco.",
+  "legal_reference": null
+ },
+ "a6a17fcb7124": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Ao examinar uma vítima deve verificar-se se está consciente e responde, se respira, se sangra e se tem fraturas.",
+  "legal_reference": null
+ },
+ "ed4e414657c9": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Com suspeita de fratura da coluna, a vítima não deve ser movida, salvo perigo iminente, para não agravar lesões.",
+  "legal_reference": null
+ },
+ "650f529cceb8": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O veículo dos bombeiros só é considerado em serviço de urgência quando transita em missão urgente de socorro, assinalando a sua marcha.",
+  "legal_reference": "CE art. 64.º"
+ },
+ "ce73ed5ebd05": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A falha humana (distração, velocidade, álcool, fadiga) é o principal fator na origem dos acidentes de viação.",
+  "legal_reference": null
+ },
+ "38715b909e2e": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A falha humana é o fator dominante nos acidentes, à frente do veículo e da via.",
+  "legal_reference": null
+ },
+ "03c44295b064": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A lei não fixa uma distância em metros: deve manter-se das bermas ou passeios uma distância suficiente para evitar acidentes.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "4b851095deae": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "A ambulância não assinala marcha urgente e está a sair de um local à margem da via, pelo que deve ceder a passagem a quem circula na via.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "aec9a4803806": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O condutor deve manter distância lateral suficiente dos veículos que circulam em sentido oposto para evitar acidentes.",
+  "legal_reference": "CE art. 18.º"
+ },
+ "1d49fe4dd19c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A condução defensiva, que antecipa perigos e erros alheios, permite evitar muitos acidentes.",
+  "legal_reference": null
+ },
+ "30e8eea6c9d0": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A audição pode alertar para perigos que ainda não se veem (buzinas, sirenes, travagens), permitindo evitar um acidente.",
+  "legal_reference": null
+ },
+ "32079d5dc787": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Em vias congestionadas, os condutores devem encostar-se o mais possível à direita, ocupando se necessário a berma, para deixar passar os veículos em missão urgente (exceto em autoestradas e vias reservadas).",
+  "legal_reference": "CE art. 65.º"
+ },
+ "27f447aa0179": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Circula-se pela direita, próximo da berma, mas conservando uma distância suficiente que permita evitar acidentes.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "090b1afdfb44": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A agressividade ao volante leva a manobras arriscadas e conflitos, contribuindo para a ocorrência de acidentes.",
+  "legal_reference": null
+ },
+ "46aa3de46d54": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O condutor interveniente em acidente deve fornecer a sua identificação, a do proprietário e a da seguradora, bem como o número da apólice.",
+  "legal_reference": "CE art. 89.º"
+ },
+ "b647c5a942b8": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Se do acidente resultarem feridos, o condutor deve aguardar no local a chegada de agente de autoridade.",
+  "legal_reference": "CE art. 89.º"
+ },
+ "5c56d5220bac": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Todos têm o dever de prestar ou providenciar auxílio a quem dele precise num acidente, mesmo que não tenham sido intervenientes.",
+  "legal_reference": null
+ },
+ "4778cf803dc8": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Em caso de acidente, o condutor deve fornecer a sua identificação e também a do proprietário do veículo e da seguradora.",
+  "legal_reference": "CE art. 89.º"
+ },
+ "728df269d62d": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "As ordens dos agentes reguladores do trânsito prevalecem sobre os sinais e as regras de trânsito; até os veículos em missão urgente as devem respeitar.",
+  "legal_reference": "CE art. 7.º"
+ },
+ "3ec3fb70ea50": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "Os veículos em missão urgente não podem pôr em perigo os outros utentes; numa via estreita, devem permitir que quem já está a passar termine a manobra.",
+  "legal_reference": "CE art. 64.º"
+ },
+ "44f33964722c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A posição de marcha faz-se pela direita, conservando das bermas ou passeios uma distância suficiente que permita evitar acidentes.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "fa7f624486c9": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Alguns medicamentos (sedativos, ansiolíticos, anti-histamínicos, entre outros) reduzem a atenção e os reflexos e são incompatíveis com a condução.",
+  "legal_reference": null
+ },
+ "4a483dd7f25b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Muitos medicamentos, e não só sedativos e tranquilizantes, podem alterar a capacidade para conduzir; deve ler-se o folheto ou perguntar ao médico.",
+  "legal_reference": null
+ },
+ "ad3e3bf32467": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A fadiga provoca sonolência, o que diminui a atenção e aumenta o tempo de reação.",
+  "legal_reference": null
+ },
+ "42d35a455987": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A sonolência aumenta o tempo de reação e, por consequência, a distância de reação; a distância de travagem depende do veículo, da velocidade e do piso.",
+  "legal_reference": null
+ },
+ "4ef601b7e487": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os condutores de automóveis pesados de passageiros estão sob influência do álcool a partir de 0,2 g/l.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "e073980abbb1": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O álcool diminui a capacidade de reação do condutor e prejudica a perceção de velocidades e distâncias.",
+  "legal_reference": null
+ },
+ "3b4d15add9f4": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A condução noturna exige maior esforço visual e coincide com horas de sono, agravando a fadiga.",
+  "legal_reference": null
+ },
+ "530075807b10": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Conduzir com uma TAS igual ou superior a 1,2 g/l constitui crime.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "c39a986a3e48": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Uma TAS entre 0,8 e 1,2 g/l constitui contraordenação muito grave.",
+  "legal_reference": "CE art. 146.º"
+ },
+ "f16bb7089cca": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Em viagens longas a fadiga manifesta-se a nível muscular (rigidez), nervoso (irritabilidade, menor atenção) e visual (olhos cansados).",
+  "legal_reference": null
+ },
+ "4d94971e2208": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A única forma eficaz de vencer a sonolência é parar em local apropriado e descansar o tempo suficiente; café, rádio ou janelas abertas têm efeito passageiro.",
+  "legal_reference": null
+ },
+ "b4119aaa387c": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Há medicamentos que, mesmo sem álcool, prejudicam a atenção, a visão e os reflexos ao volante.",
+  "legal_reference": null
+ },
+ "aec93d280ab2": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A combinação de álcool com certos medicamentos potencia os efeitos de ambos e reduz fortemente a aptidão para conduzir.",
+  "legal_reference": null
+ },
+ "c60db00e6fa0": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A TAS depende da quantidade de álcool ingerido, além de fatores como o peso, o sexo, a alimentação e o tempo decorrido.",
+  "legal_reference": null
+ },
+ "0d3dc4f2a29e": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "TAS significa taxa de álcool no sangue, medida em gramas de álcool por litro de sangue.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "20b561ff9283": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Os condutores e peões intervenientes num acidente devem, se o estado de saúde o permitir, ser submetidos a exame de pesquisa de álcool.",
+  "legal_reference": "CE art. 156.º"
+ },
+ "467a178ef0db": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A fadiga e a sonolência afetam todas as fases da condução: recolha de informação, decisão e ação.",
+  "legal_reference": null
+ },
+ "feb4fec4aa9c": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O álcool provoca o chamado efeito túnel, diminuindo o campo visual do condutor.",
+  "legal_reference": null
+ },
+ "830d3170faa7": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Os efeitos do álcool sobre as capacidades do condutor agravam-se quando este está fisicamente cansado.",
+  "legal_reference": null
+ },
+ "7af2053a58c3": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Quem acusa álcool no exame fica impedido de conduzir durante 12 horas, salvo se provar antes, por novo exame, que já não está influenciado.",
+  "legal_reference": "CE art. 154.º"
+ },
+ "302a1ce0d80b": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A fadiga torna o condutor mais lento, aumentando o seu tempo de reação.",
+  "legal_reference": null
+ },
+ "ab1bbe47ee3e": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A fadiga afeta a recolha de informação e também todas as restantes fases da tarefa de condução.",
+  "legal_reference": null
+ },
+ "065a1147fcaa": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Nem sempre: com uma TAS igual ou superior a 1,2 g/l, a condução sob influência de álcool já é crime.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "e54bf1f0f859": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A condução com TAS igual ou superior a 1,2 g/l constitui crime.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "cbcefa9d4f45": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Com 0,7 g/l comete-se uma contraordenação grave, punida com coima e com a sanção acessória de inibição de conduzir.",
+  "legal_reference": "CE art. 145.º, art. 147.º"
+ },
+ "109d62390aec": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A condução sob influência de álcool é crime a partir de 1,2 g/l; abaixo disso é contraordenação.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "0213da20aff7": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Quem acusa álcool fica impedido de conduzir durante 12 horas (não 24), salvo se provar antes que já não está influenciado.",
+  "legal_reference": "CE art. 154.º"
+ },
+ "666c124827b4": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O impedimento de conduzir após teste positivo de álcool dura 12 horas, salvo contraprova negativa requerida pelo condutor.",
+  "legal_reference": "CE art. 154.º"
+ },
+ "638119af63ef": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O álcool reduz o campo visual (efeito túnel), dificultando a perceção do que se passa nas laterais.",
+  "legal_reference": null
+ },
+ "a25bc1ab30aa": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A TAS mede a quantidade de álcool no sangue: 0,5 g/l significa 0,5 gramas de álcool por cada litro de sangue.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "cd9f24846577": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A fadiga aumenta o tempo de reação, o que aumenta a distância de reação e, logo, a distância de paragem; numa subida a distância de travagem até diminui.",
+  "legal_reference": null
+ },
+ "845752ad5e00": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Em jejum o álcool é absorvido mais depressa, originando uma TAS mais elevada do que se for ingerido durante uma refeição.",
+  "legal_reference": null
+ },
+ "59895d1e6ce6": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Mesmo pequenas quantidades de álcool alteram as capacidades físicas e psíquicas do condutor.",
+  "legal_reference": null
+ },
+ "0c78435f9aa2": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Uma TAS de 0,3 g/l significa que existem 0,3 gramas de álcool puro em cada litro de sangue.",
+  "legal_reference": null
+ },
+ "6e77a49091f0": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Uma TAS de 0,5 g/l significa que existem 0,5 gramas de álcool puro em cada litro de sangue.",
+  "legal_reference": null
+ },
+ "8fdc35e3c52e": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Mesmo pequenas quantidades de álcool afetam a condução e podem levar o condutor a sobrevalorizar as suas capacidades.",
+  "legal_reference": null
+ },
+ "3275a6425135": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Um estado emocional alterado (ansiedade, raiva, tristeza) diminui a atenção e a concentração na condução.",
+  "legal_reference": null
+ },
+ "4aefcb7d2ae3": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "São também responsáveis pelas infrações os que facultem a utilização de veículos a pessoas sob influência de álcool.",
+  "legal_reference": "CE art. 135.º"
+ },
+ "a71fc886694c": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Na estrada, a monotonia favorece o sono; em meio urbano, a quantidade de estímulos e decisões provoca sobretudo fadiga. A distância de segurança aumenta com a velocidade, logo não é maior em meio urbano.",
+  "legal_reference": null
+ },
+ "d23d1ff9ca23": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Uma temperatura adequada no habitáculo aumenta o conforto e ajuda a manter a atenção, o que se traduz em maior segurança.",
+  "legal_reference": null
+ },
+ "f1473a5ba6ea": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O estado físico do condutor (cansaço, doença, álcool) influencia sempre a forma como conduz.",
+  "legal_reference": null
+ },
+ "4a0f93e60aa4": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O álcool prejudica sempre o desempenho na condução, mesmo em pequenas quantidades.",
+  "legal_reference": null
+ },
+ "7b4185ff6a4d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A fadiga reduz a capacidade de reação do condutor e prejudica a avaliação de distâncias e velocidades.",
+  "legal_reference": null
+ },
+ "86cca1a48ee4": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A fadiga reduz a capacidade de vigilância; a distância de reação e a de paragem, pelo contrário, aumentam.",
+  "legal_reference": null
+ },
+ "c9162c235dfe": {
+  "answer": "d",
+  "confidence": 0.85,
+  "explanation": "A fadiga causa tensão muscular, rigidez e falta de flexibilidade, reduzindo a vigilância e aumentando os erros.",
+  "legal_reference": null
+ },
+ "3ba2f4b1f200": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "É proibido conduzir com TAS igual ou superior a 0,5 g/l, seja qual for o veículo; para condutores em regime probatório o limite é ainda mais baixo (0,2 g/l), não inferior.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "067210e0bcb7": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A condução sob influência de álcool cria perigo para o trânsito, por reduzir a atenção, a perceção e os reflexos.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "d05bba5bb8d3": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O álcool torna mais lenta a adaptação dos olhos, aumentando o tempo de recuperação após um encandeamento.",
+  "legal_reference": null
+ },
+ "8883c2322f77": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O álcool diminui a visão periférica (efeito túnel).",
+  "legal_reference": null
+ },
+ "bb35f827c991": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O álcool torna o condutor mais lento, aumentando o tempo de reação.",
+  "legal_reference": null
+ },
+ "b5dd8b9ba108": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Para condutores de mercadorias perigosas, uma TAS igual ou superior a 0,5 g/l e inferior a 1,2 g/l é contraordenação muito grave.",
+  "legal_reference": "CE art. 81.º, art. 146.º"
+ },
+ "d18b45f6d1f1": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Os condutores devem submeter-se às provas estabelecidas para a deteção do estado de influenciado pelo álcool; a recusa é crime de desobediência.",
+  "legal_reference": "CE art. 152.º"
+ },
+ "f732d61df456": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Uma TAS igual ou superior a 0,8 g/l e inferior a 1,2 g/l constitui contraordenação muito grave.",
+  "legal_reference": "CE art. 146.º"
+ },
+ "5479b319d29b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Com 0,7 g/l (entre 0,5 e 0,8) a coima é de 250 a 1250 euros e, sendo contraordenação grave, a inibição de conduzir vai de 1 mês a 1 ano.",
+  "legal_reference": "CE art. 81.º, art. 147.º"
+ },
+ "08aaf3f37664": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Sem novo exame que prove o contrário, o condutor fica impedido de conduzir durante 12 horas.",
+  "legal_reference": "CE art. 154.º"
+ },
+ "f93214e46033": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Com resultado positivo e sem novo exame, o condutor fica impedido de conduzir durante 12 horas.",
+  "legal_reference": "CE art. 154.º"
+ },
+ "2a8564ac8731": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Considera-se sob influência de álcool o condutor com TAS igual ou superior a 0,5 g/l.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "1533aa577253": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Uma TAS de 0,4 g/l significa que existem 0,4 gramas de álcool puro em cada litro de sangue do condutor.",
+  "legal_reference": null
+ },
+ "797419aec544": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Conduzir com TAS igual ou superior a 0,5 g/l é contraordenação grave (ou mais), à qual se aplica a inibição de conduzir; nem todas as infrações dão inibição.",
+  "legal_reference": "CE art. 145.º, art. 147.º"
+ },
+ "21ab7432fd97": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Com 0,9 g/l comete-se contraordenação muito grave, com inibição de conduzir de 2 meses a 2 anos.",
+  "legal_reference": "CE art. 146.º, art. 147.º"
+ },
+ "d15bf7e03a4c": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Uma TAS igual ou superior a 0,5 g/l e inferior a 0,8 g/l é contraordenação grave.",
+  "legal_reference": "CE art. 145.º"
+ },
+ "c026b29751dd": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Qualquer condutor pode ser sujeito pelo agente de autoridade a exame de pesquisa de álcool, sem necessidade de acidente ou sintomas.",
+  "legal_reference": "CE art. 152.º"
+ },
+ "c90c5576d8c5": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Os condutores de transporte coletivo de crianças estão sob influência do álcool a partir de 0,2 g/l.",
+  "legal_reference": "CE art. 81.º"
+ },
+ "c2274f6f07e6": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A fadiga aumenta o tempo de reação e, com ele, a distância de paragem.",
+  "legal_reference": null
+ }
+}

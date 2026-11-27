@@ -1,0 +1,2178 @@
+[
+ {
+  "id": "d5b665a396c1",
+  "text": "Regra geral, durante a realização de uma curva, a velocidade deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Manter-se constante, bem como a inclinação do veículo."
+   },
+   {
+    "key": "b",
+    "text": "Diminuir gradualmente e, por sua vez, aumentar progressivamente a inclinação do veículo."
+   },
+   {
+    "key": "c",
+    "text": "Aumentar gradualmente e, por sua vez, diminuir progressivamente a inclinação do veículo."
+   }
+  ],
+  "image": "data/theory/images/faa868586aa0e39e.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "a8b49ec76ab7",
+  "text": "Neste local, a velocidade mínima permitida é de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "20 Km/h."
+   },
+   {
+    "key": "b",
+    "text": "30 Km/h."
+   },
+   {
+    "key": "c",
+    "text": "A que não cause embaraço injustificado à circulação."
+   }
+  ],
+  "image": "data/theory/images/fb4bb17347307216.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "bdb3b291ff42",
+  "text": "Nesta situação devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Buzinar com insistência para advertir o condutor que não pode realizar aquela manobra."
+   },
+   {
+    "key": "b",
+    "text": "Reduzir a velocidade e circular com especial precaução."
+   },
+   {
+    "key": "c",
+    "text": "Acelerar pois tenho o direito de passar primeiro."
+   }
+  ],
+  "image": "data/theory/images/fccc4a971b029bbc.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "cbf14a2e87e1",
+  "text": "Nesta situação devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Travar fortemente para não colidir com o veículo da frente."
+   },
+   {
+    "key": "b",
+    "text": "Buzinar para advertir o condutor que está a cometer uma infracção."
+   },
+   {
+    "key": "c",
+    "text": "Reduzir a velocidade e estar atento ao procedimento deste condutor."
+   }
+  ],
+  "image": "data/theory/images/fccc4a971b029bbc.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "b8b6adba22b4",
+  "text": "Neste local, o limite máximo de velocidade para os automóveis ligeiros de passageiros, é de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "50 km/h."
+   },
+   {
+    "key": "b",
+    "text": "70 km/h."
+   },
+   {
+    "key": "c",
+    "text": "80 km/h."
+   },
+   {
+    "key": "d",
+    "text": "Não há limite fixado por lei."
+   }
+  ],
+  "image": "data/theory/images/fd717bbb70b3d1a9.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "45adf7d91d1d",
+  "text": "Quando a aderência ao piso é menor, a distância de paragem aumenta e a velocidade deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumentar."
+   },
+   {
+    "key": "b",
+    "text": "Diminuir."
+   }
+  ],
+  "image": "data/theory/images/fe4f572b859eaa13.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "53aca03a05c0",
+  "text": "Ao circular neste local, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aumentar a distância de segurança."
+   },
+   {
+    "key": "b",
+    "text": "Aumentar a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Aumentar a distância de paragem."
+   }
+  ],
+  "image": "data/theory/images/fe4f572b859eaa13.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "5775d615ff6f",
+  "text": "O que devo fazer neste local?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Parar."
+   },
+   {
+    "key": "b",
+    "text": "Desistir da viagem, invertendo o sentido de marcha rapidamente."
+   },
+   {
+    "key": "c",
+    "text": "Moderar a velocidade."
+   }
+  ],
+  "image": "data/theory/images/fe4f572b859eaa13.jpeg",
+  "topics": [
+   "speed",
+   "parking_stopping"
+  ]
+ },
+ {
+  "id": "802015bff569",
+  "text": "Estou obrigado a moderar a velocidade nesta localidade?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que mantenha uma velocidade não inferior a 50 Km/h."
+   },
+   {
+    "key": "b",
+    "text": "Sim, devo moderar especialmente a velocidade."
+   },
+   {
+    "key": "c",
+    "text": "Não, desde que circule sempre a 50 Km/h."
+   }
+  ],
+  "image": "data/theory/images/fec1c9356ea29889.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "85176726ef09",
+  "text": "Estou obrigado a moderar a velocidade nesta localidade?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas na aproximação de pessoas ou animais."
+   },
+   {
+    "key": "c",
+    "text": "Não, salvo se existir intensidade de trânsito."
+   }
+  ],
+  "image": "data/theory/images/fec1c9356ea29889.jpeg",
+  "topics": [
+   "speed"
+  ]
+ },
+ {
+  "id": "d7833d2d51bb",
+  "text": "Nesta situação devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Moderar a velocidade."
+   },
+   {
+    "key": "b",
+    "text": "Utilizar as luzes de estrada."
+   },
+   {
+    "key": "c",
+    "text": "Aumentar a distância de segurança e utilizar as luzes de estrada."
+   }
+  ],
+  "image": "data/theory/images/ff6e1dec0b9d8d87.png",
+  "topics": [
+   "speed",
+   "lights",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "d72bb693f827",
+  "text": "Quando a intensidade de trânsito aumenta, a velocidade deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminuir."
+   },
+   {
+    "key": "b",
+    "text": "Aumentar."
+   },
+   {
+    "key": "c",
+    "text": "Diminuir, apenas se circular em auto-estrada."
+   }
+  ],
+  "image": "data/theory/images/ff6e1dec0b9d8d87.png",
+  "topics": [
+   "speed",
+   "motorway"
+  ]
+ },
+ {
+  "id": "eda728e78788",
+  "text": "Nesta situação, um dos principais aspectos a considerar é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O dever de utilizar as luzes de estrada."
+   },
+   {
+    "key": "b",
+    "text": "A proibição de circular com as luzes de cruzamento acesas."
+   },
+   {
+    "key": "c",
+    "text": "Manter uma velocidade adequada."
+   }
+  ],
+  "image": "data/theory/images/ff6e1dec0b9d8d87.png",
+  "topics": [
+   "speed",
+   "roundabouts_junctions",
+   "lights"
+  ]
+ },
+ {
+  "id": "74d9f9dbbb9a",
+  "text": "Pretendo seguir em direcção ao Porto. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Continuar nesta via de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Mudar para a via de trânsito da esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Mudar para a via de trânsito da direita."
+   }
+  ],
+  "image": "data/theory/images/03a7fc5bb779675f.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "44b9e2263e98",
+  "text": "Circulo correctamente nesta via de trânsito?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se pretender seguir em frente."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque há uma grande intensidade de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Não, porque pretendo seguir em direcção ao Porto."
+   }
+  ],
+  "image": "data/theory/images/03a7fc5bb779675f.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "ef01d09a9e67",
+  "text": "Nesta situação, se pretender mudar de direcção para a esquerda, o condutor que sai da ponte deve aguardar a minha passagem.",
+  "options": [
+   {
+    "key": "a",
+    "text": "Certo."
+   },
+   {
+    "key": "b",
+    "text": "Errado."
+   }
+  ],
+  "image": "data/theory/images/067896b0378a6baf.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "beaeef2794be",
+  "text": "Pretendo mudar de direcção para a esquerda. Devo avançar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Em primeiro lugar."
+   },
+   {
+    "key": "b",
+    "text": "Depois do veículo da direita e antes do veículo da frente."
+   },
+   {
+    "key": "c",
+    "text": "Depois do veículo da direita e do da frente."
+   }
+  ],
+  "image": "data/theory/images/067896b0378a6baf.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "83c324ab1e6d",
+  "text": "Quando em piso molhado e sem travar o veículo entra em derrapagem, pode dizer-se que é devido a:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Molas e amortecedores rijos;"
+   },
+   {
+    "key": "b",
+    "text": "Ar no sistema de travagem hidráulico;"
+   },
+   {
+    "key": "c",
+    "text": "Pneus gastos."
+   }
+  ],
+  "image": "data/theory/images/0a57488a2c2ec4ec.jpeg",
+  "topics": [
+   "vehicle_mechanics",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "62420bea9387",
+  "text": "A verificação do líquido refrigerante deve ser feita:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Com o motor desligado, imediatamente depois de ter parado."
+   },
+   {
+    "key": "b",
+    "text": "Sempre com o motor a trabalhar."
+   },
+   {
+    "key": "c",
+    "text": "Com o motor desligado e frio."
+   }
+  ],
+  "image": "data/theory/images/0ba7fa4a5be8f4dc.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "889bf2c64ef9",
+  "text": "Quem deve fazer a verificação do nível do líquido refrigerante no motor do veículo?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O seu utilizador no final de cada deslocação."
+   },
+   {
+    "key": "b",
+    "text": "O seu normal utilizador."
+   },
+   {
+    "key": "c",
+    "text": "Esta verificação só pode ser feita numa oficina especializada."
+   }
+  ],
+  "image": "data/theory/images/0ba7fa4a5be8f4dc.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "1f9677e38b06",
+  "text": "Os primeiros procedimentos a adoptar, se possível, perante um incêndio em automóvel provocado por um curto-circuito, são:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Desligar o motor e a bateria;"
+   },
+   {
+    "key": "b",
+    "text": "Manter o motor em funcionamento e cobrir a zona de incêndio com pó químico;"
+   },
+   {
+    "key": "c",
+    "text": "Manter o motor em funcionamento e cobrir a zona de incêndio com uma manta."
+   }
+  ],
+  "image": "data/theory/images/0c9e8e61c7543776.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "c4c81298ef5d",
+  "text": "Quando eu piso o pedal da embraiagem:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ligo o movimento das rodas ao movimento do motor."
+   },
+   {
+    "key": "b",
+    "text": "Desligo o movimento das rodas do movimento do motor."
+   },
+   {
+    "key": "c",
+    "text": "Travo o motor."
+   }
+  ],
+  "image": "data/theory/images/0e58fb57c4e24120.jpeg",
+  "topics": [
+   "vehicle_mechanics",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "39da2727be77",
+  "text": "Quem deve avançar em primeiro lugar nesta intersecção?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Eu."
+   },
+   {
+    "key": "b",
+    "text": "Eu, porque o condutor do automóvel ligeiro pretende mudar de direcção."
+   },
+   {
+    "key": "c",
+    "text": "O condutor do automóvel à minha direita."
+   }
+  ],
+  "image": "data/theory/images/112b31270ded2b88.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "2df25f5c080b",
+  "text": "Caso o automóvel incendeie por força de um curto-circuito, deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Desligar o motor e combater o incêndio com água, unicamente;"
+   },
+   {
+    "key": "b",
+    "text": "Manter o motor em funcionamento e combater o incêndio com água;"
+   },
+   {
+    "key": "c",
+    "text": "Desligar a bateria e combater o incêndio com recurso a um extintor apropriado."
+   }
+  ],
+  "image": "data/theory/images/132a3a13a3d40321.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "f548b5e93e90",
+  "text": "Num automóvel, para extinguir um incêndio provocado por um curto- circuito, deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Desligar-se a ignição e utilizar água, unicamente;"
+   },
+   {
+    "key": "b",
+    "text": "Desligar-se a ignição e utilizar um extintor de incêndio;"
+   },
+   {
+    "key": "c",
+    "text": "Desligar-se a ignição e utilizar água com óleo."
+   }
+  ],
+  "image": "data/theory/images/132a3a13a3d40321.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "68118dfc7d45",
+  "text": "O condutor que circula à minha frente procede correctamente?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque dentro das localidades não é obrigatório sinalizar a mudança de direcção."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se a sua intenção for seguir em direcção à EXPO 98."
+   },
+   {
+    "key": "c",
+    "text": "Sim, se a sua intenção for seguir em direcção ao aeroporto."
+   }
+  ],
+  "image": "data/theory/images/188d67d57ef29040.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "e646db40500c",
+  "text": "O manómetro existente no painel de instrumentos de um automóvel, serve para informar o condutor acerca da:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pressão do óleo existente nos canais e tubagens do circuito de lubrificação;"
+   },
+   {
+    "key": "b",
+    "text": "Temperatura do líquido de refrigeração;"
+   },
+   {
+    "key": "c",
+    "text": "Intensidade da corrente eléctrica no respectivo circuito."
+   }
+  ],
+  "image": "data/theory/images/18e56566bafd5527.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "5f312985cc21",
+  "text": "Como confirmação do correcto funcionamento do sistema de carga da bateria, a luz avisadora existente no painel de instrumentos, deve:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Acender-se com o motor em funcionamento e apagar-se ao mesmo tempo se desliga o motor;"
+   },
+   {
+    "key": "b",
+    "text": "Acender-se quando se liga a chave da ignição e o motor entra em funcionamento, apagando-se logo depois;"
+   },
+   {
+    "key": "c",
+    "text": "Manter-se acesa enquanto o veículo estiver parado e apagar-se logo que este se ponha em marcha."
+   }
+  ],
+  "image": "data/theory/images/18e56566bafd5527.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "ede2412a97f2",
+  "text": "Para mudar de direcção à esquerda, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mudar de via de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Ocupar qualquer das vias de trânsito, porque apenas existe um sentido."
+   },
+   {
+    "key": "c",
+    "text": "Manter-me nesta via."
+   }
+  ],
+  "image": "data/theory/images/191abc8a230688d1.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "13d4be8cf034",
+  "text": "Neste local pretendo mudar de direcção à esquerda. O que devo fazer?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Manter o veículo nesta via de trânsito, porque há apenas um sentido."
+   },
+   {
+    "key": "b",
+    "text": "Colocar o veículo em sentido contrário."
+   },
+   {
+    "key": "c",
+    "text": "Passar para a via de trânsito da esquerda."
+   }
+  ],
+  "image": "data/theory/images/191abc8a230688d1.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "7f484e13bf6b",
+  "text": "A existência de uma suspensão em bom estado e bem regulada poderá favorecer:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O aumento das distâncias de manobra."
+   },
+   {
+    "key": "b",
+    "text": "A redução da distância de travagem."
+   },
+   {
+    "key": "c",
+    "text": "A redução da distância de reacção."
+   }
+  ],
+  "image": "data/theory/images/1d653ecaa50fc82e.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "61df0bde39b8",
+  "text": "A pressão do ar dos pneus deve ser verificada quando estão:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Quentes."
+   },
+   {
+    "key": "b",
+    "text": "Frios."
+   }
+  ],
+  "image": "data/theory/images/2868224e7b5dceec.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "b8ad1aeb2160",
+  "text": "A utilização de pneumáticos com pressão superior à recomendada pelo construtor provoca o desgaste prematuro:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Da zona central do piso e diminui a aderência."
+   },
+   {
+    "key": "b",
+    "text": "Das zonas laterais do piso e diminui a aderência."
+   },
+   {
+    "key": "c",
+    "text": "Das zonas laterais do pneu, mas aumenta a aderência."
+   }
+  ],
+  "image": "data/theory/images/2868224e7b5dceec.jpeg",
+  "topics": [
+   "vehicle_mechanics",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "37372e963939",
+  "text": "Neste local devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ceder passagem ao veículo da direita e avançar."
+   },
+   {
+    "key": "b",
+    "text": "Ceder passagem ao veículo da direita e ao veículo da frente."
+   },
+   {
+    "key": "c",
+    "text": "Avançar em primeiro lugar, porque não mudo de direcção."
+   }
+  ],
+  "image": "data/theory/images/287cd0979a1efef8.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "50f022887c70",
+  "text": "Quando devo avançar se pretender mudar de direcção à direita?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Depois da ambulância."
+   },
+   {
+    "key": "b",
+    "text": "Antes da ambulância."
+   },
+   {
+    "key": "c",
+    "text": "Em último lugar."
+   }
+  ],
+  "image": "data/theory/images/2fda1b806af67fe9.png",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "9440a2408a01",
+  "text": "Regra geral, ao mudar de direcção à esquerda, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Dar a esquerda ao centro de intersecção das duas vias."
+   },
+   {
+    "key": "b",
+    "text": "Dar a direita ao centro de intersecção das duas vias."
+   }
+  ],
+  "image": "data/theory/images/31113935dd76e2dd.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "6653692756c7",
+  "text": "Ao pretender mudar de direcção à esquerda, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Manter o veículo o mais à direita possível."
+   },
+   {
+    "key": "b",
+    "text": "Aproximar sempre o veículo do lado esquerdo da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Aproximar o veículo do eixo da faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/31113935dd76e2dd.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "396c406f6d3e",
+  "text": "Pretendo mudar de direcção à esquerda, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Aproximar o veículo do limite esquerdo da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Aproximar o veículo do eixo da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Manter o veículo o mais à direita da via, porque a intensidade de trânsito não justifica a alteração de trajectória."
+   }
+  ],
+  "image": "data/theory/images/31113935dd76e2dd.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "e7b485d21e75",
+  "text": "Neste local:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sou obrigado a mudar de direcção."
+   },
+   {
+    "key": "b",
+    "text": "Devo transitar com precaução."
+   },
+   {
+    "key": "c",
+    "text": "Existem duas vias de trânsito em cada sentido."
+   }
+  ],
+  "image": "data/theory/images/3301956647986486.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "8e1c90667a19",
+  "text": "Pretendo mudar de direcção à direita, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Continuar nesta via de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Sinalizar a manobra e mudar de via de trânsito."
+   },
+   {
+    "key": "c",
+    "text": "Sinalizar a minha intenção, continuando na mesma via de trânsito, porque há apenas um sentido."
+   }
+  ],
+  "image": "data/theory/images/3301956647986486.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "f71365dec4fc",
+  "text": "Para seguir em direcção a Sintra, estou bem colocado?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, pois posso utilizar qualquer via de trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Sim, desde que mude sem quaisquer precauções para a via de trânsito mais à direita."
+   },
+   {
+    "key": "c",
+    "text": "Não, pois deveria circular na via de trânsito mais à direita."
+   }
+  ],
+  "image": "data/theory/images/351559f9fbe69fc8.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "e2231e2526ad",
+  "text": "Alinhar a direcção significa:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Anular todas as folgas da direcção;"
+   },
+   {
+    "key": "b",
+    "text": "Regular as folgas da caixa de direcção;"
+   },
+   {
+    "key": "c",
+    "text": "Afinar a convergência ou divergência das rodas direccionais."
+   }
+  ],
+  "image": "data/theory/images/3852e69e8a6bb125.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "424c447aee55",
+  "text": "Posso utilizar a via de trânsito à minha direita para mudar de direcção à direita?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, posso utilizar a via de trânsito apenas para mudar de direcção à esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Sim."
+   },
+   {
+    "key": "c",
+    "text": "Não, em circunstância alguma."
+   }
+  ],
+  "image": "data/theory/images/39c7cb7a03ddbaf2.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "8d272f813baa",
+  "text": "Pretendo seguir a direcção «aeroporto». Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Manter-me na via de trânsito da direita."
+   },
+   {
+    "key": "b",
+    "text": "Passar para a via de trânsito da esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Passar a transitar entre as vias de trânsito da esquerda e da direita."
+   }
+  ],
+  "image": "data/theory/images/39d0a50977146e2c.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "044226c4214e",
+  "text": "O conta-rotações está presente:",
+  "options": [
+   {
+    "key": "a",
+    "text": "No volante do motor."
+   },
+   {
+    "key": "b",
+    "text": "No velocímetro, sendo um componente importante deste."
+   },
+   {
+    "key": "c",
+    "text": "No painel de instrumentos."
+   }
+  ],
+  "image": "data/theory/images/3bb4a83f12de14e6.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "ca48d919a4f9",
+  "text": "Nesta situação devo evitar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Utilizar o travão de serviço."
+   },
+   {
+    "key": "b",
+    "text": "Utilizar o motor como auxiliar de travagem."
+   },
+   {
+    "key": "c",
+    "text": "Fazer travagens bruscas."
+   }
+  ],
+  "image": "data/theory/images/3eff9337a212ed84.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "11d04f9fb687",
+  "text": "Encontro-me correctamente posicionado para mudar de direcção para a esquerda?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não, porque estou proibido de mudar de direcção para a esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Sim, é esta a via de trânsito que devo utilizar para realizar a manobra."
+   }
+  ],
+  "image": "data/theory/images/3f983634aff6d0c4.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "ccdb95e9d5ba",
+  "text": "Neste local posso:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mudar de direcção ou inverter o sentido de marcha."
+   },
+   {
+    "key": "b",
+    "text": "Mudar de direcção à esquerda."
+   }
+  ],
+  "image": "data/theory/images/3f983634aff6d0c4.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "5386327c46c8",
+  "text": "Círculo junto ao eixo da faixa de rodagem. Comporto-me correctamente, porque pretendo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mudar de direcção para a esquerda."
+   },
+   {
+    "key": "b",
+    "text": "Mudar de direcção para a direita."
+   }
+  ],
+  "image": "data/theory/images/40151453561e3bd2.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "7ea83c58e98a",
+  "text": "Encontro-me correctamente posicionado na via?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, porque a via é larga e não há trânsito."
+   },
+   {
+    "key": "b",
+    "text": "Sim, caso pretenda mudar de direcção à esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Sim, caso pretenda mudar de direcção à direita."
+   }
+  ],
+  "image": "data/theory/images/40151453561e3bd2.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "4212e0c21f81",
+  "text": "Qual o primeiro procedimento a adoptar pelo condutor, perante a deflagração de incêndio ainda que de reduzidas dimensões, num automóvel a gasolina?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Tentar extinguir o incêndio com água;"
+   },
+   {
+    "key": "b",
+    "text": "Desligar a chave de ignição e, abandonar o veículo, afastando-se, pois pode existir perigo de explosão."
+   },
+   {
+    "key": "c",
+    "text": "Acelerar o motor, na tentativa de queimar, o mais rapidamente possível, todo o combustível."
+   }
+  ],
+  "image": "data/theory/images/411e25616b95694f.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "d8b1c237b427",
+  "text": "Qual a ordem correcta dos tempos no motor ciclo otto ou de explosão?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Escape - Admissão - Explosão - Compressão;"
+   },
+   {
+    "key": "b",
+    "text": "Admissão - Compressão - Escape - Explosão;"
+   },
+   {
+    "key": "c",
+    "text": "Admissão - Compressão - Explosão - Escape."
+   }
+  ],
+  "image": "data/theory/images/411e25616b95694f.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "da64966b5f33",
+  "text": "Quando salta a faísca nos pólos das velas dum motor ciclo otto, qual é a situação das válvulas de escape e de admissão:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ambas abertas;"
+   },
+   {
+    "key": "b",
+    "text": "A de escape começa a abrir e a de admissão está fechada;"
+   },
+   {
+    "key": "c",
+    "text": "Ambas fechadas."
+   }
+  ],
+  "image": "data/theory/images/411e25616b95694f.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "9e86ccdc2f52",
+  "text": "Uma avaria no sistema de travagem do tipo hidráulico, pode ter como causa:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Desalinhamento da suspensão;"
+   },
+   {
+    "key": "b",
+    "text": "Amortecedores descarregados;"
+   },
+   {
+    "key": "c",
+    "text": "Fuga de óleo pela bomba central."
+   }
+  ],
+  "image": "data/theory/images/411e25616b95694f.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "3b3ce1ad95eb",
+  "text": "O veículo reprovado em inspecção periódica obrigatória por força de uma deficiência do tipo 2, no sistema de direcção, pode transportar passageiros?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim;"
+   },
+   {
+    "key": "b",
+    "text": "Não;"
+   },
+   {
+    "key": "c",
+    "text": "Sim, já que a direcção não afecta o conforto dos passageiros."
+   }
+  ],
+  "image": "data/theory/images/42221948599003be.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "ff236db89645",
+  "text": "Quem deve avançar em primeiro lugar nesta situação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O condutor do automóvel ligeiro."
+   },
+   {
+    "key": "b",
+    "text": "O condutor do automóvel ligeiro, apenas porque muda de direcção."
+   },
+   {
+    "key": "c",
+    "text": "Eu."
+   }
+  ],
+  "image": "data/theory/images/42634315d372e585.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "c211b410681f",
+  "text": "Nesta situação posso avançar em simultâneo com o automóvel ligeiro?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque o automóvel ligeiro muda de direcção."
+   },
+   {
+    "key": "c",
+    "text": "Sim, mas apenas porque conduzo um veículo da mesma categoria."
+   }
+  ],
+  "image": "data/theory/images/42bcc3f70e02222b.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "50ba33a192ad",
+  "text": "Verificando-se a libertação abundante de gases de escape de cor azulada, bem como a necessidade de acrescentar óleo no motor, deve concluir-se que:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O óleo utilizado é pouco fluido;"
+   },
+   {
+    "key": "b",
+    "text": "Caso se trate dum motor turbo-diesel, é perfeitamente normal;"
+   },
+   {
+    "key": "c",
+    "text": "Os segmentos ou as paredes dos cilindros estão bastante desgastados."
+   }
+  ],
+  "image": "data/theory/images/4371e4d60c7ec495.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "13ebe72ff614",
+  "text": "O condutor que circula à minha frente, pretende mudar de direcção à direita. Procede correctamente:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Se aproximar o veículo do eixo da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Se aproximar o veículo do limite esquerdo da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Se aproximar o veículo do lado direito da faixa de rodagem."
+   }
+  ],
+  "image": "data/theory/images/46e4a6b2965c30a4.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "bb75beca92a7",
+  "text": "É possível a regulação ou afinação do ângulo do pedal de comando do travão traseiro quando este é de tambor?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Não."
+   },
+   {
+    "key": "b",
+    "text": "Sim."
+   }
+  ],
+  "image": "data/theory/images/4a2a180837948545.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "53b805dafd6e",
+  "text": "Posso transpor as aberturas existentes nos separadores de trânsito?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, mas apenas para inverter o sentido de marcha."
+   },
+   {
+    "key": "b",
+    "text": "Sim, mas apenas para mudar de direcção à esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Não, em circunstância alguma."
+   }
+  ],
+  "image": "data/theory/images/4ba96772645e998c.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "ac857fad0081",
+  "text": "A falta súbita de travões num sistema de travagem do tipo hidráulico, pode dever-se a:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Molas das maxilas pasmadas;"
+   },
+   {
+    "key": "b",
+    "text": "Calços de travão gastos;"
+   },
+   {
+    "key": "c",
+    "text": "Fuga na tubagem do sistema."
+   }
+  ],
+  "image": "data/theory/images/4c05ded1aad9fe35.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "50ff26cdf523",
+  "text": "Normalmente, uma travagem deficiente, com fuga de ar quando o pedal do travão é pressionado, terá como causa directa:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Uma fuga de ar na válvula dupla do travão;"
+   },
+   {
+    "key": "b",
+    "text": "Uma folga excessiva nas maxilas de travão;"
+   },
+   {
+    "key": "c",
+    "text": "O entupimento da janela de escape do servo-freio."
+   }
+  ],
+  "image": "data/theory/images/4c05ded1aad9fe35.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "a6bbc0ad38d8",
+  "text": "Os ciclistas à minha frente entraram numa via em que o trânsito é proibido a todos os veículos de duas rodas com motor.",
+  "options": [
+   {
+    "key": "a",
+    "text": "A afirmação é verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "A afirmação é falsa."
+   }
+  ],
+  "image": "data/theory/images/4e6c399f69e4a56b.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "bf5f62fa9e9c",
+  "text": "No motor eléctrico, a atracção e repulsão entre campos magnéticos criadas nas bobines indutoras e induzidas, faz:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Girar o induzido;"
+   },
+   {
+    "key": "b",
+    "text": "Girar as bobines indutoras;"
+   },
+   {
+    "key": "c",
+    "text": "Girar as escovas."
+   }
+  ],
+  "image": "data/theory/images/4ed04a8fdb4ffdc4.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "6a7184ab2d23",
+  "text": "Quem deve avançar em primeiro lugar, nesta intersecção?",
+  "options": [
+   {
+    "key": "a",
+    "text": "O veículo que se apresenta à minha direita."
+   },
+   {
+    "key": "b",
+    "text": "Eu, porque o outro condutor pretende mudar de direcção."
+   },
+   {
+    "key": "c",
+    "text": "Eu, porque circulo na estrada principal."
+   }
+  ],
+  "image": "data/theory/images/500885c8e7d1d2e0.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "8b65b7447224",
+  "text": "Neste local, se tiver uma avaria no meu veículo terei de o imobilizar e sinalizar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "O mais à esquerda possível."
+   },
+   {
+    "key": "b",
+    "text": "No eixo da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "O mais à direita possível."
+   }
+  ],
+  "image": "data/theory/images/50b7384eaedf5ffe.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "22ac2c25bd96",
+  "text": "Para se dar a combustão no motor é essencial a presença de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Dióxido de carbono."
+   },
+   {
+    "key": "b",
+    "text": "Oxigénio."
+   },
+   {
+    "key": "c",
+    "text": "Chumbo."
+   }
+  ],
+  "image": "data/theory/images/517e6dd09caad549.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "cb8e0e1a4494",
+  "text": "Os automóveis podem circular sem dispositivo destinado a tornar silencioso o motor?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, se estiverem equipados com motor diesel."
+   },
+   {
+    "key": "b",
+    "text": "Sim, se forem ligeiros e não transitarem dentro das localidades."
+   },
+   {
+    "key": "c",
+    "text": "Não, não podem."
+   }
+  ],
+  "image": "data/theory/images/517e6dd09caad549.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "ed3595cd7cbc",
+  "text": "Nesta situação devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Buzinar, para advertir o condutor da frente que a luz se encontra verde."
+   },
+   {
+    "key": "b",
+    "text": "Avançar, logo que possível."
+   },
+   {
+    "key": "c",
+    "text": "Seguir em frente, visto não poder mudar de direcção para a esquerda."
+   }
+  ],
+  "image": "data/theory/images/5221513c3232f50d.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "691fd7854e03",
+  "text": "Pretendo seguir em direcção à IC2, utilizo a via de trânsito adequada?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/525cf855519f02bb.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "6869b7a36294",
+  "text": "Nesta situação, para seguir em direcção à IC2, posso utilizar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Indistintamente a via em que circulo ou outra mais à direita."
+   },
+   {
+    "key": "b",
+    "text": "A via mais à direita."
+   },
+   {
+    "key": "c",
+    "text": "A via mais à esquerda."
+   }
+  ],
+  "image": "data/theory/images/525cf855519f02bb.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "08121529d435",
+  "text": "Para seguir em direcção à A3, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Manter-me na via de trânsito em que circulo."
+   },
+   {
+    "key": "b",
+    "text": "Passar progressivamente para a via de trânsito mais à esquerda."
+   },
+   {
+    "key": "c",
+    "text": "Passar progressivamente para a via de trânsito mais à direita."
+   }
+  ],
+  "image": "data/theory/images/525cf855519f02bb.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "e7efaf7a2377",
+  "text": "Para seguir em direcção à N1, devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Manter-me na via de trânsito em que circulo."
+   },
+   {
+    "key": "b",
+    "text": "Passar para a via de trânsito à minha direita e prosseguir."
+   },
+   {
+    "key": "c",
+    "text": "Passar progressivamente para a via de trânsito mais à direita."
+   }
+  ],
+  "image": "data/theory/images/525cf855519f02bb.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "bb61d1507bb9",
+  "text": "As vantagens da utilização dos actuais motores eléctricos a nível rodoviário, são:",
+  "options": [
+   {
+    "key": "a",
+    "text": "A menor poluição atmosférica e sonora;"
+   },
+   {
+    "key": "b",
+    "text": "A simplicidade no abastecimento e a maior autonomia em relação aos demais motores;"
+   },
+   {
+    "key": "c",
+    "text": "A maior capacidade de carga e a maior autonomia em relação aos demais motores."
+   }
+  ],
+  "image": "data/theory/images/53c08b5830fa35ab.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "5a4f754d3bef",
+  "text": "A pressão dos pneus deve ser:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Igual para todos os veículos."
+   },
+   {
+    "key": "b",
+    "text": "Aquela que o fabricante indicar."
+   },
+   {
+    "key": "c",
+    "text": "Aquela que o condutor achar mais adequada."
+   }
+  ],
+  "image": "data/theory/images/544262a3e2a5aaff.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "0e17af68e3ae",
+  "text": "A pressão dos pneus deve ser verificada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Regularmente."
+   },
+   {
+    "key": "b",
+    "text": "Durante a viagem."
+   },
+   {
+    "key": "c",
+    "text": "Depois de uma viagem, imediatamente após a imobilização do veículo."
+   }
+  ],
+  "image": "data/theory/images/544262a3e2a5aaff.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "81417604040d",
+  "text": "A pressão dos pneus deve ser verificada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas quando o veículo é sujeito à inspecção periódica."
+   },
+   {
+    "key": "b",
+    "text": "Apenas quando o condutor pretende fazer uma grande viagem."
+   },
+   {
+    "key": "c",
+    "text": "Regularmente."
+   }
+  ],
+  "image": "data/theory/images/544262a3e2a5aaff.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "b9e532caf073",
+  "text": "A mudança de direcção para a direita, deve ser realizada:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Pelo lado esquerdo da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "No trajecto mais curto, junto ao limite direito da faixa de rodagem."
+   },
+   {
+    "key": "c",
+    "text": "Pelo lado direito da faixa de rodagem, independentemente do trajecto."
+   }
+  ],
+  "image": "data/theory/images/54769212cd305139.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "f94da65360f8",
+  "text": "Regra geral, a verificação do nível de óleo deve ser feita:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Antes de iniciar a marcha, com o motor a trabalhar."
+   },
+   {
+    "key": "b",
+    "text": "Antes de iniciar a marcha, com o motor a frio."
+   },
+   {
+    "key": "c",
+    "text": "No final de cada viagem, com o motor ainda quente."
+   }
+  ],
+  "image": "data/theory/images/5605c96e023b6571.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "de0c9a27b65a",
+  "text": "A verificação do nível do óleo deve ser feita:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Apenas quando pretendo fazer uma viagem grande."
+   },
+   {
+    "key": "b",
+    "text": "Regularmente com o motor a frio."
+   },
+   {
+    "key": "c",
+    "text": "Regularmente com o motor a quente."
+   }
+  ],
+  "image": "data/theory/images/5605c96e023b6571.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "b5009f25595e",
+  "text": "A verificação do nível do óleo pode ser feita pelo condutor?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, desde que saiba a forma correcta de o verificar."
+   },
+   {
+    "key": "b",
+    "text": "Não, porque esta verificação só pode ser feita por técnicos especializados."
+   },
+   {
+    "key": "c",
+    "text": "Sim, desde que mantenha o motor do veículo a trabalhar."
+   }
+  ],
+  "image": "data/theory/images/5605c96e023b6571.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "8cdd35f872a1",
+  "text": "A aquaplanagem, regra geral, é provocada por:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Água."
+   },
+   {
+    "key": "b",
+    "text": "Óleo na estrada."
+   },
+   {
+    "key": "c",
+    "text": "Qualquer substância que se encontre entre o pneu e o piso."
+   }
+  ],
+  "image": "data/theory/images/5902e2be50fb9cda.jpeg",
+  "topics": [
+   "vehicle_mechanics",
+   "defensive_driving"
+  ]
+ },
+ {
+  "id": "6db368dc6266",
+  "text": "O facto de, com frequência, subir os passeios com o automóvel, pode originar:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Danos na direcção e na injecção;"
+   },
+   {
+    "key": "b",
+    "text": "Perda de pressão dos pneus e danos nos apoios do motor;"
+   },
+   {
+    "key": "c",
+    "text": "Danos nos pneus e no sistema de suspensão."
+   }
+  ],
+  "image": "data/theory/images/5b22b9f29ac2e764.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "2e36a53a2ed2",
+  "text": "Os pneus de um automóvel ligeiro de passageiros podem danificar-se seriamente, quando:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Circulam com pressão ligeiramente superior à indicada;"
+   },
+   {
+    "key": "b",
+    "text": "Passam por buracos e sobem passeios;"
+   },
+   {
+    "key": "c",
+    "text": "Transitam em estradas com areia."
+   }
+  ],
+  "image": "data/theory/images/5b22b9f29ac2e764.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "81f6fe2979ee",
+  "text": "Num sistema de injecção convencional, qual a função do tubo de retorno dos injectores?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Dar vazão ao gasóleo sobrante e acumulado à retaguarda das agulhas dos injectores;"
+   },
+   {
+    "key": "b",
+    "text": "Realizar a purga, mantendo o sistema com a devida pressão;"
+   },
+   {
+    "key": "c",
+    "text": "Aumentar a pressão em todo o sistema de alimentação."
+   }
+  ],
+  "image": "data/theory/images/5c59f7072e09e52c.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "c28df2564167",
+  "text": "Após a lavagem do veículo, o condutor deve adoptar algum cuidado especial?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim, verificar se chegou algum tipo de gordura aos calços dos travões;"
+   },
+   {
+    "key": "b",
+    "text": "Não, já que da lavagem do veículo nunca advém qualquer inconveniente;"
+   },
+   {
+    "key": "c",
+    "text": "Sim, verificar se não se infiltrou água no cárter."
+   }
+  ],
+  "image": "data/theory/images/5e51d92d54b15284.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "96b35eda833c",
+  "text": "Os catalisadores, são dispositivos que têm como função:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Diminuir os ruídos de escape."
+   },
+   {
+    "key": "b",
+    "text": "Diminuir o consumo de combustível."
+   },
+   {
+    "key": "c",
+    "text": "Diminuir a emissão de poluentes atmosféricos."
+   }
+  ],
+  "image": "data/theory/images/63f71502dcaaf5e2.jpeg",
+  "topics": [
+   "vehicle_mechanics",
+   "eco_driving"
+  ]
+ },
+ {
+  "id": "eb620955f0fc",
+  "text": "O condutor contribui para uma maior protecção do ambiente:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Praticando uma condução económica."
+   },
+   {
+    "key": "b",
+    "text": "Fazendo acelerações bruscas."
+   },
+   {
+    "key": "c",
+    "text": "Utilizando exageradamente os travões."
+   }
+  ],
+  "image": "data/theory/images/63f71502dcaaf5e2.jpeg",
+  "topics": [
+   "vehicle_mechanics",
+   "eco_driving"
+  ]
+ },
+ {
+  "id": "796df4a0c6a6",
+  "text": "À distância de 300 metros vou encontrar um posto de abastecimento de combustível onde poderei abastecer o meu automóvel com GPL. A afirmação é:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Verdadeira."
+   },
+   {
+    "key": "b",
+    "text": "Falsa."
+   }
+  ],
+  "image": "data/theory/images/66c269a2282b5fa5.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "40ce47cfb622",
+  "text": "A mola existente nas maxilas dos travões tem a função de:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Afastar do tambor as maxilas e os respectivos calços;"
+   },
+   {
+    "key": "b",
+    "text": "Pressionar as maxilas e os respectivos calços contra o tambor;"
+   },
+   {
+    "key": "c",
+    "text": "Controlar a força da travagem na sua fase inicial."
+   }
+  ],
+  "image": "data/theory/images/6777812e8394d33a.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "3797fb616e05",
+  "text": "Se ao destravar, os calços continuarem encostados aos tambores, a causa pode ser:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Calços gastos;"
+   },
+   {
+    "key": "b",
+    "text": "Molas de retorno das maxilas fracas;"
+   },
+   {
+    "key": "c",
+    "text": "Fugas na bomba dos travões."
+   }
+  ],
+  "image": "data/theory/images/6777812e8394d33a.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "f8b9ffa19764",
+  "text": "Pretendo mudar de direcção à direita na próxima intersecção. Devo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ocupar a via de trânsito mais à direita."
+   },
+   {
+    "key": "b",
+    "text": "Desistir da manobra, porque não é permitida."
+   },
+   {
+    "key": "c",
+    "text": "Manter o veículo na via de trânsito da esquerda, onde já me encontro."
+   }
+  ],
+  "image": "data/theory/images/6929ac7804cb49ab.png",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "33f09017aba5",
+  "text": "No local em que me encontro não é permitido:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Mudar de direcção na próxima intersecção."
+   },
+   {
+    "key": "b",
+    "text": "Inverter o sentido de marcha."
+   },
+   {
+    "key": "c",
+    "text": "Seguir em frente."
+   }
+  ],
+  "image": "data/theory/images/6929ac7804cb49ab.png",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "d9c881a8150e",
+  "text": "Na próxima intersecção vou mudar de direcção à direita. Ao executar a manobra devo fazê-lo:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Ocupando o eixo da faixa de rodagem."
+   },
+   {
+    "key": "b",
+    "text": "Rapidamente."
+   },
+   {
+    "key": "c",
+    "text": "Sinalizando e mudando, em segurança, para a via de trânsito mais à direita."
+   }
+  ],
+  "image": "data/theory/images/6929ac7804cb49ab.png",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "408cce12596a",
+  "text": "Pretendo mudar de direcção para a direita. Devo passar a placa triangular:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Indistintamente por qualquer dos lados."
+   },
+   {
+    "key": "b",
+    "text": "De modo a que fique à minha direita."
+   },
+   {
+    "key": "c",
+    "text": "De modo a que fique à minha esquerda."
+   }
+  ],
+  "image": "data/theory/images/6b14e8fe81e19af4.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "25357d6fc0b2",
+  "text": "A via pública destina-se exclusivamente ao trânsito de veículos a motor. Concorda com esta afirmação?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Sim."
+   },
+   {
+    "key": "b",
+    "text": "Sim, excepto nas vias fora das localidades."
+   },
+   {
+    "key": "c",
+    "text": "Não."
+   }
+  ],
+  "image": "data/theory/images/6b800202b0ff3a0e.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "39d2631be889",
+  "text": "Ao automóvel que se apresente em inspecção periódica obrigatória impossibilitado de manter a pressão correcta do ar nos pneus:",
+  "options": [
+   {
+    "key": "a",
+    "text": "É atribuída uma deficiência do tipo 2"
+   },
+   {
+    "key": "b",
+    "text": "É atribuída uma deficiência do tipo 1;"
+   },
+   {
+    "key": "c",
+    "text": "É atribuída uma deficiência do tipo 3."
+   }
+  ],
+  "image": "data/theory/images/6dba6dfccac40905.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "78414522781b",
+  "text": "Quando o sol está muito forte o indicador de mudança de direcção pode não ser suficientemente visível. O que se deve fazer?",
+  "options": [
+   {
+    "key": "a",
+    "text": "Travar ligeiramente para accionar a luz de travagem."
+   },
+   {
+    "key": "b",
+    "text": "Assinalar também com o braço."
+   },
+   {
+    "key": "c",
+    "text": "Mudar de direcção rapidamente."
+   }
+  ],
+  "image": "data/theory/images/6ed0aa223def62b9.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ },
+ {
+  "id": "1812988232ba",
+  "text": "O mecanismo de servo-freio por depressão que equipa os automóveis, permite:",
+  "options": [
+   {
+    "key": "a",
+    "text": "Efectuar o controle e repartição da travagem pelas rodas do veículo;"
+   },
+   {
+    "key": "b",
+    "text": "Reduzir o esforço físico do condutor, conferindo maior sensibilidade à travagem;"
+   },
+   {
+    "key": "c",
+    "text": "Repartir a travagem pelas rodas do veículo, bem como imobilizá-lo em caso de fuga de fluído dos travões."
+   }
+  ],
+  "image": "data/theory/images/6f089dac84683cb5.jpeg",
+  "topics": [
+   "vehicle_mechanics"
+  ]
+ }
+]

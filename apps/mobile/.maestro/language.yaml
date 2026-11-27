@@ -1,0 +1,44 @@
+# Switch the whole app to English from the profile and back to Portuguese.
+appId: pt.pendura.app
+---
+- launchApp
+- extendedWaitUntil:
+    visible: { id: "tab-index" }
+    timeout: 15000
+- tapOn: { id: "tab-index" }
+- tapOn: { id: "tab-index" }
+- waitForAnimationToEnd
+- tapOn: { id: "open-profile" }
+- scrollUntilVisible:
+    element: { id: "profile-language" }
+    direction: DOWN
+- tapOn: { id: "profile-language" }
+- tapOn: { id: "language-en" }
+- assertVisible: "Language, English"
+- takeScreenshot: 50-profile-en
+- swipe:
+    start: "2%,50%"
+    end: "85%,50%"
+- waitForAnimationToEnd
+- tapOn: { id: "tab-index" }
+- assertVisible: "Today's session"
+- takeScreenshot: 51-home-en
+- tapOn: { id: "tab-plan" }
+- assertVisible: ".*Getting to know the car.*"
+- takeScreenshot: 52-plan-en
+- tapOn: { id: "tab-map" }
+- tapOn: { id: "point-p1" }
+- assertVisible: "Multi-lane roundabout"
+- takeScreenshot: 53-point-en
+- swipe:
+    direction: DOWN
+- tapOn: { id: "tab-index" }
+- tapOn: { id: "tab-index" }
+- waitForAnimationToEnd
+- tapOn: { id: "open-profile" }
+- scrollUntilVisible:
+    element: { id: "profile-language" }
+    direction: DOWN
+- tapOn: { id: "profile-language" }
+- tapOn: { id: "language-pt-PT" }
+- assertVisible: "Idioma, Português"

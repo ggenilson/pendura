@@ -1,0 +1,602 @@
+{
+ "0d99437b502a": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O telefone SOS serve para pedir auxílio em caso de acidente ou avaria.",
+  "legal_reference": null
+ },
+ "4ce161203d56": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Purgar os travões é retirar o ar das tubagens do circuito hidráulico.",
+  "legal_reference": null
+ },
+ "694e24c1782d": {
+  "answer": "c",
+  "confidence": 0.6,
+  "explanation": "Com o veículo parado, o veio de transmissão só roda se estiver engrenada uma mudança com a embraiagem solta.",
+  "legal_reference": null
+ },
+ "d8ce2ec43434": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "O sinal indica obrigação de seguir para a direita, pelo que a manobra é permitida.",
+  "legal_reference": "RST art. 21.º"
+ },
+ "4cfc1f3b5d61": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "A seta no pavimento indica a mudança de direcção à esquerda a partir desta via.",
+  "legal_reference": "RST, marca M15"
+ },
+ "04137c1ad717": {
+  "answer": "c",
+  "confidence": 0.55,
+  "explanation": "A seta de selecção indica que, a partir desta via, se deve mudar de direcção.",
+  "legal_reference": "RST, marca M15"
+ },
+ "66f50166abbc": {
+  "answer": "c",
+  "confidence": 0.55,
+  "explanation": "Quem muda de direcção à esquerda deve ceder a quem segue em frente ou vem da direita, avançando em último lugar.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "b3b546425e57": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "A indicação A1 Norte está sinalizada sobre a via da esquerda, pelo que se deve mudar para essa via, sinalizando.",
+  "legal_reference": "CE art. 21.º"
+ },
+ "4706ff3296d1": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A pressão verifica-se com os pneus frios, pois o calor aumenta a pressão.",
+  "legal_reference": null
+ },
+ "95fea95678ce": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "A pressão insuficiente aumenta a deformação e o desgaste do pneu, tal como o excesso.",
+  "legal_reference": null
+ },
+ "1e7f6041ca1f": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Nos pneus sem câmara de ar a válvula fixa-se na jante.",
+  "legal_reference": null
+ },
+ "749cbe197c8c": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "No Verão o asfalto quente e a temperatura elevada aumentam o desgaste dos pneus.",
+  "legal_reference": null
+ },
+ "5e6145ac57dc": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Pressão em excesso faz abaular o pneu e desgasta a zona central do piso.",
+  "legal_reference": null
+ },
+ "4712b6243cb3": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Cassado o título, não pode ser concedido novo título de condução antes de decorridos dois anos.",
+  "legal_reference": "CE art. 148.º, n.º 11"
+ },
+ "a93b61d19e5e": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O óleo deve estar no nível recomendado pelo fabricante, entre o mínimo e o máximo.",
+  "legal_reference": null
+ },
+ "c42c3c49bf40": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "A seta no pavimento desta via indica seguir em frente, pelo que não se pode virar à direita.",
+  "legal_reference": "RST, marca M15"
+ },
+ "668d7b902fd0": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A direcção assistida só actua com o motor em funcionamento.",
+  "legal_reference": null
+ },
+ "7c351807821d": {
+  "answer": "c",
+  "confidence": 0.5,
+  "explanation": "A linha contínua não pode ser pisada nem transposta, nem para mudar de direcção.",
+  "legal_reference": "RST, marca M1"
+ },
+ "ffff9bbf9602": {
+  "answer": "c",
+  "confidence": 0.5,
+  "explanation": "A linha longitudinal contínua não pode ser pisada nem transposta.",
+  "legal_reference": "RST, marca M1"
+ },
+ "3c3c7796815c": {
+  "answer": "b",
+  "confidence": 0.4,
+  "explanation": "[verificar] O sinal existente proíbe a manobra à esquerda, restando a direita.",
+  "legal_reference": "RST art. 21.º"
+ },
+ "1b85f0e31ecf": {
+  "answer": "c",
+  "confidence": 0.5,
+  "explanation": "O valor habitual admitido para o eixo motor ronda as 12 toneladas.",
+  "legal_reference": null
+ },
+ "db07436bf99e": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Ao pisar a embraiagem interrompe-se a ligação entre o motor e as rodas.",
+  "legal_reference": null
+ },
+ "b5dffbeffe63": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "O painel indica Sintra para a direita, pelo que é preciso mudar de via.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "faf9714610a1": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O condutor deve verificar regularmente os níveis do óleo e do líquido de refrigeração.",
+  "legal_reference": null
+ },
+ "34e756c730a3": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Em piso com neve ou gelo deve travar-se com o motor, evitando bloquear as rodas.",
+  "legal_reference": null
+ },
+ "b3b9fa0d6e47": {
+  "answer": "c",
+  "confidence": 0.65,
+  "explanation": "O painel da esquerda indica Aeroporto, pelo que se utiliza a via mais à esquerda.",
+  "legal_reference": null
+ },
+ "842b78d1a6ab": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "A indicação Estação do Oriente (Expo 98) está sobre as vias da direita.",
+  "legal_reference": null
+ },
+ "843461b812dd": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A embraiagem não patina devido à pressão das molas, que gera atrito entre os discos.",
+  "legal_reference": null
+ },
+ "eb5dbdb03f40": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "As escovas dos motores de arranque são de liga de grafite com cobre.",
+  "legal_reference": null
+ },
+ "fb4e7c2602e5": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "Deve aproximar-se, o mais possível, do limite esquerdo ou do eixo da faixa de rodagem.",
+  "legal_reference": "CE art. 44.º, n.º 1"
+ },
+ "c66c500ad166": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "A direcção assistida reduz o esforço no volante, aumentando o conforto.",
+  "legal_reference": null
+ },
+ "bf765889b870": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "O veículo da frente sinaliza com o pisca, preparando uma mudança de direcção.",
+  "legal_reference": "CE art. 21.º"
+ },
+ "61842baeea1d": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "A seta de selecção para a esquerda indica que a via adequada é a da esquerda.",
+  "legal_reference": "CE art. 44.º"
+ },
+ "c4d9d352e33c": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A luz de lubrificação acesa indica falta de pressão, geralmente por falta de óleo no cárter.",
+  "legal_reference": null
+ },
+ "cb20ea8fc211": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "É obrigatório assinalar sempre a intenção de iniciar ou retomar a marcha.",
+  "legal_reference": "CE art. 21.º, n.º 1"
+ },
+ "5ecd5b47d177": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "O conta-rotações indica as rotações do motor por minuto.",
+  "legal_reference": null
+ },
+ "db251674780d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "O conta-rotações faz parte do painel e indica as rotações por minuto.",
+  "legal_reference": null
+ },
+ "eca31b9c0b95": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Estes amortecedores dão amortecimento uniforme, enérgico e suave.",
+  "legal_reference": null
+ },
+ "14df4cc6a267": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "As folgas detectam-se rodando lentamente o volante para os dois lados.",
+  "legal_reference": null
+ },
+ "ebb838672faf": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "A linha é descontínua, pelo que se pode mudar de via com precauções para seguir em frente.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "b6c2d476c298": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "A seta na via obriga à esquerda, portanto na intersecção deve mudar de direcção para a esquerda.",
+  "legal_reference": "RST, marca M15"
+ },
+ "fef4fac25ae9": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "A seta indica seguir em frente ou virar à direita, não à esquerda.",
+  "legal_reference": "RST, marca M15"
+ },
+ "dc53035de01c": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "O colete retrorreflector torna o condutor visível aos outros em caso de avaria ou acidente.",
+  "legal_reference": "CE art. 88.º"
+ },
+ "df0b2485454f": {
+  "answer": "a",
+  "confidence": 0.45,
+  "explanation": "Com várias vias no mesmo sentido, deve circular-se pela via mais à direita, salvo para ultrapassar ou mudar de direcção.",
+  "legal_reference": "CE art. 13.º, n.º 3"
+ },
+ "aca2e8cf984b": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "É obrigatório assinalar com antecedência a mudança de via, quer para a esquerda quer para a direita.",
+  "legal_reference": "CE art. 21.º, n.º 1"
+ },
+ "3f10da1607fa": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "A via da esquerda é a Via Verde, reservada a aderentes.",
+  "legal_reference": null
+ },
+ "bf7578e0b325": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Deve usar-se o combustível indicado pelo fabricante.",
+  "legal_reference": null
+ },
+ "d33ed037c67d": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Conduzir sem habilitação legal é crime punido com prisão ou multa.",
+  "legal_reference": null
+ },
+ "097ffe5ff1f5": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "O excesso de pressão e os erros de condução podem provocar derrapagem.",
+  "legal_reference": null
+ },
+ "fee1d2a610a0": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Rodas desapertadas, empenadas ou desequilibradas tornam a direcção instável.",
+  "legal_reference": null
+ },
+ "ce215536b4b6": {
+  "answer": "c",
+  "confidence": 0.4,
+  "explanation": "[verificar] Pretendendo seguir em frente pode utilizar-se esta via.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "60583350ed3e": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "A seta indica seguir em frente ou virar à direita.",
+  "legal_reference": "RST, marca M15"
+ },
+ "70b8205a3e20": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "A faixa de rodagem tem um só sentido de trânsito, pelo que não se pode inverter.",
+  "legal_reference": "CE art. 45.º"
+ },
+ "6076317269aa": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "As setas de selecção em vias delimitadas por linhas contínuas obrigam a seguir os sentidos indicados.",
+  "legal_reference": "RST, marca M15"
+ },
+ "1d2f2f388934": {
+  "answer": "b",
+  "confidence": 0.45,
+  "explanation": "Quem pretende a portagem segue em frente; a saída para o estádio exige mudar de direcção.",
+  "legal_reference": null
+ },
+ "34e121213907": {
+  "answer": "b",
+  "confidence": 0.45,
+  "explanation": "Nos motores a dois tempos o óleo vai misturado e projectado nas partes a lubrificar.",
+  "legal_reference": null
+ },
+ "94474c6a5cd9": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A profundidade mínima legal dos sulcos dos pneus é de 1,6 mm.",
+  "legal_reference": null
+ },
+ "cf5d6ae1456d": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Só pode conduzir na via pública quem estiver habilitado para tal.",
+  "legal_reference": null
+ },
+ "43918a04365a": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Pedal esponjoso ou com várias pedaladas indica ar no sistema de travagem.",
+  "legal_reference": null
+ },
+ "c2c5d375a6f8": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O GPS é um útil auxiliar de navegação.",
+  "legal_reference": null
+ },
+ "85a3d90d1363": {
+  "answer": "d",
+  "confidence": 0.9,
+  "explanation": "A luz branca à retaguarda indica marcha-atrás.",
+  "legal_reference": null
+ },
+ "33f5f91e1023": {
+  "answer": "c",
+  "confidence": 0.55,
+  "explanation": "A via à esquerda destina-se a quem vai mudar de direcção à esquerda.",
+  "legal_reference": null
+ },
+ "fe294ae4a48a": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A direcção assistida reduz o esforço do condutor no volante.",
+  "legal_reference": null
+ },
+ "44b469c8cf55": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "O bloqueio de diferencial usa-se em pavimento escorregadio, com pouca aderência.",
+  "legal_reference": null
+ },
+ "1661995d8f94": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Entupimento do radiador impede o arrefecimento, mesmo havendo líquido.",
+  "legal_reference": null
+ },
+ "c720e7f04af2": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Se o motor roda mas não pega, a falha está na ignição ou na alimentação.",
+  "legal_reference": null
+ },
+ "92f34f39886b": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Água no óleo indica fuga na junta da cabeça do motor.",
+  "legal_reference": null
+ },
+ "8e5320b9af99": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O condutor deve verificar periodicamente o nível do líquido dos travões.",
+  "legal_reference": null
+ },
+ "165ad4a4fa41": {
+  "answer": "a",
+  "confidence": 0.35,
+  "explanation": "[verificar] As indicações apontam para a esquerda.",
+  "legal_reference": null
+ },
+ "ac6c71f762c5": {
+  "answer": "c",
+  "confidence": 0.35,
+  "explanation": "[verificar] Pela posição, o automóvel vermelho segue para a esquerda.",
+  "legal_reference": null
+ },
+ "1b1bb6573fa1": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "A porca de afinação regula a tensão da mola e, assim, a pressão de injecção.",
+  "legal_reference": null
+ },
+ "572e27aafc9d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Nos motores diesel só entra ar na admissão.",
+  "legal_reference": null
+ },
+ "e3aaca4b4679": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O Bendix acopla o motor de arranque ao volante do motor.",
+  "legal_reference": null
+ },
+ "d06691a168f4": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "O injector pulveriza o gasóleo na câmara de combustão.",
+  "legal_reference": null
+ },
+ "553bc5afb4e9": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Os lubrificantes sintéticos são os recomendados para motores severos.",
+  "legal_reference": null
+ },
+ "040b2a977ba0": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Pode juntar-se água destilada até cobrir as placas.",
+  "legal_reference": null
+ },
+ "f901fc98930a": {
+  "answer": "c",
+  "confidence": 0.5,
+  "explanation": "A lavagem deve fazer-se com o motor arrefecido.",
+  "legal_reference": null
+ },
+ "1cec6afca66e": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Deve verificar-se periodicamente o nível do electrólito da bateria.",
+  "legal_reference": null
+ },
+ "74e4ef154101": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Sem bomba de água o motor sobreaquece.",
+  "legal_reference": null
+ },
+ "6b7cdda2f0d2": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "O nível do óleo verifica-se periodicamente com a vareta graduada.",
+  "legal_reference": null
+ },
+ "e07268cd69b5": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A capacidade de carga do pneu indica-se pelo índice de carga.",
+  "legal_reference": null
+ },
+ "b95d28852311": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Aplica-se água com sabão na válvula e vê-se se faz bolhas.",
+  "legal_reference": null
+ },
+ "69bb9f4f1f47": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Excesso de pressão desgasta o centro do piso.",
+  "legal_reference": null
+ },
+ "48f16b000db3": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Pressão insuficiente desgasta os bordos laterais.",
+  "legal_reference": null
+ },
+ "819c772aadf9": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Amortecedores com fugas causam desequilíbrio e perda de estabilidade.",
+  "legal_reference": null
+ },
+ "6a32a417902b": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "O GPS indica a distância até à próxima mudança de direcção.",
+  "legal_reference": null
+ },
+ "d36ce43350b1": {
+  "answer": "a",
+  "confidence": 0.6,
+  "explanation": "Quem vira à direita deve ceder passagem ao motociclo que surge pela direita.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "9135adcaad86": {
+  "answer": "b",
+  "confidence": 0.4,
+  "explanation": "Cede-se a quem vem da direita e avança-se depois dele.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "b6e8882299e0": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Em trânsito intenso evita-se mudar de fila sem necessidade de mudar de direcção.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "10dac246e633": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Nas baterias que o permitem adiciona-se água destilada até cobrir as placas.",
+  "legal_reference": null
+ },
+ "83b00c650918": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Deve aproximar-se do eixo da faixa de rodagem.",
+  "legal_reference": "CE art. 44.º, n.º 1"
+ },
+ "1a5029b981b3": {
+  "answer": "c",
+  "confidence": 0.4,
+  "explanation": "Quem muda de direcção cede passagem aos que seguem em frente.",
+  "legal_reference": "CE art. 31.º"
+ },
+ "4d4dd6cc1334": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A vela faz saltar a faísca que inflama a mistura.",
+  "legal_reference": null
+ },
+ "ef39ec768113": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Circular sem seguro é contraordenação grave, com sanção de inibição de conduzir.",
+  "legal_reference": "CE art. 145.º, n.º 2"
+ },
+ "dadbfa258728": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Veículo sem seguro deve ser apreendido.",
+  "legal_reference": "CE art. 162.º"
+ },
+ "0bd03a5cb2e9": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A seta indica seguir em frente ou virar à direita.",
+  "legal_reference": "RST, marca M15"
+ },
+ "65069a5b50f2": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Os motores eléctricos de tracção usam corrente contínua ou alternada.",
+  "legal_reference": null
+ },
+ "1330aa7380e2": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Em caso de avaria deve retirar-se o veículo da faixa de rodagem, se possível.",
+  "legal_reference": null
+ },
+ "31a1b94c67e3": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "A forquilha telescópica faz parte da suspensão.",
+  "legal_reference": null
+ },
+ "1bbe75d9422b": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Correia desapertada impede o alternador de rodar e gerar corrente.",
+  "legal_reference": null
+ }
+}

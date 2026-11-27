@@ -1,0 +1,602 @@
+{
+ "e843969f9d1f": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Quem entra na auto-estrada deve integrar-se sem perigo nem embaraço para quem nela circula, como indica também o sinal de cedência de passagem.",
+  "legal_reference": "CE art. 73.º n.º 2"
+ },
+ "09f9bcc24251": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Ter as duas mãos bem colocadas no volante garante melhor controlo do veículo em qualquer situação e é um princípio permanente de condução segura.",
+  "legal_reference": null
+ },
+ "652f1f4da38e": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "A via à direita que permite entrar na auto-estrada e ganhar velocidade antes de se integrar no trânsito é a via de aceleração.",
+  "legal_reference": null
+ },
+ "ece8da258ab7": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "A via de abrandamento fica à direita e destina-se aos veículos que vão sair da auto-estrada, permitindo reduzir a velocidade sem perturbar o trânsito.",
+  "legal_reference": null
+ },
+ "b2503c3976a6": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Havendo várias vias no mesmo sentido, deve circular-se pela via mais à direita, usando as outras só para ultrapassar ou mudar de direção.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "9917aeb22568": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "Nas auto-estradas não se deve ocupar a berma: deixa-se livre para que o veículo em missão urgente possa passar por ela.",
+  "legal_reference": "CE art. 65.º n.º 3 b)"
+ },
+ "ec60b3ece9e3": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Quem entra na auto-estrada pelo acesso deve regular a velocidade para entrar sem perigo nem embaraço para os veículos que nela circulam.",
+  "legal_reference": "CE art. 73.º n.º 2"
+ },
+ "4066ae2b05c3": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "A ambulância segue em marcha de urgência, com os avisadores ligados, e tem prioridade; por isso é o meu automóvel que deve ceder a passagem.",
+  "legal_reference": "CE art. 65.º n.º 1"
+ },
+ "ea4235697b6a": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "O veículo já segue na via sinalizada para a A1 Norte, por isso basta manter-se nela, sem mudar de via.",
+  "legal_reference": null
+ },
+ "31e50ed35bc7": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Quando a rapidez é importante, o itinerário deve aproveitar as auto-estradas, IP e IC que melhor sirvam o destino.",
+  "legal_reference": null
+ },
+ "50c54b28498c": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Na auto-estrada deve circular-se pela via mais à direita; as outras usam-se para ultrapassar ou mudar de direção.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "630a2bf12e88": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "A posição de marcha faz-se pelo lado direito da faixa de rodagem, também nas auto-estradas.",
+  "legal_reference": "CE art. 13.º"
+ },
+ "2a319837eb3c": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Nas auto-estradas circula-se a velocidades mais elevadas e em zonas expostas, pelo que o vento lateral tem efeitos mais perigosos.",
+  "legal_reference": null
+ },
+ "05245f3884b3": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Os mapas de estradas identificam as estradas pelo seu número (por exemplo A1, IP3, N10).",
+  "legal_reference": null
+ },
+ "d684734522f8": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "O veículo da frente aproxima-se do eixo da via junto a uma interseção, o que indica que vai mudar de direção.",
+  "legal_reference": null
+ },
+ "a4b1d0593392": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "O condutor da frente sinaliza a intenção de ultrapassar, e não se deve iniciar a ultrapassagem quando o veículo da frente já a assinalou.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "f0e07bd1588b": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "A ultrapassagem pela direita só se faz quando o condutor da frente assinala que vai mudar de direção para a esquerda e deixa livre a parte direita da via; neste caso é permitida mesmo na interseção.",
+  "legal_reference": "CE art. 37.º e art. 41.º n.º 4"
+ },
+ "d25426f904a6": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Se o veículo da frente vai mudar de direção para a esquerda, a ultrapassagem faz-se pela direita, o que é permitido mesmo no entroncamento.",
+  "legal_reference": "CE art. 37.º e art. 41.º n.º 4"
+ },
+ "ec22fbcb5b33": {
+  "answer": "c",
+  "confidence": 0.55,
+  "explanation": "Dentro das localidades usa-se a via mais conveniente ao destino; neste troço sem saídas à esquerda, a via da esquerda serve sobretudo para ultrapassar.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "06969ae04eec": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Dentro das localidades deve usar-se a via mais conveniente ao destino, podendo mudar-se de via para ultrapassar.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "3e8107c4555d": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "Fora das localidades é proibido estacionar na faixa de rodagem; a paragem e o estacionamento devem fazer-se fora dela.",
+  "legal_reference": "CE art. 49.º n.º 2"
+ },
+ "1cd5f04b12c0": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "A linha contínua no eixo da via não pode ser pisada nem transposta, por isso a ultrapassagem não é permitida ali, junto a uma passagem de peões.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "7061fcbbdc82": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "É proibido ultrapassar imediatamente antes e nas passagens assinaladas para a travessia de peões.",
+  "legal_reference": "CE art. 41.º n.º 1 d)"
+ },
+ "a56591e7184b": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Imediatamente antes e na passagem para peões a ultrapassagem é sempre proibida, mesmo havendo mais de uma via no mesmo sentido.",
+  "legal_reference": "CE art. 41.º n.º 1 d) e n.º 3"
+ },
+ "4c218ea5380d": {
+  "answer": "c",
+  "confidence": 0.8,
+  "explanation": "A linha longitudinal contínua não pode ser pisada nem transposta; além disso, a via à esquerda tem sinal de sentido proibido.",
+  "legal_reference": "RST art. 60.º, marca M1"
+ },
+ "52cb05f831d7": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Trata-se de uma curva de visibilidade reduzida com linha contínua, onde a ultrapassagem é proibida.",
+  "legal_reference": "CE art. 41.º n.º 1 e)"
+ },
+ "e07903aa8282": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A ultrapassagem é proibida imediatamente antes e nas passagens assinaladas para a travessia de peões e velocípedes.",
+  "legal_reference": "CE art. 41.º n.º 1 d)"
+ },
+ "744aa119282e": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Nos veículos de mercadorias, a carga tem de caber, em comprimento e largura, nos limites da caixa, salvo em condições excecionais fixadas em regulamento.",
+  "legal_reference": "CE art. 56.º n.º 3"
+ },
+ "27bfd1c96acb": {
+  "answer": "b",
+  "confidence": 0.6,
+  "explanation": "Há um veículo à frente e semáforos próximos; não há espaço nem segurança para ultrapassar o velocípede, mantendo a distância lateral de 1,5 m.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "f5262cb08ad3": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Numa curva de visibilidade reduzida com linha contínua no eixo, a ultrapassagem é proibida.",
+  "legal_reference": "CE art. 41.º n.º 1 e)"
+ },
+ "8885d6f21e1d": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Os máximos não podem ser usados quando há risco de encandear o condutor que segue à frente ou em sentido contrário.",
+  "legal_reference": null
+ },
+ "d1c2f7ccbcf4": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Numa zona de estacionamento com taxa, o estacionamento é abusivo quando a taxa não é paga ou já passaram duas horas além do tempo pago.",
+  "legal_reference": "CE art. 163.º n.º 1 c)"
+ },
+ "9f2c5639bb64": {
+  "answer": "c",
+  "confidence": 0.65,
+  "explanation": "O eixo da via tem linha contínua, que não pode ser transposta, por isso a ultrapassagem é proibida nesse local.",
+  "legal_reference": null
+ },
+ "92f26857d6c6": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "Para ultrapassar com segurança é preciso avaliar bem distâncias e velocidades, o que depende da visão em profundidade.",
+  "legal_reference": null
+ },
+ "295c52e9c064": {
+  "answer": "a",
+  "confidence": 0.7,
+  "explanation": "Do meu lado a linha é descontínua, por isso posso usar o lado esquerdo da faixa de rodagem quando necessário para ultrapassar.",
+  "legal_reference": "CE art. 13.º n.º 2"
+ },
+ "bad4ec30d7ce": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "O lado esquerdo da faixa de rodagem só pode ser usado quando necessário para ultrapassar ou mudar de direção.",
+  "legal_reference": "CE art. 13.º n.º 2"
+ },
+ "5cd936edca68": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Com nevoeiro a visibilidade é insuficiente e há uma interseção à frente, por isso a ultrapassagem é proibida.",
+  "legal_reference": "CE art. 41.º n.º 1 c) e f)"
+ },
+ "ecc53c13e7f9": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "A linha contínua não pode ser pisada nem transposta; para entrar na área de serviço deve usar-se o acesso próprio, onde a linha é descontínua.",
+  "legal_reference": null
+ },
+ "c612a1a059d7": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A ultrapassagem faz-se pela esquerda, sejam quais forem as dimensões do veículo.",
+  "legal_reference": "CE art. 36.º"
+ },
+ "a7833290ec0e": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Na disposição da carga deve garantir-se o equilíbrio do veículo, parado ou em marcha.",
+  "legal_reference": "CE art. 56.º n.º 3 a)"
+ },
+ "b9a00a0873b1": {
+  "answer": "b",
+  "confidence": 0.5,
+  "explanation": "O veículo da frente sinaliza para a esquerda e a faixa é estreita, por isso não é seguro ultrapassar nesta situação.",
+  "legal_reference": null
+ },
+ "f2a8c6f2f8d9": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Os veículos de duas rodas também têm de ultrapassar pela esquerda.",
+  "legal_reference": "CE art. 36.º"
+ },
+ "7cd669ddb740": {
+  "answer": "b",
+  "confidence": 0.65,
+  "explanation": "Não há nada que proíba a ultrapassagem neste local; pode ultrapassar-se o velocípede guardando a distância lateral de 1,5 m e abrandando.",
+  "legal_reference": "CE art. 38.º n.º 2 e)"
+ },
+ "81d2c06f22dc": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "É proibido inverter o sentido de marcha nos túneis; a ultrapassagem não é proibida só por se estar num túnel.",
+  "legal_reference": "CE art. 45.º n.º 1 c)"
+ },
+ "c250aee4fae8": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Nos túneis é proibido inverter o sentido de marcha, mas pode ultrapassar-se se não houver outra proibição.",
+  "legal_reference": "CE art. 45.º n.º 1 c)"
+ },
+ "8a99902fda6c": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "O lado esquerdo da faixa de rodagem pode ser usado quando necessário para ultrapassar ou mudar de direção.",
+  "legal_reference": "CE art. 13.º n.º 2"
+ },
+ "b7d272d9e7fd": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Não posso ultrapassar um veículo que já está a ultrapassar outro, e do meu lado a linha é contínua.",
+  "legal_reference": "CE art. 41.º n.º 2"
+ },
+ "3aefe75d31f3": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "O condutor que ultrapassa transpôs a linha contínua do seu lado, o que não é permitido.",
+  "legal_reference": null
+ },
+ "57ffbe01d483": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Na auto-estrada deve circular-se pela via mais à direita; a via da esquerda só se usa para ultrapassar ou mudar de direção.",
+  "legal_reference": "CE art. 13.º n.º 3"
+ },
+ "cc3e501ce846": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Pode usar-se a via da esquerda para ultrapassar, voltando depois à direita.",
+  "legal_reference": "CE art. 13.º n.º 3"
+ },
+ "97a4d57efc50": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A ultrapassagem faz-se pela esquerda, sejam quais forem as dimensões do veículo.",
+  "legal_reference": "CE art. 36.º"
+ },
+ "28fc4c047ea2": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Ao ultrapassar é preciso ter em conta todas as distâncias: à frente, lateral e em relação a quem vem atrás ou em sentido contrário.",
+  "legal_reference": "CE art. 38.º"
+ },
+ "d2508a7ad9e9": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "O sinal mostra que a via mais à direita é um corredor reservado a transportes públicos, por isso, em regra, não se deve circular nela.",
+  "legal_reference": "CE art. 77.º"
+ },
+ "26723eecf361": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "O corredor reservado só pode ser usado na extensão estritamente necessária, por exemplo para mudar de direção no cruzamento mais próximo, quando a sinalização o permita.",
+  "legal_reference": "CE art. 77.º n.º 2"
+ },
+ "f48fb03ad0a1": {
+  "answer": "b",
+  "confidence": 0.7,
+  "explanation": "Há mais de uma via no meu sentido, por isso posso ultrapassar pela esquerda, assinalando a manobra com antecedência.",
+  "legal_reference": "CE art. 21.º e art. 38.º"
+ },
+ "e6614dad1af5": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Sempre que se muda de via de trânsito, a manobra tem de ser assinalada com a necessária antecedência.",
+  "legal_reference": "CE art. 21.º n.º 1"
+ },
+ "27650eef97c9": {
+  "answer": "c",
+  "confidence": 0.75,
+  "explanation": "O camião já está a ultrapassar o trator, e é proibido ultrapassar um veículo que esteja a ultrapassar outro.",
+  "legal_reference": "CE art. 41.º n.º 2"
+ },
+ "38698d6f47a7": {
+  "answer": "c",
+  "confidence": 0.65,
+  "explanation": "Com visibilidade reduzida circula-se com os médios, que são as luzes adequadas para cruzar com o veículo que vem em sentido contrário sem o encandear.",
+  "legal_reference": "CE art. 61.º n.º 1 b)"
+ },
+ "c8d23bb8613e": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Esta curva tem visibilidade reduzida e linha contínua, por isso é proibido ultrapassar.",
+  "legal_reference": "CE art. 41.º n.º 1 e)"
+ },
+ "52edf2a14163": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "Esta curva tem visibilidade reduzida e linha contínua, por isso a ultrapassagem é proibida para todos os veículos.",
+  "legal_reference": "CE art. 41.º n.º 1 e)"
+ },
+ "163a19705fe9": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "A proibição aplica-se às curvas de visibilidade reduzida; nesta, com boa visibilidade e linha descontínua, pode ultrapassar-se se for seguro.",
+  "legal_reference": "CE art. 41.º n.º 1 e)"
+ },
+ "9103a3200e14": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "As luzes de cruzamento (médios) iluminam a via à frente sem encandear os outros utentes.",
+  "legal_reference": "CE art. 60.º e art. 61.º"
+ },
+ "59e61ecbc5c5": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Antes de ultrapassar é preciso ter a certeza de que se pode retomar a direita sem perigo para quem aí circula.",
+  "legal_reference": "CE art. 38.º n.º 2 b)"
+ },
+ "857c6ffa6e7d": {
+  "answer": "c",
+  "confidence": 0.95,
+  "explanation": "Não se pode iniciar a ultrapassagem se o condutor da frente já assinalou que vai ultrapassar um terceiro veículo.",
+  "legal_reference": "CE art. 38.º n.º 2 d)"
+ },
+ "04cd42a91059": {
+  "answer": "a",
+  "confidence": 0.65,
+  "explanation": "A linha é descontínua e a via está livre; a ultrapassagem não é proibida nas pontes, por isso a manobra é correta.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "94be505d81db": {
+  "answer": "b",
+  "confidence": 0.75,
+  "explanation": "Nesta ponte há várias vias no mesmo sentido e nenhuma proibição; pode ultrapassar-se pela esquerda com segurança.",
+  "legal_reference": "CE art. 41.º"
+ },
+ "464c8f5811a2": {
+  "answer": "a",
+  "confidence": 0.85,
+  "explanation": "Em regra a ultrapassagem faz-se pela esquerda; o veículo de mercadorias não vai mudar de direção para a esquerda.",
+  "legal_reference": "CE art. 36.º"
+ },
+ "d019a0e94652": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Ter um veículo lento à frente não torna a ultrapassagem permitida em qualquer caso; é preciso que não haja proibição e que seja segura.",
+  "legal_reference": "CE art. 38.º e art. 41.º"
+ },
+ "6a87d996b2a7": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Havendo mais de uma via no mesmo sentido, quem ultrapassa deve ocupar a via imediatamente à esquerda da do veículo ultrapassado.",
+  "legal_reference": "CE art. 38.º n.º 3"
+ },
+ "4e824a6be791": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Circula-se pela via mais à direita, podendo usar outra se não houver lugar nessa, e também para ultrapassar ou mudar de direção.",
+  "legal_reference": "CE art. 13.º n.º 3"
+ },
+ "c47c6af8b281": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Os velocípedes são instáveis e podem desviar-se de repente, por isso exige-se uma distância lateral mínima de 1,5 m.",
+  "legal_reference": "CE art. 38.º n.º 2 e)"
+ },
+ "f90c2a77d163": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "O ciclista pode ter de alterar a trajetória de repente (buracos, desequilíbrio), por isso é preciso estar atento à sua instabilidade.",
+  "legal_reference": "CE art. 38.º n.º 2 e)"
+ },
+ "4562c398a545": {
+  "answer": "b",
+  "confidence": 0.85,
+  "explanation": "Dentro das localidades deve usar-se a via de trânsito mais conveniente ao destino.",
+  "legal_reference": "CE art. 14.º n.º 2"
+ },
+ "bfc9fc09227e": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A carga deve ser distribuída de forma a garantir o equilíbrio do veículo, parado ou em marcha.",
+  "legal_reference": "CE art. 56.º n.º 3 a)"
+ },
+ "2f2b89f7340f": {
+  "answer": "c",
+  "confidence": 0.85,
+  "explanation": "A linha contínua no eixo da via não pode ser pisada nem transposta.",
+  "legal_reference": "RST art. 60.º, marca M1"
+ },
+ "c5de6225f048": {
+  "answer": "a",
+  "confidence": 0.75,
+  "explanation": "Fora das localidades circula-se pela via mais à direita; a via da esquerda só deve ser usada para ultrapassar ou mudar de direção.",
+  "legal_reference": "CE art. 13.º n.º 3"
+ },
+ "a32e4d2d014c": {
+  "answer": "c",
+  "confidence": 0.7,
+  "explanation": "Havendo duas vias no mesmo sentido, a proibição de ultrapassar em curva não se aplica, desde que não se use a parte da faixa destinada ao sentido oposto.",
+  "legal_reference": "CE art. 41.º n.º 3"
+ },
+ "00ea4c108779": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "Ao ultrapassar um velocípede há que ter em conta todas as distâncias, em especial a distância lateral mínima de 1,5 m.",
+  "legal_reference": "CE art. 38.º n.º 2 e)"
+ },
+ "523a8823a5ef": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "Conduzir bem exige observar o que nos rodeia, recolhendo depressa o maior número de informações úteis.",
+  "legal_reference": null
+ },
+ "29dab0e547a0": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "O motociclo segue na via da esquerda, afastado do veículo que vai à frente na via da direita, posição adequada para o ultrapassar.",
+  "legal_reference": "CE art. 38.º n.º 3"
+ },
+ "c4e909341a70": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Mesmo num veículo de duas rodas, a largura da faixa de rodagem conta: se for insuficiente, a ultrapassagem é proibida.",
+  "legal_reference": "CE art. 41.º n.º 1 g)"
+ },
+ "09cb01ea0fea": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "A linha amarela contínua junto ao limite da faixa de rodagem indica que é proibido parar ou estacionar desse lado.",
+  "legal_reference": "RST art. 62.º, marca M12"
+ },
+ "a4d685d1eef8": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "Há uma passagem para peões logo à frente, e é proibido ultrapassar imediatamente antes e na passagem.",
+  "legal_reference": "CE art. 41.º n.º 1 d)"
+ },
+ "fd6638a8d6f8": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "É proibido ultrapassar imediatamente antes e na passagem para peões.",
+  "legal_reference": "CE art. 41.º n.º 1 d)"
+ },
+ "18d3393b08ca": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "É proibido ultrapassar imediatamente antes e na passagem para peões.",
+  "legal_reference": "CE art. 41.º n.º 1 d)"
+ },
+ "52204215178f": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "A regra geral é ultrapassar pela esquerda.",
+  "legal_reference": "CE art. 36.º"
+ },
+ "7dc081be4182": {
+  "answer": "b",
+  "confidence": 0.9,
+  "explanation": "A ultrapassagem faz-se pela esquerda; o veículo da frente não assinala que vai mudar de direção para a esquerda.",
+  "legal_reference": "CE art. 36.º"
+ },
+ "b9b0be0d34ab": {
+  "answer": "c",
+  "confidence": 0.65,
+  "explanation": "A seta da minha via indica seguir em frente, por isso só preciso de mudar de via se quiser ultrapassar.",
+  "legal_reference": "CE art. 14.º"
+ },
+ "953cc93bdaee": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "É uma curva com pouca visibilidade, há neve na berma e outro veículo à frente; não é seguro ultrapassar.",
+  "legal_reference": "CE art. 41.º n.º 1 e)"
+ },
+ "3c642c8acfe0": {
+  "answer": "b",
+  "confidence": 0.45,
+  "explanation": "O trânsito está denso e há um autocarro à frente junto à bifurcação; não há condições seguras para ultrapassar.",
+  "legal_reference": null
+ },
+ "ad5fa5e2c06d": {
+  "answer": "c",
+  "confidence": 0.9,
+  "explanation": "O sinal C14a proíbe ultrapassar automóveis e há uma passagem para peões à frente.",
+  "legal_reference": "RST sinal C14a; CE art. 41.º n.º 1 d)"
+ },
+ "327a836b79dd": {
+  "answer": "a",
+  "confidence": 0.95,
+  "explanation": "Depois de ultrapassar, o condutor deve voltar à direita logo que o possa fazer sem perigo.",
+  "legal_reference": "CE art. 38.º n.º 4"
+ },
+ "4af939917442": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Há um entroncamento à frente e linha contínua no eixo, por isso é proibido ultrapassar.",
+  "legal_reference": "CE art. 41.º n.º 1 c)"
+ },
+ "05333cfadc2f": {
+  "answer": "b",
+  "confidence": 0.95,
+  "explanation": "A carga não pode reduzir a visibilidade do condutor.",
+  "legal_reference": "CE art. 56.º n.º 3 c)"
+ },
+ "df8946cf9a99": {
+  "answer": "b",
+  "confidence": 0.8,
+  "explanation": "Se não está a ultrapassar, deve voltar para a via mais à direita.",
+  "legal_reference": "CE art. 13.º n.º 3"
+ },
+ "c70e6c93aeef": {
+  "answer": "a",
+  "confidence": 0.8,
+  "explanation": "Circular na via do meio sem estar a ultrapassar ou a mudar de direção é infração; deve usar-se a via mais à direita.",
+  "legal_reference": "CE art. 13.º n.º 3"
+ },
+ "f97b99539284": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "No transporte de carga é essencial garantir a segurança de todos os utentes da via.",
+  "legal_reference": "CE art. 56.º n.º 2"
+ },
+ "14a7eb3e214a": {
+  "answer": "a",
+  "confidence": 0.5,
+  "explanation": "Fora das localidades circula-se pela via mais à direita; a via da esquerda serve sobretudo para ultrapassar.",
+  "legal_reference": "CE art. 13.º n.º 3"
+ },
+ "c9a920a44589": {
+  "answer": "a",
+  "confidence": 0.9,
+  "explanation": "Deve manter-se uma distância que permita parar em segurança, sobretudo com o piso molhado; além disso, os sinais proíbem ultrapassar.",
+  "legal_reference": null
+ },
+ "9edd10e86763": {
+  "answer": "a",
+  "confidence": 0.55,
+  "explanation": "Há duas vias no meu sentido, separadas por linha descontínua, por isso posso ultrapassar pela via da esquerda sem usar a parte destinada ao sentido oposto.",
+  "legal_reference": "CE art. 41.º n.º 3"
+ }
+}
