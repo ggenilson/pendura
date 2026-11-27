@@ -381,7 +381,6 @@
       "en": "English"
     },
     "account": "Conta",
-    "syncOn": "Sincronizado",
     "signOut": "Terminar sessão",
     "signIn": "Iniciar sessão",
     "signInHint": "Guarda o progresso na cloud",
@@ -389,7 +388,23 @@
     "cloudTrailsHint": "Desligado: os trajetos ficam só neste telemóvel",
     "cloudTrailsTitle": "Guardar trajetos na conta?",
     "cloudTrailsBody": "Os trajetos das sessões terminadas ficam guardados na tua conta, de forma simplificada, para os veres noutro telemóvel. Podes desligar a qualquer momento e apagamos os que já estão na conta.",
-    "cloudTrailsConfirm": "Guardar"
+    "cloudTrailsConfirm": "Guardar",
+    "syncState": {
+      "syncing": "A sincronizar…",
+      "justNow": "Sincronizado agora mesmo",
+      "minutes": "Sincronizado há {{count}} min",
+      "hours": "Sincronizado há {{count}} h",
+      "on": "Sincronizado a {{date}}",
+      "never": "Ainda não sincronizado",
+      "offline": "Sem rede · sincroniza quando voltar",
+      "error": "Falhou · toca para tentar de novo"
+    },
+    "signOutTitle": "Terminar sessão?",
+    "signOutBody": "Os teus dados ficam guardados na tua conta e saem deste telemóvel. Voltam quando entrares de novo.",
+    "signOutConfirm": "Sim, terminar sessão",
+    "signOutOfflineTitle": "Sem ligação",
+    "signOutOfflineBody": "Há alterações que ainda não chegaram à tua conta. Se saíres agora, perdes essas alterações.",
+    "signOutAnyway": "Sair mesmo assim"
   },
   "tutor": {
     "modeTitle": "Modo tutor",
@@ -670,5 +685,8 @@
     "source": "Fonte: IMT",
     "search": "Procurar centro",
     "searchPlaceholder": "Cidade ou nome, ex. Porto"
+  },
+  "sync": {
+    "restoring": "A recuperar os teus dados da conta…"
   }
 }

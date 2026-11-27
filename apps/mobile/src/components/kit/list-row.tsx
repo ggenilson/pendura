@@ -69,7 +69,7 @@ export function ListRow({
         onPress();
       }}
       accessibilityRole="button"
-      accessibilityLabel={value ? `${title}, ${value}` : title}
+      accessibilityLabel={[title, subtitle, value].filter(Boolean).join(', ')}
       style={styles.row}>
       {body}
     </PressableScale>

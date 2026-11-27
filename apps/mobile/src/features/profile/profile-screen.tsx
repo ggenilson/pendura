@@ -36,6 +36,9 @@ import { useTheme } from '@/hooks/use-theme';
 import { cloudTrailsEnabled, setCloudTrails } from '@/lib/cloud-trails';
 import { BACKEND_ENABLED } from '@/lib/config';
 import { wipeDatabase } from '@/lib/db';
+import { signOutAndClear } from '@/lib/sign-out';
+import { syncStatus } from '@/lib/sync-status';
+import { SyncRow } from '@/features/profile/sync-row';
 import { authRepository } from '@/repositories/auth-repository';
 import { firstNameOf, formatDate } from '@/lib/format';
 import { examCenterRepository } from '@/repositories/exam-center-repository';
@@ -76,6 +79,7 @@ export default function ProfileScreen() {
     mutationFn: async () => {
       await authRepository.deleteAccount();
       await wipeDatabase();
+      syncStatus.reset();
     },
     onSuccess: async () => {
       haptics.success();
@@ -94,6 +98,29 @@ export default function ProfileScreen() {
     .slice(0, 2)
     .join('')
     .toUpperCase();
+
+  const leave = async (force = false) => {
+    try {
+      await signOutAndClear({ force });
+    } catch {
+      // Could not upload what is left: say so before anything is lost.
+      Alert.alert(t('profile.signOutOfflineTitle'), t('profile.signOutOfflineBody'), [
+        { text: t('common.cancel'), style: 'cancel' },
+        { text: t('profile.signOutAnyway'), style: 'destructive', onPress: () => void leave(true) },
+      ]);
+      return;
+    }
+    haptics.success();
+    setEmail(null);
+    await refreshAll();
+    router.dismissAll();
+    router.replace('/welcome');
+  };
+  const confirmSignOut = () =>
+    Alert.alert(t('profile.signOutTitle'), t('profile.signOutBody'), [
+      { text: t('common.cancel'), style: 'cancel' },
+      { text: t('profile.signOutConfirm'), style: 'destructive', onPress: () => void leave() },
+    ]);
 
   const confirmDelete = () =>
     Alert.alert(t('profile.deleteTitle'), t('profile.deleteBody'), [
@@ -180,7 +207,7 @@ export default function ProfileScreen() {
           <Card padded={false}>
             {email ? (
               <>
-                <ListRow testID="profile-account" icon={Mail} title={email} value={t('profile.syncOn')} />
+                <SyncRow email={email} />
                 <ListDivider />
                 <ListRow
                   icon={Route}
@@ -201,7 +228,7 @@ export default function ProfileScreen() {
                   testID="profile-sign-out"
                   icon={LogOut}
                   title={t('profile.signOut')}
-                  onPress={() => void authRepository.signOut().then(() => setEmail(null))}
+                  onPress={confirmSignOut}
                 />
               </>
             ) : (

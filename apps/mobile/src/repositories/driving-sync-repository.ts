@@ -43,7 +43,7 @@ interface LearnerRow {
   exam_center_id: string | null;
   id: string; name: string; birth_year: number | null; imt_notified_at: string | null; school_name: string | null;
   gearbox: 'manual' | 'automatic'; confidence: string; current_stage: number; safety_accepted_at: string | null;
-  created_at: string; updated_at: string;
+  created_at: string; updated_at: string; synced_at: string | null;
 }
 interface SessionRow {
   id: string; kind: 'practice' | 'mock'; stage: number; started_at: string; ended_at: string | null; distance_m: number;
@@ -78,6 +78,18 @@ export async function syncDriving(userId: string): Promise<void> {
   if (!learner) {
     await restore(userId);
     return;
+  }
+
+  // Onboarded on this phone before signing in to an account that already has a learner: the
+  // account wins, so a fresh onboarding never overwrites real data. Sessions recorded here are
+  // kept and upload below.
+  if (!learner.synced_at) {
+    const existing = await must<{ id: string } | null>(supabase.from('students').select('id').eq('id', userId).maybeSingle());
+    if (existing) {
+      await database.runAsync('DELETE FROM learner');
+      await restore(userId);
+      return syncDriving(userId);
+    }
   }
 
   // ── Learner ──────────────────────────────────────────────────────────────────────────────

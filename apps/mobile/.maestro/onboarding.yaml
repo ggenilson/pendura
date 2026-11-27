@@ -4,6 +4,7 @@ appId: pt.pendura.app
 ---
 - launchApp:
     clearState: true
+    clearKeychain: true
     permissions:
       location: always
 - extendedWaitUntil:

@@ -14,6 +14,7 @@ import { haptics } from '@/hooks/use-haptics';
 import { useTheme } from '@/hooks/use-theme';
 import { errorMessage } from '@/lib/error-messages';
 import { learnerRepository } from '@/repositories/learner-repository';
+import { syncAll } from '@/repositories/sync-repository';
 
 const ICONS = [Smartphone, Hand, Ban];
 
@@ -37,6 +38,8 @@ export default function SafetyScreen() {
       haptics.success();
       reset();
       await refreshAll();
+      // Signed in already (magic link before onboarding): the new learner goes up straight away.
+      void syncAll().catch(() => undefined);
       router.replace('/(tabs)');
       router.push('/invite');
     },

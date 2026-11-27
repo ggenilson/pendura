@@ -381,7 +381,6 @@
       "en": "English"
     },
     "account": "Account",
-    "syncOn": "Synced",
     "signOut": "Sign out",
     "signIn": "Sign in",
     "signInHint": "Back up your progress",
@@ -389,7 +388,23 @@
     "cloudTrailsHint": "Off: routes stay on this phone only",
     "cloudTrailsTitle": "Save routes to your account?",
     "cloudTrailsBody": "Routes from finished sessions are saved to your account, simplified, so you can see them on another phone. You can turn this off at any time and we delete the ones already saved.",
-    "cloudTrailsConfirm": "Save"
+    "cloudTrailsConfirm": "Save",
+    "syncState": {
+      "syncing": "Syncing…",
+      "justNow": "Synced just now",
+      "minutes": "Synced {{count}} min ago",
+      "hours": "Synced {{count}} h ago",
+      "on": "Synced on {{date}}",
+      "never": "Not synced yet",
+      "offline": "Offline · syncs when you're back online",
+      "error": "Failed · tap to try again"
+    },
+    "signOutTitle": "Sign out?",
+    "signOutBody": "Your data stays in your account and is removed from this phone. It comes back when you sign in again.",
+    "signOutConfirm": "Yes, sign out",
+    "signOutOfflineTitle": "No connection",
+    "signOutOfflineBody": "Some changes haven't reached your account yet. If you sign out now, you'll lose them.",
+    "signOutAnyway": "Sign out anyway"
   },
   "tutor": {
     "modeTitle": "Tutor mode",
@@ -670,5 +685,8 @@
     "source": "Source: IMT",
     "search": "Search centre",
     "searchPlaceholder": "Town or name, e.g. Porto"
+  },
+  "sync": {
+    "restoring": "Restoring your data from your account…"
   }
 }
