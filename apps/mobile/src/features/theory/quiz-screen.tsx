@@ -19,7 +19,7 @@ import { useTheme } from '@/hooks/use-theme';
 import { formatClock } from '@/lib/format';
 import type { TheorySession } from '@/models/theory';
 import { theoryRepository } from '@/repositories/theory-repository';
-import { syncTheory } from '@/repositories/theory-sync-repository';
+import { syncAll } from '@/repositories/sync-repository';
 
 const isMode = (value: unknown): value is TheoryMode => typeof value === 'string' && (THEORY_MODES as readonly string[]).includes(value);
 
@@ -73,7 +73,7 @@ function Quiz({ session, instant }: { session: TheorySession; instant: boolean }
   const finish = useMutation({
     mutationFn: () => theoryRepository.finish(session.id),
     onSuccess: async (outcome) => {
-      void syncTheory().catch(() => undefined);
+      void syncAll().catch(() => undefined);
       await refreshAll();
       router.replace({ pathname: '/theory/result/[id]', params: { id: outcome.session.id, xpBefore: String(outcome.xpBefore), streak: outcome.streakReached ? String(outcome.streak) : '', earned: outcome.newAchievements.join(',') } });
     },

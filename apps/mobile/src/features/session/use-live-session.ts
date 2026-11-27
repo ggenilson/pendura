@@ -8,6 +8,7 @@ import { useRefreshAll } from '@/hooks/use-data';
 import { haptics } from '@/hooks/use-haptics';
 import { stopTracking, watchLive } from '@/lib/location';
 import { sessionRepository } from '@/repositories/session-repository';
+import { syncAll } from '@/repositories/sync-repository';
 
 /**
  * While a session is open: live speed and position (for the safety lock and mistake positions)
@@ -75,6 +76,7 @@ export function useEndSession() {
     },
     onSuccess: async ({ sessionId, mockExamId, discarded }) => {
       end();
+      void syncAll().catch(() => undefined);
       await refreshAll();
       if (discarded) {
         router.dismissAll();
