@@ -64,7 +64,7 @@ export default function SignInScreen() {
           <Button label={t('signIn.continueLocal')} onPress={() => router.replace('/questions')} />
         </Card>
       ) : sentTo ? (
-        <Card glow>
+        <Card glow testID="sign-in-sent">
           <View style={styles.localRow}>
             <Icon icon={Mail} color="accentText" />
             <Text variant="bodyStrong">{t('signIn.sentTitle')}</Text>
@@ -76,6 +76,7 @@ export default function SignInScreen() {
       ) : (
         <View style={styles.form}>
           <TextField
+            testID="sign-in-email"
             label={t('signIn.emailLabel')}
             placeholder={t('signIn.emailPlaceholder')}
             value={email}
@@ -92,7 +93,7 @@ export default function SignInScreen() {
               {error}
             </Text>
           ) : null}
-          <Button label={t('signIn.send')} icon={Mail} loading={busy} disabled={!email.includes('@')} onPress={() => void send()} />
+          <Button testID="sign-in-send" label={t('signIn.send')} icon={Mail} loading={busy} disabled={!email.includes('@')} onPress={() => void send()} />
         </View>
       )}
     </KeyboardAwareScrollView>
