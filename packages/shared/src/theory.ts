@@ -8,16 +8,23 @@ export const THEORY_MODES = ['daily', 'exam', 'topic', 'fixed', 'missed', 'unans
 export type TheoryMode = (typeof THEORY_MODES)[number];
 
 /**
- * Mock theory exam. 30 questions, pass with at most 3 wrong — the format used by existing
- * apps and press. TODO(confirm): official IMT format and time limit.
+ * The theory exam format in Portugal: 30 questions in 30 minutes, pass with at most 3 wrong.
+ * TODO(confirm): the pass mark against the official IMT rules.
  */
 export const THEORY_EXAM = { questions: 30, maxWrong: 3, minutes: 30 } as const;
 
-/** Questions per session for each practice mode. */
+/**
+ * Tests follow the exam format: 30 questions, 30 minutes, an unanswered question counts as
+ * wrong, pass or fail with the exam rule. The other modes are practice.
+ */
+export const THEORY_TESTS = ['exam', 'topic', 'fixed'] as const satisfies readonly TheoryMode[];
+export const isTheoryTest = (mode: TheoryMode): boolean => (THEORY_TESTS as readonly TheoryMode[]).includes(mode);
+
+/** Questions per session for each practice mode (tests always take THEORY_EXAM.questions). */
 export const THEORY_SESSION_SIZE: Record<Exclude<TheoryMode, 'exam' | 'blitz'>, number> = {
   daily: 10,
-  topic: 15,
-  fixed: 30,
+  topic: THEORY_EXAM.questions,
+  fixed: THEORY_EXAM.questions,
   missed: 20,
   unanswered: 20,
   favorites: 20,

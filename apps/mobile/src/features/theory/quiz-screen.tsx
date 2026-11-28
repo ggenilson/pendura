@@ -1,4 +1,4 @@
-import { BLITZ_SECONDS, THEORY_EXAM, THEORY_MODES, type TheoryMode } from '@pendura/shared';
+import { BLITZ_SECONDS, isTheoryTest, THEORY_EXAM, THEORY_MODES, type TheoryMode } from '@pendura/shared';
 import { useMutation, useQuery } from '@tanstack/react-query';
 import { Image } from 'expo-image';
 import { router, useLocalSearchParams } from 'expo-router';
@@ -66,8 +66,10 @@ function Quiz({ session, instant }: { session: TheorySession; instant: boolean }
   const questionId = session.questionIds[index]!;
   const question = theoryQuestion(questionId);
   const last = index === session.questionIds.length - 1;
-  const timed = session.mode === 'exam' || session.mode === 'blitz';
-  const limit = session.mode === 'exam' ? THEORY_EXAM.minutes * 60 : BLITZ_SECONDS;
+  // Every test runs against the exam clock (30 minutes); the lightning round against 60 s.
+  const test = isTheoryTest(session.mode);
+  const timed = test || session.mode === 'blitz';
+  const limit = test ? THEORY_EXAM.minutes * 60 : BLITZ_SECONDS;
   const [remaining, setRemaining] = useState(limit);
 
   const finish = useMutation({

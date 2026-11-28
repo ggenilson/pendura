@@ -480,11 +480,11 @@
       },
       "topic": {
         "title": "By topic",
-        "body": "Practise one topic at a time."
+        "body": "30 questions, 30 minutes, one topic at a time."
       },
       "fixed": {
         "title": "Fixed tests",
-        "body": "30-question tests you can retake."
+        "body": "30 questions, 30 minutes. Retake any test."
       },
       "missed": {
         "title": "Missed",

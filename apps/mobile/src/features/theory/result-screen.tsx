@@ -1,4 +1,4 @@
-import { levelForXp, levelProgress, type AchievementId } from '@pendura/shared';
+import { isTheoryTest, levelForXp, levelProgress, type AchievementId } from '@pendura/shared';
 import { useQuery } from '@tanstack/react-query';
 import { router, useLocalSearchParams } from 'expo-router';
 import { Check, CircleAlert, Flame, RotateCcw, Sparkles, X } from 'lucide-react-native';
@@ -54,7 +54,8 @@ function Result({
   const xpBefore = Number(params.xpBefore ?? profile.xp);
   const earned = (params.earned ? params.earned.split(',').filter(Boolean) : []) as AchievementId[];
   const levelUp = levelForXp(profile.xp) > levelForXp(xpBefore);
-  const total = session.mode === 'exam' ? session.questionIds.length : answers.length;
+  const test = isTheoryTest(session.mode);
+  const total = test ? session.questionIds.length : answers.length;
   const graded = session.passed !== null;
   const good = graded ? Boolean(session.passed) : total > 0 && session.correct / total >= 0.7;
   const color = graded ? (session.passed ? theme.success : theme.danger) : theme.accent;
@@ -95,7 +96,7 @@ function Result({
             {t('theory.result.score', { correct: session.correct, total })}
             {session.wrong ? ` · ${t('theory.result.wrong', { count: session.wrong })}` : ''}
           </Text>
-          {session.mode === 'exam' ? (
+          {test ? (
             <Text variant="caption" color="textFaint" align="center">
               {t('theory.result.examNote')}
             </Text>

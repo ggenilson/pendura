@@ -1,3 +1,5 @@
+import { THEORY_EXAM } from '@pendura/shared';
+
 import { THEORY_IMAGES } from './images';
 import pack from './pack.json';
 
@@ -57,12 +59,20 @@ export type TheoryTopic = (typeof THEORY_TOPICS)[number];
 
 export const questionsInTopic = (topic: string) => THEORY_QUESTIONS.filter((q) => q.topics.includes(topic));
 
-/** Fixed tests ("Testes fixos"): the bank cut into stable sets of 30, so a learner can retake test 3. */
-export const FIXED_TEST_SIZE = 30;
+/**
+ * Fixed tests ("Testes fixos"): the bank cut into stable sets of 30, so a learner can retake
+ * test 3. Every test has exactly 30 questions: the last one is completed from the start of the
+ * bank (always the same questions, so retakes stay comparable).
+ */
+export const FIXED_TEST_SIZE = THEORY_EXAM.questions;
 
 export const fixedTests = (): string[][] => {
   const ids = THEORY_QUESTIONS.map((q) => q.id);
   const tests: string[][] = [];
-  for (let i = 0; i < ids.length; i += FIXED_TEST_SIZE) tests.push(ids.slice(i, i + FIXED_TEST_SIZE));
+  for (let i = 0; i < ids.length; i += FIXED_TEST_SIZE) {
+    const test = ids.slice(i, i + FIXED_TEST_SIZE);
+    if (test.length < FIXED_TEST_SIZE && ids.length >= FIXED_TEST_SIZE) test.push(...ids.slice(0, FIXED_TEST_SIZE - test.length));
+    tests.push(test);
+  }
   return tests;
 };

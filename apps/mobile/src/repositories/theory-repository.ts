@@ -5,6 +5,7 @@ import {
   dueAt,
   examXp,
   isMastered,
+  isTheoryTest,
   levelForXp,
   localToday,
   newAchievements,
@@ -138,10 +139,15 @@ function pickQuestions(
     case 'fixed':
       return fixedTests()[options.fixedTest ?? 0] ?? [];
     case 'topic': {
+      // New questions first, then the weakest. A test is always 30 questions: a topic with
+      // fewer is completed from the rest of the bank, unseen and weak questions first.
+      const byNeed = (ids: string[]) => [
+        ...shuffle(ids.filter((id) => !seen(id))),
+        ...shuffle(ids.filter((id) => seen(id))).sort((a, b) => (cardMap.get(a)?.box ?? 1) - (cardMap.get(b)?.box ?? 1)),
+      ];
       const ids = questionsInTopic(options.topic ?? '').map((q) => q.id);
-      const fresh = shuffle(ids.filter((id) => !seen(id)));
-      const weak = shuffle(ids.filter((id) => seen(id))).sort((a, b) => (cardMap.get(a)?.box ?? 1) - (cardMap.get(b)?.box ?? 1));
-      return [...fresh, ...weak].slice(0, THEORY_SESSION_SIZE.topic);
+      const inTopic = new Set(ids);
+      return [...byNeed(ids), ...byNeed(all.filter((id) => !inTopic.has(id)))].slice(0, THEORY_SESSION_SIZE.topic);
     }
     case 'missed':
       return shuffle(all.filter((id) => cardMap.has(id) && isMissed(cardMap.get(id)!))).slice(0, THEORY_SESSION_SIZE.missed);
@@ -314,9 +320,10 @@ export const theoryRepository = {
     }
 
     const correct = answers.filter((a) => a.correct).length;
-    // In a mock exam an unanswered question counts as wrong.
-    const wrong = session.mode === 'exam' ? session.questionIds.length - correct : answers.length - correct;
-    const passed = session.mode === 'exam' || session.mode === 'fixed' ? theoryExamPassed(wrong) : null;
+    // In a test (mock exam, topic, fixed) an unanswered question counts as wrong.
+    const test = isTheoryTest(session.mode);
+    const wrong = test ? session.questionIds.length - correct : answers.length - correct;
+    const passed = test ? theoryExamPassed(wrong) : null;
     const answerXpTotal = answers.length ? (await db().getFirstAsync<{ xp: number }>('SELECT COALESCE(SUM(xp), 0) AS xp FROM theory_answers WHERE session_id = ?', sessionId))?.xp ?? 0 : 0;
     const endXp = session.mode === 'exam' ? examXp(correct, Boolean(passed)) : session.mode === 'blitz' ? blitzXp(correct) : 0;
 

@@ -480,11 +480,11 @@
       },
       "topic": {
         "title": "Por tema",
-        "body": "Treina um tema de cada vez."
+        "body": "30 perguntas, 30 minutos, um tema de cada vez."
       },
       "fixed": {
         "title": "Testes fixos",
-        "body": "Testes de 30 perguntas que podes repetir."
+        "body": "30 perguntas, 30 minutos. Podes repetir cada teste."
       },
       "missed": {
         "title": "Erradas",

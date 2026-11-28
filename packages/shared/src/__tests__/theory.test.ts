@@ -2,11 +2,14 @@ import {
   answerXp,
   dueAt,
   examXp,
+  isTheoryTest,
   levelForXp,
   levelProgress,
   levelTier,
   newAchievements,
   nextBox,
+  THEORY_SESSION_SIZE,
+  THEORY_EXAM,
   theoryExamPassed,
   theoryReadiness,
   updateStreak,
@@ -112,5 +115,17 @@ describe('achievements', () => {
 
   it('returns only new ones', () => {
     expect(newAchievements(stats, new Set(['first_answer']))).toEqual(['correct_50', 'streak_3', 'exam_first_pass']);
+  });
+});
+
+describe('theory tests', () => {
+  it('mock exam, topic and fixed tests use the exam format', () => {
+    expect(THEORY_EXAM).toMatchObject({ questions: 30, minutes: 30 });
+    for (const mode of ['exam', 'topic', 'fixed'] as const) expect(isTheoryTest(mode)).toBe(true);
+    expect(THEORY_SESSION_SIZE.topic).toBe(30);
+    expect(THEORY_SESSION_SIZE.fixed).toBe(30);
+  });
+  it('practice modes are not tests', () => {
+    for (const mode of ['daily', 'missed', 'unanswered', 'favorites', 'blitz'] as const) expect(isTheoryTest(mode)).toBe(false);
   });
 });

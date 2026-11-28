@@ -64,3 +64,24 @@ appId: pt.pendura.app
     element: "Conquistas.*"
     direction: DOWN
 - takeScreenshot: 66-theory-achievements
+# Topic test: always 30 questions on the 30-minute clock, even for a small topic (eco-driving
+# has fewer than 30 questions; the test is completed from the rest of the bank).
+- scrollUntilVisible:
+    element: { id: "theory-mode-topic" }
+    direction: UP
+- tapOn: { id: "theory-mode-topic" }
+- scrollUntilVisible:
+    element: { id: "theory-topic-eco_driving" }
+    direction: DOWN
+- tapOn: { id: "theory-topic-eco_driving" }
+- extendedWaitUntil:
+    visible: { id: "quiz-question" }
+    timeout: 10000
+- assertVisible: "1/30"
+- assertVisible: "29:.*|30:00"
+- takeScreenshot: 67-topic-test
+- tapOn: { id: "quiz-close" }
+- tapOn: "Sair"
+- extendedWaitUntil:
+    visible: { id: "theory-topic-eco_driving" }
+    timeout: 10000
