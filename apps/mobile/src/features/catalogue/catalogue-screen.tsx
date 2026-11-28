@@ -49,7 +49,7 @@ export default function CatalogueScreen() {
         <Text variant="caption" color="textFaint">
           Legenda 13
         </Text>
-        <Text variant="eyebrow" color="accentText">
+        <Text variant="eyebrow" color="textMuted">
           Etiqueta
         </Text>
       </Block>
@@ -99,7 +99,7 @@ export default function CatalogueScreen() {
 
       <Block title={t('catalogue.cards')}>
         <Card glow>
-          <Text variant="eyebrow" color="accentText">
+          <Text variant="eyebrow" color="textMuted">
             Cartão principal
           </Text>
           <Text variant="title3">Com brilho âmbar subtil</Text>

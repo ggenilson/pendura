@@ -40,7 +40,7 @@ export default function PointSheet() {
       <Card>
         <View style={styles.tipHead}>
           <Icon icon={Lightbulb} size={18} color="accentText" />
-          <Text variant="eyebrow" color="accentText">
+          <Text variant="eyebrow" color="textMuted">
             {t('map.tip')}
           </Text>
         </View>

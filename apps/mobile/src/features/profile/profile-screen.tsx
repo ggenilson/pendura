@@ -134,14 +134,14 @@ export default function ProfileScreen() {
   return (
     <Screen topInset={false} testID="profile">
       <View style={styles.head}>
-        <View style={[styles.avatar, { backgroundColor: theme.accentSoft, borderColor: theme.accent }]}>
-          <Text style={[styles.initials, { color: theme.accentText }]}>{initials}</Text>
+        <View style={[styles.avatar, { backgroundColor: theme.surfaceRaised, borderColor: theme.border }]}>
+          <Text style={[styles.initials, { color: theme.text }]}>{initials}</Text>
         </View>
         <View style={styles.flex}>
           <Text variant="title2">{learner.name}</Text>
           <View style={styles.chips}>
             <Chip label={learner.gearbox === 'manual' ? t('onboarding.gearbox.manual') : t('onboarding.gearbox.automatic')} />
-            <Chip tone="accent" label={learner.plan === 'complete' ? t('plan.premium') : t('plan.free')} />
+            <Chip label={learner.plan === 'complete' ? t('plan.premium') : t('plan.free')} />
           </View>
         </View>
       </View>
@@ -157,7 +157,7 @@ export default function ProfileScreen() {
             onPress={() => edit('tutorName')}
           />
           <ListDivider />
-          <ListRow icon={UserPlus} iconColor="accentText" title={t('profile.inviteTutor')} onPress={() => router.push('/invite')} />
+          <ListRow icon={UserPlus} title={t('profile.inviteTutor')} onPress={() => router.push('/invite')} />
           <ListDivider />
           <ListRow
             icon={Building2}

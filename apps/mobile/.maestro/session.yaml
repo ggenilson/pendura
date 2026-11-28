@@ -37,7 +37,13 @@ appId: pt.pendura.app
     element: { id: "rate-calm-4" }
     direction: DOWN
 - tapOn: { id: "rate-calm-4" }
+- scrollUntilVisible:
+    element: { id: "rate-control-3" }
+    direction: DOWN
 - tapOn: { id: "rate-control-3" }
+- scrollUntilVisible:
+    element: { id: "rate-attention-5" }
+    direction: DOWN
 - tapOn: { id: "rate-attention-5" }
 - scrollUntilVisible:
     element: { id: "summary-save" }

@@ -8,7 +8,7 @@ import { ScrollView, StyleSheet, View } from 'react-native';
 import Animated, { FadeInDown, ZoomIn } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { AnimatedNumber, Button, Card, Confetti, EmptyState, Glow, Icon, LoadingState, ProgressBar, ProgressRing, Section, Text } from '@/components/kit';
+import { AnimatedNumber, Button, Card, Confetti, EmptyState, Icon, LoadingState, ProgressBar, ProgressRing, Section, Text } from '@/components/kit';
 import { Gutter, Radius, Space } from '@/constants/theme';
 import { theoryQuestion } from '@/content/theory';
 import { Badge, startQuiz } from '@/features/theory/theory-screen';
@@ -80,7 +80,6 @@ function Result({
     <>
       <ScrollView contentContainerStyle={[styles.content, { paddingTop: insets.top + Space.lg, paddingBottom: Space.xxl }]} showsVerticalScrollIndicator={false} testID="theory-result">
         <Card style={styles.hero}>
-          <Glow color={color} cx="50%" cy="10%" r="90%" opacity={0.12} />
           <Animated.View entering={ZoomIn.springify().damping(15)}>
             <ProgressRing progress={total ? session.correct / total : 0} size={164} stroke={12} color={color} accessibilityLabel={t('theory.result.score', { correct: session.correct, total })}>
               <AnimatedNumber value={session.correct} variant="hero" delay={200} />
@@ -89,7 +88,7 @@ function Result({
               </Text>
             </ProgressRing>
           </Animated.View>
-          <Text variant="title1" align="center" style={{ color }} testID="theory-result-title">
+          <Text variant="title1" align="center" style={{ color: graded ? color : theme.text }} testID="theory-result-title">
             {title}
           </Text>
           <Text variant="callout" color="textMuted" align="center">
@@ -106,8 +105,8 @@ function Result({
         <Animated.View entering={FadeInDown.delay(150).duration(380)}>
           <Card>
             <View style={styles.xpRow}>
-              <Icon icon={Sparkles} color="accentText" />
-              <AnimatedNumber value={session.xp} variant="title2" color="accentText" format={(n) => `+${Math.round(n)} XP`} delay={350} />
+              <Icon icon={Sparkles} color="textMuted" />
+              <AnimatedNumber value={session.xp} variant="title2" format={(n) => `+${Math.round(n)} XP`} delay={350} />
               <View style={styles.flex} />
               <Text variant="calloutStrong" color="textMuted">
                 {t('theory.level', { level })}
@@ -117,16 +116,16 @@ function Result({
               <ProgressBar progress={fraction} />
             </View>
             {levelUp ? (
-              <Animated.View entering={ZoomIn.delay(500)} style={[styles.banner, { backgroundColor: theme.accentSoft }]}>
-                <Text variant="bodyStrong" color="accentText">
+              <Animated.View entering={ZoomIn.delay(500)} style={[styles.banner, { backgroundColor: theme.surfaceRaised }]}>
+                <Text variant="bodyStrong">
                   {t('theory.result.levelUp', { level })}
                 </Text>
               </Animated.View>
             ) : null}
             {params.streak ? (
-              <Animated.View entering={ZoomIn.delay(650)} style={[styles.banner, { backgroundColor: theme.accentSoft }]}>
-                <Icon icon={Flame} size={18} color="accentText" strokeWidth={2.4} />
-                <Text variant="bodyStrong" color="accentText">
+              <Animated.View entering={ZoomIn.delay(650)} style={[styles.banner, { backgroundColor: theme.surfaceRaised }]}>
+                <Icon icon={Flame} size={18} color="textMuted" strokeWidth={2.4} />
+                <Text variant="bodyStrong">
                   {t('theory.result.streakUp', { count: Number(params.streak) })}
                 </Text>
               </Animated.View>

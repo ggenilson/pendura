@@ -40,13 +40,13 @@ export function OptionCard({
       style={[
         styles.card,
         {
-          backgroundColor: selected ? theme.accentSoft : theme.surface,
-          borderColor: selected ? theme.accent : theme.border,
+          backgroundColor: selected ? theme.surfaceRaised : theme.surface,
+          borderColor: selected ? theme.text : theme.border,
         },
       ]}>
       {icon ? (
-        <View style={[styles.iconWell, { backgroundColor: selected ? theme.accent : theme.surfaceRaised }]}>
-          <Icon icon={icon} size={20} color={selected ? 'onAccent' : 'textMuted'} />
+        <View style={[styles.iconWell, { backgroundColor: theme.surfaceRaised }]}>
+          <Icon icon={icon} size={20} color={selected ? 'text' : 'textMuted'} />
         </View>
       ) : null}
       <View style={styles.texts}>
@@ -60,9 +60,9 @@ export function OptionCard({
       <View
         style={[
           styles.radio,
-          { borderColor: selected ? theme.accent : theme.borderStrong, backgroundColor: selected ? theme.accent : 'transparent' },
+          { borderColor: selected ? theme.text : theme.borderStrong, backgroundColor: selected ? theme.text : 'transparent' },
         ]}>
-        {selected ? <Icon icon={Check} size={14} color="onAccent" strokeWidth={3} /> : null}
+        {selected ? <Icon icon={Check} size={14} color="bg" strokeWidth={3} /> : null}
       </View>
     </PressableScale>
   );

@@ -25,8 +25,8 @@ export function SessionRow({ session, divider }: { session: Session; divider?: b
         accessibilityRole="button"
         accessibilityLabel={`${title}, ${formatShortDate(session.startedAt)}, ${meta}`}
         style={styles.row}>
-        <View style={[styles.icon, { backgroundColor: mock ? theme.infoSoft : theme.accentSoft }]}>
-          <Icon icon={mock ? ClipboardCheck : Route} size={18} color={mock ? 'info' : 'accentText'} />
+        <View style={[styles.icon, { backgroundColor: theme.surfaceRaised }]}>
+          <Icon icon={mock ? ClipboardCheck : Route} size={18} color="textMuted" />
         </View>
         <View style={styles.texts}>
           <Text variant="bodyStrong">{title}</Text>

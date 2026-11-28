@@ -87,8 +87,8 @@ function Summary({ session, reviewing }: { session: SessionDetail; reviewing: bo
       bottomOffset={40}
       showsVerticalScrollIndicator={false}>
       <View style={styles.head}>
-        <Animated.View entering={ZoomIn.springify().damping(14)} style={[styles.check, { backgroundColor: theme.successSoft }]}>
-          <Icon icon={Check} size={28} color="success" strokeWidth={3} />
+        <Animated.View entering={ZoomIn.springify().damping(14)} style={[styles.check, { backgroundColor: theme.surfaceRaised }]}>
+          <Icon icon={Check} size={28} color="text" strokeWidth={3} />
         </Animated.View>
         <Animated.View entering={FadeInDown.delay(100).duration(400)} style={styles.headText}>
           <Text variant="eyebrow" color="textMuted">
@@ -120,7 +120,7 @@ function Summary({ session, reviewing }: { session: SessionDetail; reviewing: bo
         <Metric icon={Route} label={t('session.distance')} value={session.distanceM / 1000} unit={t('common.km')} format={formatKm} />
         <Metric icon={Clock} label={t('session.duration')} value={session.durationS} format={formatDuration} />
         <Metric icon={GaugeIcon} label={t('session.avgSpeed')} value={session.avgSpeedKmh} unit={t('common.kmh')} />
-        <Metric icon={CircleAlert} label={t('session.errors')} value={session.errors.length} tone={serious ? 'danger' : minor ? 'warning' : undefined} />
+        <Metric icon={CircleAlert} label={t('session.errors')} value={session.errors.length} tone={serious ? 'danger' : undefined} />
       </Animated.View>
 
       {byCategory.length ? (
@@ -132,7 +132,7 @@ function Summary({ session, reviewing }: { session: SessionDetail; reviewing: bo
                   <Text variant="callout" style={styles.flex}>
                     {t(`categories.${category as 'mirrors'}`)}
                   </Text>
-                  {counts.minor ? <Chip tone="warning" label={t('session.minorCount', { count: counts.minor })} /> : null}
+                  {counts.minor ? <Chip label={t('session.minorCount', { count: counts.minor })} /> : null}
                   {counts.serious ? <Chip tone="danger" label={t('session.seriousCount', { count: counts.serious })} /> : null}
                 </View>
               ))}
@@ -234,7 +234,7 @@ function RatingScale({
     <View style={styles.scaleBlock} accessibilityRole="adjustable" accessibilityLabel={label}>
       <View style={styles.scaleHead}>
         <Text variant="bodyStrong">{label}</Text>
-        <Text variant="captionStrong" color={value ? 'accentText' : 'textFaint'}>
+        <Text variant="captionStrong" color={value ? 'text' : 'textFaint'}>
           {value ? t('session.rateScale', { value }) : '–'}
         </Text>
       </View>
@@ -256,7 +256,7 @@ function RatingScale({
               <View
                 style={[
                   styles.bar,
-                  { height: 14 + n * 7, backgroundColor: active ? theme.accent : theme.surfaceRaised, borderColor: active ? theme.accent : theme.border },
+                  { height: 14 + n * 7, backgroundColor: active ? theme.text : theme.surfaceRaised, borderColor: active ? theme.text : theme.border },
                 ]}
               />
             </PressableScale>

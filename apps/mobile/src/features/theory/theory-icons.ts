@@ -39,15 +39,16 @@ import {
 
 import type { ThemeColor } from '@/constants/theme';
 
+/** One calm style for every mode: the icon tells them apart, not the colour. */
 export const MODE_STYLE: Record<TheoryMode, { icon: LucideIcon; color: ThemeColor; soft: ThemeColor }> = {
-  daily: { icon: Target, color: 'accentText', soft: 'accentSoft' },
-  exam: { icon: ClipboardCheck, color: 'info', soft: 'infoSoft' },
-  topic: { icon: Layers, color: 'success', soft: 'successSoft' },
-  fixed: { icon: BookOpen, color: 'info', soft: 'infoSoft' },
-  missed: { icon: XCircle, color: 'danger', soft: 'dangerSoft' },
-  unanswered: { icon: CircleHelp, color: 'warning', soft: 'warningSoft' },
-  favorites: { icon: Bookmark, color: 'accentText', soft: 'accentSoft' },
-  blitz: { icon: Zap, color: 'warning', soft: 'warningSoft' },
+  daily: { icon: Target, color: 'textMuted', soft: 'surfaceRaised' },
+  exam: { icon: ClipboardCheck, color: 'textMuted', soft: 'surfaceRaised' },
+  topic: { icon: Layers, color: 'textMuted', soft: 'surfaceRaised' },
+  fixed: { icon: BookOpen, color: 'textMuted', soft: 'surfaceRaised' },
+  missed: { icon: XCircle, color: 'textMuted', soft: 'surfaceRaised' },
+  unanswered: { icon: CircleHelp, color: 'textMuted', soft: 'surfaceRaised' },
+  favorites: { icon: Bookmark, color: 'textMuted', soft: 'surfaceRaised' },
+  blitz: { icon: Zap, color: 'textMuted', soft: 'surfaceRaised' },
 };
 
 export const TOPIC_ICONS: Record<string, LucideIcon> = {

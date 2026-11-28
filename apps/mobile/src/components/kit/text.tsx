@@ -49,7 +49,7 @@ export const textStyles = StyleSheet.create({
   calloutStrong: { fontFamily: Font.semiBold, fontSize: 15, lineHeight: 21 },
   caption: { fontFamily: Font.regular, fontSize: 13, lineHeight: 18 },
   captionStrong: { fontFamily: Font.semiBold, fontSize: 13, lineHeight: 18 },
-  eyebrow: { fontFamily: Font.semiBold, fontSize: 13, lineHeight: 16, letterSpacing: 1.2, textTransform: 'uppercase' },
+  eyebrow: { fontFamily: Font.semiBold, fontSize: 13, lineHeight: 18, letterSpacing: 0 },
 });
 
 const styles = textStyles;

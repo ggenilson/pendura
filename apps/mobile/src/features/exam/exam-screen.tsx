@@ -5,7 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 
-import { Button, Card, Chip, EmptyState, ErrorState, Glow, Icon, LoadingState, Screen, Section, Text } from '@/components/kit';
+import { Button, Card, Chip, EmptyState, ErrorState, Icon, LoadingState, Screen, Section, Text } from '@/components/kit';
 import { Space } from '@/constants/theme';
 import { OUTCOME_STYLE } from '@/features/exam/outcome';
 import { ScoreChart } from '@/features/exam/score-chart';
@@ -41,8 +41,8 @@ function Exam({ data }: { data: Dashboard }) {
       <Animated.View entering={FadeInDown.duration(400)}>
         <Card glow>
           <View style={styles.mockHead}>
-            <View style={[styles.mockIcon, { backgroundColor: theme.accentSoft }]}>
-              <Icon icon={ClipboardCheck} size={22} color="accentText" />
+            <View style={[styles.mockIcon, { backgroundColor: theme.surfaceRaised }]}>
+              <Icon icon={ClipboardCheck} size={22} color="textMuted" />
             </View>
             <Text variant="title2" style={styles.flex}>
               {t('exam.mockTitle')}
@@ -63,10 +63,9 @@ function Exam({ data }: { data: Dashboard }) {
       {recommend ? (
         <Animated.View entering={FadeInDown.delay(80).duration(400)}>
           <Card>
-            <Glow color={theme.info} opacity={0.08} />
             <View style={styles.mockHead}>
-              <Icon icon={GraduationCap} color="info" />
-              <Text variant="bodyStrong" color="info">
+              <Icon icon={GraduationCap} color="textMuted" />
+              <Text variant="bodyStrong">
                 {t('exam.assessmentTitle')}
               </Text>
             </View>
@@ -93,7 +92,7 @@ function Exam({ data }: { data: Dashboard }) {
                 </View>
               </View>
               <View style={styles.chips}>
-                <Chip tone="warning" label={t('session.minorCount', { count: last.minor })} />
+                <Chip label={t('session.minorCount', { count: last.minor })} />
                 <Chip tone="danger" label={t('session.seriousCount', { count: last.serious })} />
               </View>
             </Card>

@@ -42,7 +42,7 @@ export function Button({
   const palette = {
     primary: { bg: theme.accent, fg: theme.onAccent, border: 'transparent' },
     secondary: { bg: theme.surfaceRaised, fg: theme.text, border: theme.border },
-    ghost: { bg: 'transparent', fg: theme.accentText, border: 'transparent' },
+    ghost: { bg: 'transparent', fg: theme.text, border: 'transparent' },
     danger: { bg: theme.dangerSoft, fg: theme.danger, border: 'transparent' },
   }[variant];
   const inactive = disabled || loading;

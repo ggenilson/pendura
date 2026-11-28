@@ -191,7 +191,7 @@ function TutorStep() {
             <View style={styles.list}>
               {requirements.map((line) => (
                 <View key={line} style={styles.listRow}>
-                  <View style={[styles.bullet, { backgroundColor: theme.accent }]} />
+                  <View style={[styles.bullet, { backgroundColor: theme.textMuted }]} />
                   <Text variant="callout" color="textMuted" style={styles.flex}>
                     {line}
                   </Text>
@@ -226,7 +226,7 @@ function ImtStep() {
         <Animated.View entering={FadeIn.duration(250)}>
           <Card glow>
             <View style={styles.resultRow}>
-              <Icon icon={Sparkles} color="accentText" />
+              <Icon icon={Sparkles} color="textMuted" />
               <Text variant="bodyStrong" style={styles.flex}>
                 {canNow ? t('onboarding.imt.resultNow') : t('onboarding.imt.result', { date: formatDate(examDate) })}
               </Text>

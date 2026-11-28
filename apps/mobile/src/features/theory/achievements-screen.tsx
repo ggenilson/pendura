@@ -26,7 +26,7 @@ export default function AchievementsScreen() {
               <Text variant="callout" color="textMuted">
                 {t(`theory.achievements.${a.id}.body`)}
               </Text>
-              <Text variant="caption" color={a.unlockedAt ? 'accentText' : 'textFaint'}>
+              <Text variant="caption" color={a.unlockedAt ? 'text' : 'textFaint'}>
                 {a.unlockedAt ? formatDate(a.unlockedAt) : t('theory.locked')}
               </Text>
             </View>

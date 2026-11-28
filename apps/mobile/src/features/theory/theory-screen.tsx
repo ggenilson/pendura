@@ -110,10 +110,10 @@ function Theory({ data }: { data: TheoryOverview }) {
       <Animated.View entering={enter(2)}>
         <Card glow testID="theory-daily">
           <View style={styles.rowBetween}>
-            <Text variant="eyebrow" color="accentText">
+            <Text variant="eyebrow" color="textMuted">
               {t('theory.modes.daily.title')}
             </Text>
-            {data.dueNow > 0 ? <Chip tone="accent" label={t('theory.due', { count: data.dueNow })} /> : null}
+            {data.dueNow > 0 ? <Chip label={t('theory.due', { count: data.dueNow })} /> : null}
           </View>
           <Text variant="title2" style={styles.dailyTitle}>
             {t('theory.count', { count: Math.min(10, data.total) })}
@@ -143,8 +143,8 @@ function Theory({ data }: { data: TheoryOverview }) {
                 .slice(0, 8)
                 .reverse()
                 .map((exam) => (
-                  <View key={exam.id} style={[styles.examDot, { backgroundColor: exam.passed ? theme.success : theme.danger }]}>
-                    <Text variant="captionStrong" style={{ color: theme.onAccent }}>
+                  <View key={exam.id} style={[styles.examDot, { backgroundColor: theme.surfaceRaised }]}>
+                    <Text variant="captionStrong" color={exam.passed ? 'text' : 'danger'}>
                       {exam.correct}
                     </Text>
                   </View>
@@ -199,8 +199,8 @@ function Theory({ data }: { data: TheoryOverview }) {
       <Animated.View entering={enter(8)}>
         <Card>
           <View style={styles.modeHead}>
-            <View style={[styles.iconWell, { backgroundColor: theme.accentSoft }]}>
-              <Icon icon={Trophy} color="accentText" />
+            <View style={[styles.iconWell, { backgroundColor: theme.surfaceRaised }]}>
+              <Icon icon={Trophy} color="textMuted" />
             </View>
             <View style={styles.flex}>
               <Text variant="bodyStrong">{t('theory.league.title')}</Text>
@@ -208,7 +208,7 @@ function Theory({ data }: { data: TheoryOverview }) {
                 {t('theory.league.body')}
               </Text>
             </View>
-            <Text variant="calloutStrong" color="accentText">
+            <Text variant="calloutStrong">
               {t('theory.xp', { xp: data.weekXp })}
             </Text>
           </View>
@@ -236,7 +236,7 @@ function LevelCard({ data }: { data: TheoryOverview }) {
         accessibilityRole="button"
         accessibilityLabel={`${t('theory.dailyGoal')}: ${t('theory.goalProgress', { xp: data.todayXp, goal })}`}
         testID="theory-goal">
-        <ProgressRing progress={data.todayXp / goal} size={104} stroke={9} color={done ? theme.success : theme.accent}>
+        <ProgressRing progress={data.todayXp / goal} size={104} stroke={9} color={theme.accent}>
           <AnimatedNumber value={data.todayXp} variant="title3" />
           <Text variant="caption" color="textMuted">
             / {goal} XP
@@ -244,7 +244,7 @@ function LevelCard({ data }: { data: TheoryOverview }) {
         </ProgressRing>
       </PressableScale>
       <View style={styles.levelText}>
-        <Text variant="eyebrow" color={done ? 'success' : 'textMuted'}>
+        <Text variant="eyebrow" color="textMuted">
           {done ? t('theory.goalDone') : t('theory.dailyGoal')}
         </Text>
         <Text variant="title3">{t(`theory.tiers.${levelTier(level)}`)}</Text>
@@ -331,7 +331,7 @@ function FeedbackToggle({ value }: { value: FeedbackMode }) {
 function ReadinessCard({ data }: { data: TheoryOverview }) {
   const { t } = useTranslation();
   const theme = useTheme();
-  const color = data.readiness.ready ? theme.success : data.readiness.score >= 50 ? theme.accent : theme.warning;
+  const color = data.readiness.ready ? theme.success : theme.accent;
   return (
     <Card>
       <View style={styles.readiness}>
@@ -382,7 +382,7 @@ export function TopicRow({ topic, divider }: { topic: TheoryOverview['topics'][n
             {topic.mastered}/{topic.total}
           </Text>
         </View>
-        <ProgressBar progress={topic.total ? topic.mastered / topic.total : 0} height={4} color={theme.success} />
+        <ProgressBar progress={topic.total ? topic.mastered / topic.total : 0} height={4} />
       </View>
     </PressableScale>
   );
@@ -401,11 +401,11 @@ export function Badge({ id, unlocked, large }: { id: keyof typeof ACHIEVEMENT_IC
             width: size,
             height: size,
             borderRadius: size / 2,
-            backgroundColor: unlocked ? theme.accentSoft : theme.surfaceRaised,
-            borderColor: unlocked ? theme.accent : theme.border,
+            backgroundColor: theme.surfaceRaised,
+            borderColor: unlocked ? theme.borderStrong : theme.border,
           },
         ]}>
-        <Icon icon={unlocked ? ACHIEVEMENT_ICONS[id] : Lock} size={size * 0.42} color={unlocked ? 'accentText' : 'textFaint'} />
+        <Icon icon={unlocked ? ACHIEVEMENT_ICONS[id] : Lock} size={size * 0.42} color={unlocked ? 'text' : 'textFaint'} />
       </View>
       <Text variant="caption" color={unlocked ? 'text' : 'textFaint'} align="center" numberOfLines={2}>
         {t(`theory.achievements.${id}.name`)}

@@ -13,7 +13,6 @@ import {
   Card,
   Chip,
   EmptyState,
-  Glow,
   Icon,
   ListDivider,
   ListRow,
@@ -79,7 +78,6 @@ function Result({ exam }: { exam: MockExamDetail }) {
       testID="exam-result">
       <Animated.View entering={FadeInDown.duration(400)}>
         <Card style={styles.hero}>
-          <Glow color={theme[style.color]} cx="50%" cy="10%" r="90%" opacity={0.12} />
           <Text variant="eyebrow" color="textMuted" align="center">
             {t('exam.resultTitle')} · {formatShortDate(exam.createdAt)}
           </Text>
@@ -101,7 +99,7 @@ function Result({ exam }: { exam: MockExamDetail }) {
             {t(`exam.outcomeBody.${exam.result}`)}
           </Text>
           <View style={styles.chips}>
-            <Chip tone="warning" label={t('session.minorCount', { count: exam.minor })} />
+            <Chip label={t('session.minorCount', { count: exam.minor })} />
             <Chip tone="danger" label={t('session.seriousCount', { count: exam.serious })} />
             <Chip label={`${formatKm(exam.session.distanceM / 1000)} ${t('common.km')} · ${formatDuration(exam.session.durationS)}`} />
           </View>
@@ -114,7 +112,6 @@ function Result({ exam }: { exam: MockExamDetail }) {
       {recommend ? (
         <Animated.View entering={FadeInDown.delay(100).duration(400)}>
           <Card>
-            <Glow color={theme.info} opacity={0.08} />
             <View style={styles.row}>
               <Icon icon={GraduationCap} color="info" />
               <Text variant="bodyStrong" color="info">

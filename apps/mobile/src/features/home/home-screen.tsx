@@ -12,7 +12,6 @@ import {
   Chip,
   ErrorState,
   Gauge,
-  Glow,
   Icon,
   IconButton,
   LoadingState,
@@ -33,7 +32,7 @@ import { dayPart, firstNameOf, formatDate, formatHours, formatKm } from '@/lib/f
 import type { Dashboard } from '@/models/dashboard';
 
 export const BAND_COLOR: Record<ReadinessBand, ThemeColor> = {
-  not_yet: 'warning',
+  not_yet: 'textMuted',
   almost: 'accent',
   ready: 'success',
 };
@@ -95,7 +94,7 @@ function Home({ data }: { data: Dashboard }) {
           {data.topMistakes.length ? (
             <View style={styles.chips}>
               {data.topMistakes.map((m) => (
-                <Chip key={m.category} tone="warning" label={`${t(`categories.${m.category}`)} · ${m.count}`} />
+                <Chip key={m.category} label={`${t(`categories.${m.category}`)} · ${m.count}`} />
               ))}
             </View>
           ) : (
@@ -129,7 +128,6 @@ function ProgressCard({ data }: { data: Dashboard }) {
 
   return (
     <Card style={styles.progressCard} onPress={() => router.navigate('/(tabs)/plan')} accessibilityLabel={stage?.title}>
-      <Glow cx="50%" cy="20%" r="80%" opacity={0.06} />
       <View style={styles.ringRow}>
         <ProgressRing
           progress={progress}
@@ -177,7 +175,7 @@ function TodayCard({ data }: { data: Dashboard }) {
   return (
     <Card glow testID="today-card">
       <View style={styles.todayHead}>
-        <Text variant="eyebrow" color="accentText">
+        <Text variant="eyebrow" color="textMuted">
           {t('home.today')}
         </Text>
         <Chip label={t('home.todayDuration')} icon={CalendarClock} />
@@ -191,8 +189,8 @@ function TodayCard({ data }: { data: Dashboard }) {
       <View style={styles.watch}>
         {stage.watch.slice(0, 2).map((line) => (
           <View key={line} style={styles.watchRow}>
-            <View style={[styles.watchIcon, { backgroundColor: theme.accentSoft }]}>
-              <Icon icon={Eye} size={14} color="accentText" />
+            <View style={[styles.watchIcon, { backgroundColor: theme.surfaceRaised }]}>
+              <Icon icon={Eye} size={14} color="textMuted" />
             </View>
             <Text variant="callout" style={styles.flex}>
               {line}
@@ -212,7 +210,6 @@ function TodayCard({ data }: { data: Dashboard }) {
 
 function ExamCountdown({ data }: { data: Dashboard }) {
   const { t } = useTranslation();
-  const theme = useTheme();
   const days = data.daysUntilExam;
 
   if (days === null) {
@@ -234,8 +231,7 @@ function ExamCountdown({ data }: { data: Dashboard }) {
   if (days === 0) {
     return (
       <Card>
-        <Glow color={theme.success} opacity={0.08} />
-        <Text variant="title3" color="success">
+        <Text variant="title3">
           {t('home.examNow')}
         </Text>
         <Text variant="callout" color="textMuted">

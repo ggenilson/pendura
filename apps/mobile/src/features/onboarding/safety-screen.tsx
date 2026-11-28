@@ -6,7 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { StyleSheet, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 
-import { Button, Card, Glow, Icon, IconButton, OptionCard, Screen, Text } from '@/components/kit';
+import { Button, Card, Icon, IconButton, OptionCard, Screen, Text } from '@/components/kit';
 import { Space } from '@/constants/theme';
 import { useOnboardingStore } from '@/features/onboarding/onboarding-store';
 import { useRefreshAll } from '@/hooks/use-data';
@@ -50,10 +50,10 @@ export default function SafetyScreen() {
       <IconButton icon={ArrowLeft} label={t('common.back')} onPress={() => router.back()} />
       <View style={styles.body}>
         <Animated.View entering={FadeInDown.duration(400)} style={styles.head}>
-          <View style={[styles.badge, { backgroundColor: theme.successSoft }]}>
-            <Icon icon={ShieldCheck} size={28} color="success" />
+          <View style={[styles.badge, { backgroundColor: theme.surfaceRaised }]}>
+            <Icon icon={ShieldCheck} size={28} color="text" />
           </View>
-          <Text variant="eyebrow" color="success">
+          <Text variant="eyebrow" color="textMuted">
             {t('safety.eyebrow')}
           </Text>
           <Text variant="title1" accessibilityRole="header">
@@ -63,7 +63,6 @@ export default function SafetyScreen() {
         </Animated.View>
         <Animated.View entering={FadeInDown.delay(120).duration(400)}>
           <Card padded={false}>
-            <Glow color={theme.success} opacity={0.05} />
             {items.map((line, index) => (
               <View key={line} style={[styles.item, index > 0 && { borderTopWidth: StyleSheet.hairlineWidth, borderColor: theme.border }]}>
                 <Icon icon={ICONS[index] ?? ShieldCheck} size={20} color="textMuted" />

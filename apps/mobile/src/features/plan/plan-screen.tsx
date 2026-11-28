@@ -73,7 +73,7 @@ function StageStop({ stage, data, last }: { stage: Stage; data: Dashboard; last:
             {Array.from({ length: 7 }, (_, i) => (
               <View
                 key={i}
-                style={[styles.dash, { backgroundColor: status === 'done' ? theme.success : theme.border }]}
+                style={[styles.dash, { backgroundColor: status === 'done' ? theme.borderStrong : theme.border }]}
               />
             ))}
           </View>
@@ -86,7 +86,7 @@ function StageStop({ stage, data, last }: { stage: Stage; data: Dashboard; last:
         onPress={() => router.push({ pathname: '/plan/[stageId]', params: { stageId: String(stage.id) } })}
         accessibilityLabel={`${t('stage.eyebrow', { n: stage.id })}: ${stage.title}. ${status === 'done' ? t('plan.done') : locked ? t('plan.locked') : t('plan.current')}`}>
         <View style={styles.cardHead}>
-          <Text variant="eyebrow" color={status === 'current' ? 'accentText' : status === 'done' ? 'success' : 'textMuted'}>
+          <Text variant="eyebrow" color={status === 'current' ? 'text' : 'textMuted'}>
             {status === 'current' ? t('plan.current') : status === 'done' ? t('plan.done') : locked ? t('plan.locked') : t('stage.eyebrow', { n: stage.id })}
           </Text>
           {!stage.free ? <Text variant="caption" color="textFaint">{t('plan.premium')}</Text> : null}
@@ -123,9 +123,9 @@ function Node({ status, number }: { status: StageStatus; number: number }) {
   }));
 
   const palette = {
-    done: { bg: theme.success, fg: theme.onAccent, border: theme.success },
+    done: { bg: theme.surfaceRaised, fg: theme.text, border: theme.borderStrong },
     current: { bg: theme.accent, fg: theme.onAccent, border: theme.accent },
-    open: { bg: theme.surfaceRaised, fg: theme.text, border: theme.accent },
+    open: { bg: theme.surfaceRaised, fg: theme.text, border: theme.border },
     locked: { bg: theme.surface, fg: theme.textFaint, border: theme.border },
   }[status];
 

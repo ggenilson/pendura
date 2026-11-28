@@ -18,12 +18,12 @@ export function Section({
   return (
     <View style={styles.section}>
       <View style={styles.header}>
-        <Text variant="eyebrow" color="textMuted" accessibilityRole="header">
+        <Text variant="title3" accessibilityRole="header">
           {title}
         </Text>
         {action ? (
           <Pressable onPress={action.onPress} hitSlop={12} accessibilityRole="button">
-            <Text variant="calloutStrong" color="accentText">
+            <Text variant="calloutStrong" style={styles.action}>
               {action.label}
             </Text>
           </Pressable>
@@ -35,6 +35,7 @@ export function Section({
 }
 
 const styles = StyleSheet.create({
-  section: { gap: Space.md },
+  section: { gap: Space.md, marginTop: Space.sm },
+  action: { textDecorationLine: 'underline' },
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: Space.xxs },
 });

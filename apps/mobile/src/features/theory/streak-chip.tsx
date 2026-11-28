@@ -13,12 +13,12 @@ export function StreakChip({ streak }: { streak: number }) {
   const alive = streak > 0;
   return (
     <View
-      style={[styles.chip, { backgroundColor: alive ? theme.accentSoft : theme.surfaceRaised }]}
+      style={[styles.chip, { backgroundColor: theme.surfaceRaised }]}
       accessible
       accessibilityLabel={alive ? t('theory.streak', { count: streak }) : t('theory.streakZero')}
       testID="theory-streak">
       <Icon icon={Flame} size={16} color={alive ? 'accentText' : 'textFaint'} strokeWidth={2.4} />
-      <Text variant="calloutStrong" color={alive ? 'accentText' : 'textMuted'}>
+      <Text variant="calloutStrong" color={alive ? 'text' : 'textMuted'}>
         {streak}
       </Text>
     </View>

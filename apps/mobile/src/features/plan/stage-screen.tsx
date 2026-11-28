@@ -13,14 +13,13 @@ import {
   Chip,
   Confetti,
   EmptyState,
-  Glow,
   Icon,
   LoadingState,
   Screen,
   Text,
   type IconComponent,
 } from '@/components/kit';
-import { Font, Space, type ThemeColor } from '@/constants/theme';
+import { Space, type ThemeColor } from '@/constants/theme';
 import { stageById, type Stage } from '@/content/stages';
 import { stageStatus } from '@/features/plan/stage-status';
 import { useDashboard, useRefreshAll } from '@/hooks/use-data';
@@ -41,7 +40,6 @@ export default function StageScreen() {
 
 function StageDetail({ stage }: { stage: Stage }) {
   const { t } = useTranslation();
-  const theme = useTheme();
   const insets = useSafeAreaInsets();
   const { data } = useDashboard();
   const refreshAll = useRefreshAll();
@@ -80,12 +78,8 @@ function StageDetail({ stage }: { stage: Stage }) {
     <View style={styles.flex}>
       <Screen topInset={false} contentStyle={{ paddingTop: insets.top + 56 }} testID="stage-detail">
         <Animated.View entering={FadeInDown.duration(400)} style={styles.hero}>
-          <Glow cx="10%" cy="0%" r="100%" opacity={0.08} />
-          <Text style={[styles.bigNumber, { color: theme.surfaceRaised }]} accessible={false}>
-            {stage.id}
-          </Text>
           <View style={styles.heroText}>
-            <Text variant="eyebrow" color="accentText">
+            <Text variant="eyebrow" color="textMuted">
               {t('stage.eyebrow', { n: stage.id })}
             </Text>
             <Text variant="title1" accessibilityRole="header">
@@ -95,9 +89,9 @@ function StageDetail({ stage }: { stage: Stage }) {
             <View style={styles.chips}>
               <Chip label={t('stage.recommended', { count: stage.sessions })} />
               {status === 'done' && row?.completedAt ? (
-                <Chip tone="success" icon={CircleCheck} label={t('stage.completedOn', { date: formatDate(row.completedAt) })} />
+                <Chip icon={CircleCheck} label={t('stage.completedOn', { date: formatDate(row.completedAt) })} />
               ) : null}
-              {!stage.free ? <Chip tone="accent" label={t('plan.premium')} /> : null}
+              {!stage.free ? <Chip label={t('plan.premium')} /> : null}
             </View>
           </View>
         </Animated.View>
@@ -109,8 +103,8 @@ function StageDetail({ stage }: { stage: Stage }) {
         <Animated.View entering={FadeInDown.delay(140).duration(400)}>
           <Card glow>
             <View style={styles.blockHead}>
-              <Icon icon={Flag} size={18} color="accentText" />
-              <Text variant="eyebrow" color="accentText">
+              <Icon icon={Flag} size={18} color="textMuted" />
+              <Text variant="eyebrow" color="textMuted">
                 {t('stage.advance')}
               </Text>
             </View>
@@ -128,7 +122,7 @@ function StageDetail({ stage }: { stage: Stage }) {
           <Bullets items={stage.mistakes} color="warning" />
         </Block>
         <Block index={6} icon={Lightbulb} title={t('stage.tutorTips')}>
-          <Bullets items={stage.tutorTips} color="success" />
+          <Bullets items={stage.tutorTips} color="textMuted" />
         </Block>
 
         <View style={styles.actions}>
@@ -206,8 +200,7 @@ function Bullets({ items, color, numbered }: { items: string[]; color: ThemeColo
 
 const styles = StyleSheet.create({
   flex: { flex: 1 },
-  hero: { minHeight: 180, justifyContent: 'flex-end' },
-  bigNumber: { position: 'absolute', right: -8, top: -36, fontFamily: Font.display, fontSize: 200, lineHeight: 210, letterSpacing: -10 },
+  hero: { justifyContent: 'flex-end' },
   heroText: { gap: Space.sm },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: Space.sm, marginTop: Space.sm },
   blockHead: { flexDirection: 'row', alignItems: 'center', gap: Space.sm, marginBottom: Space.md },

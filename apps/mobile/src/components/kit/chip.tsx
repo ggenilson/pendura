@@ -36,7 +36,7 @@ export function Chip({
   testID?: string;
 }) {
   const theme = useTheme();
-  const colors = selected ? { fg: 'onAccent' as const, bg: 'accent' as const } : TONES[tone];
+  const colors = selected ? { fg: 'bg' as const, bg: 'text' as const } : TONES[tone];
   const body = (
     <>
       {icon ? <Icon icon={icon} size={14} color={colors.fg} /> : null}

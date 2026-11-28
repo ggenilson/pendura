@@ -6,7 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { Share, StyleSheet, View } from 'react-native';
 import Animated, { FadeIn, FadeInDown, ZoomIn } from 'react-native-reanimated';
 
-import { Button, Card, Glow, IconButton, Screen, Text } from '@/components/kit';
+import { Button, Card, IconButton, Screen, Text } from '@/components/kit';
 import { Font, Radius, Space } from '@/constants/theme';
 import { useLearner } from '@/hooks/use-data';
 import { haptics } from '@/hooks/use-haptics';
@@ -48,7 +48,6 @@ export default function InviteScreen() {
         </Animated.View>
         <Animated.View entering={ZoomIn.delay(150).springify().damping(16)}>
           <Card glow style={styles.codeCard}>
-            <Glow cx="50%" cy="50%" r="70%" opacity={0.1} />
             <Text variant="eyebrow" color="textMuted" align="center">
               {t('invite.codeLabel')}
             </Text>

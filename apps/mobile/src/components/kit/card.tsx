@@ -5,7 +5,6 @@ import { Radius, Space } from '@/constants/theme';
 import { haptics } from '@/hooks/use-haptics';
 import { useTheme } from '@/hooks/use-theme';
 
-import { Glow } from './glow';
 import { PressableScale } from './pressable-scale';
 
 export function Card({
@@ -22,7 +21,7 @@ export function Card({
   children: ReactNode;
   style?: StyleProp<ViewStyle>;
   onPress?: () => void;
-  /** The amber glow reserved for the screen's main card. */
+  /** The screen's main card: a slightly stronger border, nothing louder. */
   glow?: boolean;
   raised?: boolean;
   padded?: boolean;
@@ -40,12 +39,7 @@ export function Card({
     padded && styles.padded,
     style,
   ];
-  const content = (
-    <>
-      {glow ? <Glow /> : null}
-      {children}
-    </>
-  );
+  const content = children;
   if (!onPress) {
     return (
       <View style={cardStyle} testID={testID}>
