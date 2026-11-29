@@ -12,11 +12,21 @@ import { sessionRepository } from '@/repositories/session-repository';
 export function useStartSession() {
   const begin = useDriveStore((s) => s.begin);
   return useMutation({
-    mutationFn: async ({ kind, stage }: { kind: SessionKind; stage: StageNumber }) => {
+    mutationFn: async ({
+      kind,
+      stage,
+      routeId = null,
+      voice = false,
+    }: {
+      kind: SessionKind;
+      stage: StageNumber;
+      routeId?: string | null;
+      voice?: boolean;
+    }) => {
       const tracking = await startTracking();
-      const id = await sessionRepository.start(kind, stage);
+      const id = await sessionRepository.start(kind, stage, routeId);
       const startedAt = new Date().toISOString();
-      begin({ id, kind, startedAt, stage, tracking });
+      begin({ id, kind, startedAt, stage, tracking, routeId, voice });
       await activateKeepAwakeAsync('drive').catch(() => undefined);
       haptics.thump();
       return id;

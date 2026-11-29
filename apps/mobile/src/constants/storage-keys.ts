@@ -5,4 +5,5 @@ export const StorageKey = {
   CLOUD_TRAILS: 'pendura.cloudTrails',
   TRAILS_CLEAR_PENDING: 'pendura.trailsClearPending',
   LAST_SYNC: 'pendura.lastSync',
+  VOICE_CUES: 'pendura.voiceCues',
 } as const;

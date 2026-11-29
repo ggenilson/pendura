@@ -1,7 +1,8 @@
 import { useMutation } from '@tanstack/react-query';
 import { router, useLocalSearchParams } from 'expo-router';
-import { Check, CircleAlert, Clock, Gauge as GaugeIcon, House, MapPinned, Route } from 'lucide-react-native';
-import { useState } from 'react';
+import { errorsNearPoints, reachedPoints } from '@pendura/shared';
+import { Check, Circle, CircleAlert, CircleCheck, Clock, Gauge as GaugeIcon, House, MapPinned, Route } from 'lucide-react-native';
+import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
 import { KeyboardAwareScrollView } from 'react-native-keyboard-controller';
@@ -24,10 +25,11 @@ import {
 import { Gutter, Space, TutorTouch } from '@/constants/theme';
 import { stageById } from '@/content/stages';
 import { RouteTrace } from '@/features/session/route-trace';
-import { useRefreshAll, useSessionDetail } from '@/hooks/use-data';
+import { useExamCenter, useLearner, useRefreshAll, useSessionDetail } from '@/hooks/use-data';
 import { haptics } from '@/hooks/use-haptics';
 import { useTheme } from '@/hooks/use-theme';
 import { formatDuration, formatKm, formatShortDate } from '@/lib/format';
+import type { CriticalPoint, TrainingRoute } from '@/models/exam-center';
 import type { SessionDetail, TutorRating } from '@/models/session';
 import { sessionRepository } from '@/repositories/session-repository';
 
@@ -62,6 +64,7 @@ function Summary({ session, reviewing }: { session: SessionDetail; reviewing: bo
   const minor = session.errors.filter((e) => e.severity === 'minor').length;
   const serious = session.errors.length - minor;
   const complete = rating.calm && rating.control && rating.attention;
+  const routeReport = useRouteReport(session);
 
   const save = useMutation({
     mutationFn: () => sessionRepository.rate(session.id, rating as TutorRating, notes),
@@ -103,7 +106,13 @@ function Summary({ session, reviewing }: { session: SessionDetail; reviewing: bo
 
       <Animated.View entering={FadeInDown.delay(160).duration(400)}>
         {session.path.length > 1 ? (
-          <RouteTrace path={session.path} errors={session.errors} width={width - Gutter * 2} height={240} />
+          <RouteTrace
+            path={session.path}
+            errors={session.errors}
+            planned={routeReport?.planned}
+            width={width - Gutter * 2}
+            height={240}
+          />
         ) : (
           <Card>
             <View style={styles.noPath}>
@@ -122,6 +131,12 @@ function Summary({ session, reviewing }: { session: SessionDetail; reviewing: bo
         <Metric icon={GaugeIcon} label={t('session.avgSpeed')} value={session.avgSpeedKmh} unit={t('common.kmh')} />
         <Metric icon={CircleAlert} label={t('session.errors')} value={session.errors.length} tone={serious ? 'danger' : undefined} />
       </Animated.View>
+
+      {routeReport ? (
+        <Animated.View entering={FadeInDown.delay(250).duration(400)}>
+          <RouteCard report={routeReport} />
+        </Animated.View>
+      ) : null}
 
       {byCategory.length ? (
         <Animated.View entering={FadeInDown.delay(280).duration(400)}>
@@ -180,6 +195,64 @@ function Summary({ session, reviewing }: { session: SessionDetail; reviewing: bo
         <Button label={t('session.backHome')} icon={House} variant="ghost" onPress={() => router.dismissTo('/(tabs)')} />
       </View>
     </KeyboardAwareScrollView>
+  );
+}
+
+interface RouteReport {
+  route: TrainingRoute;
+  points: { point: CriticalPoint; reached: boolean; errors: number }[];
+  planned: { path: TrainingRoute['path']; points: (CriticalPoint & { reached: boolean })[] };
+}
+
+/** For a session driven on a practice route: which critical points it went through, and the mistakes at each. */
+function useRouteReport(session: SessionDetail): RouteReport | null {
+  const { data: learner } = useLearner();
+  const center = useExamCenter(learner?.examCenterId);
+  return useMemo(() => {
+    const route = session.routeId ? center?.routes.find((r) => r.id === session.routeId) : undefined;
+    if (!route || !center) return null;
+    const byId = new Map(center.points.map((p) => [p.id, p]));
+    const ordered = route.pointIds.map((id) => byId.get(id)).filter((p): p is CriticalPoint => Boolean(p));
+    const reached = reachedPoints(session.path, ordered);
+    const near = errorsNearPoints(
+      session.errors.flatMap((e) => (e.location ? [e.location] : [])),
+      ordered,
+    );
+    return {
+      route,
+      points: ordered.map((point) => ({ point, reached: reached.has(point.id), errors: near.get(point.id) ?? 0 })),
+      planned: { path: route.path, points: ordered.map((p) => ({ ...p, reached: reached.has(p.id) })) },
+    };
+  }, [session, center]);
+}
+
+function RouteCard({ report }: { report: RouteReport }) {
+  const { t } = useTranslation();
+  const done = report.points.filter((p) => p.reached).length;
+  return (
+    <Card testID="summary-route">
+      <Text variant="title3">{report.route.name}</Text>
+      <Text variant="callout" color="textMuted">
+        {t('session.routePoints', { done, total: report.points.length })}
+      </Text>
+      <View style={styles.routePoints}>
+        {report.points.map(({ point, reached, errors }) => (
+          <View key={point.id} style={styles.routePoint}>
+            <Icon icon={reached ? CircleCheck : Circle} size={20} color={reached ? 'text' : 'textFaint'} />
+            <View style={styles.flex}>
+              <Text variant="callout" numberOfLines={1}>
+                {point.name}
+              </Text>
+              <Text variant="caption" color="textMuted">
+                {t(`map.types.${point.type}`)}
+                {reached ? '' : ` · ${t('session.pointMissed')}`}
+              </Text>
+            </View>
+            {errors ? <Chip label={t('session.errorsHere', { count: errors })} /> : null}
+          </View>
+        ))}
+      </View>
+    </Card>
   );
 }
 
@@ -278,6 +351,8 @@ const styles = StyleSheet.create({
   metric: { flexBasis: '47%', flexGrow: 1, gap: Space.sm, padding: Space.lg },
   metricValue: { flexDirection: 'row', alignItems: 'baseline', gap: Space.xs },
   errorList: { gap: Space.md },
+  routePoints: { gap: Space.md, marginTop: Space.lg },
+  routePoint: { flexDirection: 'row', alignItems: 'center', gap: Space.md },
   errorRow: { flexDirection: 'row', alignItems: 'center', gap: Space.sm },
   questions: { gap: Space.lg, marginVertical: Space.xl },
   scaleBlock: { gap: Space.sm },

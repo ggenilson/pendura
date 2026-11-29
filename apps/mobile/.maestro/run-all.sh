@@ -14,4 +14,6 @@ for flow in onboarding tabs session mock-exam theory language review; do
 done
 echo "▶ moving-lock"
 "$dir/moving-lock.sh"
+echo "▶ route-practice"
+"$dir/route-practice.sh"
 xcrun simctl location "$device" set 41.1500,-8.6100

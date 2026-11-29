@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { Flag, Lock, Navigation, OctagonX, Square } from 'lucide-react-native';
+import { Flag, Lock, MapPin, Navigation, OctagonX, Square } from 'lucide-react-native';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Alert, StyleSheet, View } from 'react-native';
@@ -11,6 +11,7 @@ import { DriveColors, Font, Gutter, Radius, Space } from '@/constants/theme';
 import { useDriveStore, useIsMoving } from '@/features/session/drive-store';
 import { LogErrorPanel } from '@/features/session/log-error-panel';
 import { useElapsed, useEndSession, useLiveSession } from '@/features/session/use-live-session';
+import { useRouteGuide } from '@/features/session/use-route-guide';
 import { haptics } from '@/hooks/use-haptics';
 import { formatClock, formatKm } from '@/lib/format';
 import { sessionRepository } from '@/repositories/session-repository';
@@ -32,6 +33,7 @@ export default function DriveScreen() {
   const elapsed = useElapsed(startedAt);
   const endSession = useEndSession();
   useLiveSession();
+  const guide = useRouteGuide();
 
   const last = errors[errors.length - 1];
   const [dismissedId, setDismissedId] = useState<string | null>(null);
@@ -100,6 +102,31 @@ export default function DriveScreen() {
             <Text style={styles.kmUnit}>{t('common.km')}</Text>
           </View>
         </View>
+        {guide ? (
+          <View
+            testID="drive-next-point"
+            accessible
+            accessibilityLiveRegion="polite"
+            accessibilityLabel={
+              `${guide.next ? t('session.nextPoint') : t('session.routeDone', { count: guide.total })} · ${guide.reached}/${guide.total}` +
+              (guide.next ? `: ${t(`map.types.${guide.next.point.type}`)}` : '')
+            }
+            style={styles.next}>
+            <View style={styles.nextHead}>
+              <Icon icon={MapPin} size={14} tint={DriveColors.textMuted} />
+              <Text style={styles.nextLabel}>
+                {guide.next ? t('session.nextPoint') : t('session.routeDone', { count: guide.total })}
+                {` · ${guide.reached}/${guide.total}`}
+              </Text>
+            </View>
+            {guide.next ? (
+              <Text style={styles.nextText} numberOfLines={1}>
+                {t(`map.types.${guide.next.point.type}`)}
+                {guide.next.distanceM !== null ? ` · ${formatDistance(guide.next.distanceM, t('common.km'))}` : ''}
+              </Text>
+            ) : null}
+          </View>
+        ) : null}
         {moving ? (
           <Animated.View entering={FadeIn} exiting={FadeOut} style={styles.lockRow} accessibilityLiveRegion="polite">
             <Icon icon={Lock} size={14} tint={DriveColors.textMuted} />
@@ -151,7 +178,16 @@ export default function DriveScreen() {
   );
 }
 
+/** "350 m" up close, "1,2 km" further away. */
+function formatDistance(m: number, km: string) {
+  return m < 1000 ? `${Math.round(m / 10) * 10} m` : `${formatKm(m / 1000)} ${km}`;
+}
+
 const styles = StyleSheet.create({
+  next: { alignItems: 'center', gap: Space.xs, marginTop: Space.xl, paddingHorizontal: Space.lg },
+  nextHead: { flexDirection: 'row', alignItems: 'center', gap: Space.sm },
+  nextLabel: { fontFamily: Font.medium, fontSize: 15, lineHeight: 20, color: DriveColors.textMuted },
+  nextText: { fontFamily: Font.semiBold, fontSize: 24, lineHeight: 30, color: DriveColors.text },
   screen: { flex: 1, backgroundColor: DriveColors.bg, paddingHorizontal: Gutter },
   status: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   pill: { flexDirection: 'row', alignItems: 'center', gap: Space.sm, paddingHorizontal: Space.md, height: 32, borderRadius: Radius.chip },

@@ -1,0 +1,59 @@
+# A practice session on a route picked on the map (§4.4, §4.5): the route card and voice cues
+# on the prepare screen, the next critical point in Drive Mode, and the points driven in the
+# summary. Run it with ./.maestro/route-practice.sh, which drives the simulator along route r1.
+appId: pt.pendura.app
+---
+- launchApp:
+    permissions:
+      location: always
+- extendedWaitUntil:
+    visible: { id: "today-card" }
+    timeout: 15000
+- tapOn: { id: "tab-map" }
+- tapOn: { id: "route-r1" }
+- tapOn: { id: "route-practise" }
+- assertVisible: { id: "prepare-route" }
+- assertVisible: { id: "prepare-voice" }
+- takeScreenshot: 70-prepare-route
+- scrollUntilVisible:
+    element: { id: "check-phone" }
+    direction: DOWN
+    centerElement: true
+- tapOn: { id: "check-phone" }
+- tapOn: { id: "check-mirrors" }
+- scrollUntilVisible:
+    element: { id: "check-seatbelt" }
+    direction: DOWN
+    centerElement: true
+- tapOn: { id: "check-seatbelt" }
+- tapOn: { id: "prepare-start" }
+- extendedWaitUntil:
+    visible: { id: "drive-next-point" }
+    timeout: 15000
+- takeScreenshot: 71-drive-next-point
+# route-practice.sh moves the simulator along the route; every point gets ticked off.
+- extendedWaitUntil:
+    visible: "Próximo ponto · 2/5.*"
+    timeout: 90000
+- takeScreenshot: 72-drive-progress
+- extendedWaitUntil:
+    visible: "Pontos do percurso feitos · 5/5"
+    timeout: 300000
+- takeScreenshot: 73-drive-route-done
+- tapOn: { id: "drive-end" }
+- tapOn: "Sim, terminar"
+- extendedWaitUntil:
+    visible: "Sessão concluída"
+    timeout: 15000
+- scrollUntilVisible:
+    element: { id: "summary-route" }
+    direction: DOWN
+- assertVisible: "Passaste por 5 de 5 pontos difíceis."
+- takeScreenshot: 74-summary-route
+- scrollUntilVisible:
+    element: { id: "summary-save" }
+    direction: DOWN
+- tapOn: "Voltar ao início"
+- extendedWaitUntil:
+    visible: { id: "today-card" }
+    timeout: 10000

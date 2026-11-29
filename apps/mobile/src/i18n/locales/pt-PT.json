@@ -275,7 +275,18 @@
     "minorCount_one": "{{count}} leve",
     "minorCount_other": "{{count}} leves",
     "seriousCount_one": "{{count}} grave",
-    "seriousCount_other": "{{count}} graves"
+    "seriousCount_other": "{{count}} graves",
+    "route": "Percurso",
+    "voiceCues": "Avisos por voz",
+    "voiceCuesHint": "A app diz cada ponto difícil quando te aproximas.",
+    "voiceAhead": "Daqui a {{distance}} metros: {{type}}. {{tip}}",
+    "nextPoint": "Próximo ponto",
+    "routeDone_one": "Ponto do percurso feito",
+    "routeDone_other": "Pontos do percurso feitos",
+    "routePoints": "Passaste por {{done}} de {{total}} pontos difíceis.",
+    "pointMissed": "não passaste aqui",
+    "errorsHere_one": "{{count}} erro aqui",
+    "errorsHere_other": "{{count}} erros aqui"
   },
   "exam": {
     "title": "Exame",

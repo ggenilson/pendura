@@ -1,28 +1,27 @@
 import { Camera, GeoJSONSource, Layer, Map, ViewAnnotation, type CameraRef } from '@maplibre/maplibre-react-native';
 import { BlurView } from 'expo-blur';
 import { router } from 'expo-router';
-import { GraduationCap, MapPin, Route as RouteIcon } from 'lucide-react-native';
+import { GraduationCap, MapPin, Play, Route as RouteIcon } from 'lucide-react-native';
 import { useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { Chip, EmptyState, Icon, PressableScale, Screen, Text, TAB_BAR_CLEARANCE } from '@/components/kit';
+import { Button, Chip, EmptyState, Icon, PressableScale, Screen, Text, TAB_BAR_CLEARANCE } from '@/components/kit';
 import { Gutter, Radius, Space } from '@/constants/theme';
 import { darkMapStyle } from '@/features/map/map-style';
 import { POINT_STYLE } from '@/features/map/point-types';
-import { useLearner } from '@/hooks/use-data';
+import { useExamCenter, useLearner } from '@/hooks/use-data';
 import { currentLocale } from '@/i18n';
 import { haptics } from '@/hooks/use-haptics';
 import { useScheme, useTheme } from '@/hooks/use-theme';
 import type { ExamCenter, TrainingRoute } from '@/models/exam-center';
-import { examCenterRepository } from '@/repositories/exam-center-repository';
 
 /** Exam-area map (§4.4): critical points and practice routes around the chosen exam centre. */
 export default function MapScreen() {
   const { t } = useTranslation();
   const { data: learner } = useLearner();
-  const center = examCenterRepository.byId(learner?.examCenterId ?? null);
+  const center = useExamCenter(learner?.examCenterId);
   if (!center) {
     return (
       <Screen tabBar>
@@ -75,7 +74,7 @@ function CenterMap({ center }: { center: ExamCenter }) {
     setSelected(next);
     if (next) {
       camera.current?.fitBounds(boundsOf(route), {
-        padding: { top: insets.top + 120, bottom: TAB_BAR_CLEARANCE + 160, left: 48, right: 48 },
+        padding: { top: insets.top + 120, bottom: TAB_BAR_CLEARANCE + 230, left: 48, right: 48 },
         duration: 900,
       });
     } else {
@@ -200,6 +199,16 @@ function CenterMap({ center }: { center: ExamCenter }) {
             );
           })}
         </ScrollView>
+        {selected ? (
+          <View style={styles.practise}>
+            <Button
+              testID="route-practise"
+              icon={Play}
+              label={t('map.practiseRoute')}
+              onPress={() => router.push({ pathname: '/session/prepare', params: { route: selected } })}
+            />
+          </View>
+        ) : null}
         <Text variant="caption" color="textMuted" style={styles.attribution}>
           {t('map.attribution')} · {t('map.noMotorways')}
         </Text>
@@ -231,4 +240,5 @@ const styles = StyleSheet.create({
   routeCard: { width: 230, borderRadius: Radius.card, borderWidth: 1.5, padding: Space.lg, gap: Space.xs },
   routeHead: { flexDirection: 'row', alignItems: 'center', gap: Space.sm },
   attribution: { paddingHorizontal: Gutter },
+  practise: { paddingHorizontal: Gutter },
 });

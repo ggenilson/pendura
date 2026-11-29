@@ -275,7 +275,18 @@
     "minorCount_one": "{{count}} minor",
     "minorCount_other": "{{count}} minor",
     "seriousCount_one": "{{count}} serious",
-    "seriousCount_other": "{{count}} serious"
+    "seriousCount_other": "{{count}} serious",
+    "route": "Route",
+    "voiceCues": "Voice cues",
+    "voiceCuesHint": "The app reads out each tricky spot as you get close.",
+    "voiceAhead": "In {{distance}} metres: {{type}}. {{tip}}",
+    "nextPoint": "Next spot",
+    "routeDone_one": "Route spot done",
+    "routeDone_other": "All route spots done",
+    "routePoints": "You drove through {{done}} of {{total}} tricky spots.",
+    "pointMissed": "not driven",
+    "errorsHere_one": "{{count}} mistake here",
+    "errorsHere_other": "{{count}} mistakes here"
   },
   "exam": {
     "title": "Exam",

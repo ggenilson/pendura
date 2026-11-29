@@ -2,20 +2,23 @@ import { isPeakHour, STAGE_COUNT, type StageNumber } from '@pendura/shared';
 import * as Battery from 'expo-battery';
 import * as Linking from 'expo-linking';
 import { router, useLocalSearchParams } from 'expo-router';
-import { BatteryLow, Clock, MapPin, ShieldCheck, Smartphone, SquareUserRound, X } from 'lucide-react-native';
+import { BatteryLow, Clock, MapPin, Route as RouteIcon, ShieldCheck, Smartphone, SquareUserRound, Volume2, X } from 'lucide-react-native';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { ScrollView, StyleSheet, Switch, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { Button, Card, Chip, Icon, IconButton, OptionCard, Text, type IconComponent } from '@/components/kit';
+import { Button, Card, Chip, Icon, IconButton, ListDivider, ListRow, OptionCard, Text, type IconComponent } from '@/components/kit';
+import { StorageKey } from '@/constants/storage-keys';
 import { Gutter, Space } from '@/constants/theme';
 import { PRE_DRIVE_CHECKLIST, stageById, type ChecklistItem } from '@/content/stages';
 import { stageStatus } from '@/features/plan/stage-status';
 import { useStartSession } from '@/features/session/use-start-session';
-import { useDashboard } from '@/hooks/use-data';
+import { useDashboard, useExamCenter } from '@/hooks/use-data';
+import { currentLocale } from '@/i18n';
 import { useTheme } from '@/hooks/use-theme';
 import { isApiError } from '@/lib/api-error';
+import { deviceStorage } from '@/lib/device-storage';
 import { errorMessage } from '@/lib/error-messages';
 
 const CHECK_ICONS: Record<ChecklistItem, IconComponent> = {
@@ -29,13 +32,20 @@ export default function PrepareScreen() {
   const { t } = useTranslation();
   const theme = useTheme();
   const insets = useSafeAreaInsets();
-  const params = useLocalSearchParams<{ stage?: string; kind?: string }>();
+  const params = useLocalSearchParams<{ stage?: string; kind?: string; route?: string }>();
   const kind = params.kind === 'mock' ? 'mock' : 'practice';
   const { data } = useDashboard();
   const initialStage = Number(params.stage) || data?.learner.currentStage || 1;
   const [stage, setStage] = useState<StageNumber>(Math.min(STAGE_COUNT, Math.max(1, initialStage)) as StageNumber);
   const [checked, setChecked] = useState<Record<ChecklistItem, boolean>>({ phone: false, mirrors: false, seatbelt: false });
   const [battery, setBattery] = useState<number | null>(null);
+  const center = useExamCenter(data?.learner.examCenterId);
+  const route = kind === 'practice' && params.route ? (center?.routes.find((r) => r.id === params.route) ?? null) : null;
+  const [voice, setVoice] = useState(() => deviceStorage.read<boolean>(StorageKey.VOICE_CUES) ?? true);
+  const toggleVoice = (on: boolean) => {
+    setVoice(on);
+    deviceStorage.write(StorageKey.VOICE_CUES, on);
+  };
   const start = useStartSession();
   const info = stageById(stage);
   const peak = isPeakHour();
@@ -49,7 +59,7 @@ export default function PrepareScreen() {
 
   const go = () =>
     start.mutate(
-      { kind, stage: kind === 'mock' ? 8 : stage },
+      { kind, stage: kind === 'mock' ? 8 : stage, routeId: route?.id ?? null, voice: Boolean(route) && voice },
       { onSuccess: () => router.replace(kind === 'mock' ? '/exam/run' : '/session/drive') },
     );
 
@@ -89,6 +99,40 @@ export default function PrepareScreen() {
             ) : null}
           </View>
         )}
+
+        {route ? (
+          <View style={styles.block} testID="prepare-route">
+            <Text variant="eyebrow" color="textMuted">
+              {t('session.route')}
+            </Text>
+            <Card padded={false}>
+              <ListRow
+                icon={RouteIcon}
+                title={route.name}
+                subtitle={t('map.routeMeta', {
+                  km: (route.distanceM / 1000).toLocaleString(currentLocale(), { maximumFractionDigits: 1 }),
+                  min: Math.round(route.durationS / 60),
+                  points: route.pointIds.length,
+                })}
+              />
+              <ListDivider />
+              <ListRow
+                icon={Volume2}
+                title={t('session.voiceCues')}
+                subtitle={t('session.voiceCuesHint')}
+                trailing={
+                  <Switch
+                    testID="prepare-voice"
+                    value={voice}
+                    onValueChange={toggleVoice}
+                    trackColor={{ true: theme.accent, false: theme.surfaceRaised }}
+                    accessibilityLabel={t('session.voiceCues')}
+                  />
+                }
+              />
+            </Card>
+          </View>
+        ) : null}
 
         {peak ? <Warning icon={Clock} text={t('session.peak')} /> : null}
         {battery !== null && battery < 20 ? <Warning icon={BatteryLow} text={t('session.battery', { level: battery })} /> : null}

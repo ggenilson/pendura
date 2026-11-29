@@ -21,12 +21,13 @@ interface Projected {
 }
 
 /** Equirectangular projection into the box, keeping the path's aspect ratio. */
-function projectPath(path: LatLng[], width: number, height: number): Projected {
-  if (path.length === 0) return { d: '', length: 0, start: null, end: null, project: () => ({ x: width / 2, y: height / 2 }) };
-  const lat0 = path.reduce((s, p) => s + p.latitude, 0) / path.length;
+function projectPath(path: LatLng[], width: number, height: number, extra: LatLng[] = []): Projected {
+  const all = [...path, ...extra];
+  if (all.length === 0) return { d: '', length: 0, start: null, end: null, project: () => ({ x: width / 2, y: height / 2 }) };
+  const lat0 = all.reduce((s, p) => s + p.latitude, 0) / all.length;
   const k = Math.cos((lat0 * Math.PI) / 180);
-  const xs = path.map((p) => p.longitude * k);
-  const ys = path.map((p) => -p.latitude);
+  const xs = all.map((p) => p.longitude * k);
+  const ys = all.map((p) => -p.latitude);
   const minX = Math.min(...xs);
   const maxX = Math.max(...xs);
   const minY = Math.min(...ys);
@@ -46,8 +47,14 @@ function projectPath(path: LatLng[], width: number, height: number): Projected {
     length += Math.hypot(points[i].x - points[i - 1].x, points[i].y - points[i - 1].y);
   }
   const d = points.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(' ');
-  return { d, length, start: points[0], end: points[points.length - 1], project };
+  return { d, length, start: points[0] ?? null, end: points[points.length - 1] ?? null, project };
 }
+
+const toD = (path: LatLng[], project: Projected['project']) =>
+  path
+    .map(project)
+    .map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`)
+    .join(' ');
 
 /**
  * The session's path drawing itself in 1.2 s (§6.5) on a stylised night map, with the mistakes
@@ -56,18 +63,25 @@ function projectPath(path: LatLng[], width: number, height: number): Projected {
 export function RouteTrace({
   path,
   errors = [],
+  planned,
   width,
   height = 220,
 }: {
   path: LatLng[];
   errors?: SessionError[];
+  /** The practice route that was picked, drawn dashed underneath, with its critical points. */
+  planned?: { path: LatLng[]; points: (LatLng & { id: string; reached: boolean })[] };
   width: number;
   height?: number;
 }) {
   const theme = useTheme();
   const reduceMotion = useReducedMotion();
   const progress = useSharedValue(reduceMotion ? 1 : 0);
-  const projected = useMemo(() => projectPath(path, width, height), [path, width, height]);
+  const projected = useMemo(
+    () => projectPath(path, width, height, planned ? [...planned.path, ...planned.points] : []),
+    [path, width, height, planned],
+  );
+  const plannedD = useMemo(() => (planned ? toD(planned.path, projected.project) : ''), [planned, projected]);
 
   useEffect(() => {
     if (reduceMotion) return;
@@ -95,6 +109,23 @@ export function RouteTrace({
         {Array.from({ length: Math.ceil(height / grid) }, (_, i) => (
           <Line key={`h${i}`} x1={0} y1={i * grid} x2={width} y2={i * grid} stroke={theme.lane} strokeWidth={1} />
         ))}
+        {plannedD ? (
+          <Path d={plannedD} stroke={theme.textFaint} strokeWidth={3} strokeDasharray={[6, 6]} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        ) : null}
+        {planned?.points.map((pt) => {
+          const p = projected.project(pt);
+          return (
+            <Circle
+              key={pt.id}
+              cx={p.x}
+              cy={p.y}
+              r={6}
+              fill={pt.reached ? theme.text : theme.surfaceSunken}
+              stroke={pt.reached ? theme.bg : theme.textMuted}
+              strokeWidth={2}
+            />
+          );
+        })}
         {projected.d ? (
           <>
             <Path d={projected.d} stroke={theme.bg} strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" fill="none" opacity={0.7} />

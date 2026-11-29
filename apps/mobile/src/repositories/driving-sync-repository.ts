@@ -48,7 +48,7 @@ interface LearnerRow {
 interface SessionRow {
   id: string; kind: 'practice' | 'mock'; stage: number; started_at: string; ended_at: string | null; distance_m: number;
   duration_s: number; avg_speed_kmh: number; rating_calm: number | null; rating_control: number | null;
-  rating_attention: number | null; notes: string | null;
+  rating_attention: number | null; notes: string | null; route_id: string | null;
 }
 interface ErrorRow { id: string; session_id: string; category: string; severity: string; latitude: number | null; longitude: number | null; created_at: string }
 interface MockRow { id: string; session_id: string; minor_count: number; serious_count: number; result: string; created_at: string }
@@ -124,11 +124,20 @@ export async function syncDriving(userId: string): Promise<void> {
   const withTrails = cloudTrailsEnabled();
   const trails = new Map<string, string | null>();
   if (withTrails) for (const s of sessions) trails.set(s.id, await trailOf(s.id));
+  // Practice routes are linked only when the server still has them (demo routes never are).
+  const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+  const routeIds = [...new Set(sessions.map((s) => s.route_id).filter((id): id is string => Boolean(id && UUID.test(id))))];
+  const knownRoutes = new Set<string>();
+  for (const part of chunks(routeIds)) {
+    const rows = await must<{ id: string }[]>(supabase.from('training_routes').select('id').in('id', part));
+    rows.forEach((r) => knownRoutes.add(r.id));
+  }
   for (const part of chunks(sessions)) {
     await must(
       supabase.from('sessions').upsert(
         part.map((s) => ({
           ...(withTrails ? { path: trails.get(s.id) ?? null } : {}),
+          route_id: s.route_id && knownRoutes.has(s.route_id) ? s.route_id : null,
           client_id: s.id, student_id: userId, kind: s.kind, stage: s.stage, started_at: s.started_at, ended_at: s.ended_at,
           distance_m: s.distance_m, duration_s: s.duration_s, avg_speed_kmh: Math.round(s.avg_speed_kmh * 10) / 10,
           rating_calm: s.rating_calm, rating_control: s.rating_control, rating_attention: s.rating_attention, notes: s.notes,
@@ -225,9 +234,9 @@ async function restore(userId: string) {
     );
     for (const s of sessions) {
       await tx.runAsync(
-        `INSERT OR IGNORE INTO sessions (id, kind, stage, started_at, ended_at, distance_m, duration_s, avg_speed_kmh, rating_calm, rating_control, rating_attention, notes, synced_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-        s.client_id, s.kind, s.stage, s.started_at, s.ended_at, s.distance_m, s.duration_s, Number(s.avg_speed_kmh),
+        `INSERT OR IGNORE INTO sessions (id, kind, stage, route_id, started_at, ended_at, distance_m, duration_s, avg_speed_kmh, rating_calm, rating_control, rating_attention, notes, synced_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        s.client_id, s.kind, s.stage, s.route_id ?? null, s.started_at, s.ended_at, s.distance_m, s.duration_s, Number(s.avg_speed_kmh),
         s.rating_calm, s.rating_control, s.rating_attention, s.notes, now,
       );
     }

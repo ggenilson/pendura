@@ -7,5 +7,6 @@ export const queryKeys = {
   stageProgress: ['stage-progress'] as const,
   dashboard: ['dashboard'] as const,
   examCenters: ['exam-centers'] as const,
+  examCenterContent: (id: string, language: string) => ['exam-center-content', id, language] as const,
   theory: ['theory'] as const,
 };

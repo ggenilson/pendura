@@ -21,6 +21,10 @@ interface DriveState {
   kind: SessionKind;
   stage: StageNumber;
   startedAt: string | null;
+  /** The practice route being driven, if one was picked on the map. */
+  routeId: string | null;
+  /** Speak the route's critical points as the car approaches them. */
+  voice: boolean;
   tracking: TrackingMode | null;
   speedKmh: number | null;
   position: LatLng | null;
@@ -28,7 +32,7 @@ interface DriveState {
   errors: LoggedError[];
   /** The tutor confirmed they are the passenger, so mistakes can be logged while moving. */
   passengerConfirmed: boolean;
-  begin: (ref: ActiveSessionRef & { stage: StageNumber; tracking: TrackingMode }) => void;
+  begin: (ref: ActiveSessionRef & { stage: StageNumber; tracking: TrackingMode; routeId?: string | null; voice?: boolean }) => void;
   setLive: (live: { speedKmh?: number | null; position?: LatLng; distanceM?: number }) => void;
   addError: (error: LoggedError) => void;
   removeError: (id: string) => void;
@@ -41,19 +45,23 @@ export const useDriveStore = create<DriveState>((set) => ({
   kind: 'practice',
   stage: 1,
   startedAt: null,
+  routeId: null,
+  voice: false,
   tracking: null,
   speedKmh: null,
   position: null,
   distanceM: 0,
   errors: [],
   passengerConfirmed: false,
-  begin: ({ id, kind, startedAt, stage, tracking }) => {
+  begin: ({ id, kind, startedAt, stage, tracking, routeId = null, voice = false }) => {
     deviceStorage.write(StorageKey.ACTIVE_SESSION, { id, kind, startedAt } satisfies ActiveSessionRef);
     set({
       sessionId: id,
       kind,
       stage,
       startedAt,
+      routeId,
+      voice,
       tracking,
       speedKmh: null,
       position: null,
@@ -68,7 +76,7 @@ export const useDriveStore = create<DriveState>((set) => ({
   confirmPassenger: () => set({ passengerConfirmed: true }),
   end: () => {
     deviceStorage.remove(StorageKey.ACTIVE_SESSION);
-    set({ sessionId: null, startedAt: null, tracking: null, errors: [], speedKmh: null, passengerConfirmed: false });
+    set({ sessionId: null, startedAt: null, routeId: null, voice: false, tracking: null, errors: [], speedKmh: null, passengerConfirmed: false });
   },
 }));
 

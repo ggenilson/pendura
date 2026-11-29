@@ -148,6 +148,14 @@ const MIGRATIONS: string[] = [
     reviewed_at TEXT NOT NULL
   );
   `,
+  // 4: critical points and routes per exam centre, cached from Supabase for offline use
+  `
+  CREATE TABLE IF NOT EXISTS exam_center_content (
+    center_id TEXT PRIMARY KEY NOT NULL,
+    json TEXT NOT NULL,
+    fetched_at TEXT NOT NULL
+  );
+  `,
 ];
 
 let instance: SQLite.SQLiteDatabase | null = null;

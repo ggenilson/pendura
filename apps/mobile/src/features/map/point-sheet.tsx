@@ -7,9 +7,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Button, Card, Chip, EmptyState, Icon, Text } from '@/components/kit';
 import { Gutter, Space } from '@/constants/theme';
 import { POINT_STYLE } from '@/features/map/point-types';
-import { useLearner } from '@/hooks/use-data';
+import { useExamCenter, useLearner } from '@/hooks/use-data';
 import { useTheme } from '@/hooks/use-theme';
-import { examCenterRepository } from '@/repositories/exam-center-repository';
 
 /** A critical point: type, description, tip and the related stage (§4.4). */
 export default function PointSheet() {
@@ -18,7 +17,7 @@ export default function PointSheet() {
   const insets = useSafeAreaInsets();
   const { id } = useLocalSearchParams<{ id: string }>();
   const { data: learner } = useLearner();
-  const center = examCenterRepository.byId(learner?.examCenterId ?? null);
+  const center = useExamCenter(learner?.examCenterId);
   const point = center?.points.find((p) => p.id === id);
   if (!point) return <EmptyState icon={CircleAlert} title={t('errors.notFound')} />;
   const s = POINT_STYLE[point.type];
